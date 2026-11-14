@@ -4,6 +4,8 @@ from datetime import datetime,timezone
 from urllib.parse import urlencode
 from urllib.error import HTTPError
 from zoneinfo import ZoneInfo
+from app.execution import ExecutionStopped,check
+from app.resilience import DependencyFailure
 
 WMO_TEXT={0:'晴',1:'大部晴',2:'局部多云',3:'阴',45:'雾',48:'雾凇',51:'小毛毛雨',53:'毛毛雨',55:'强毛毛雨',
           56:'冻毛毛雨',57:'强冻毛毛雨',61:'小雨',63:'中雨',65:'大雨',66:'冻雨',67:'强冻雨',
@@ -86,6 +88,7 @@ def amap_weather(fetch,key,city,target_date,latitude,longitude):
     # 实况接口失败不丢弃已得到的有效预报。
     live_error=False
     try:live=get('weather/weatherInfo',{'city':code,'extensions':'base'}).get('lives',[])
+    except ExecutionStopped:raise
     except Exception:live=[];live_error=True
     live=live[0] if live else {}
     current={'time':timestamp(live.get('reporttime'),'Asia/Shanghai'),'temperature_2m':number(live.get('temperature')),
@@ -110,11 +113,14 @@ def fetch_weather(fetch,key,city='',target_date='',latitude=None,longitude=None)
         providers.append(('amap',lambda:amap_weather(fetch,key,city,target_date,latitude,longitude)))
     attempts=[];last=None
     for name,call in providers:
+        check()
         try:
             response=call();attempts.append({'provider':name,'status':response['status']});last=response
             if response['status']=='ok':
                 response['attempts']=attempts;response['fallback_used']=len(attempts)>1
                 return response
+        except ExecutionStopped:raise
+        except DependencyFailure as error:attempts.append({'provider':name,'status':'unavailable',**error.details()})
         except HTTPError as error:attempts.append({'provider':name,'status':'unavailable','http_status':error.code})
         except ValueError as error:
             code=str(error)

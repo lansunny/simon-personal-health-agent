@@ -7,6 +7,7 @@ from uuid import uuid4
 from zoneinfo import ZoneInfo
 from app.config import settings
 from app.errors import BudgetExceeded
+from app.execution import task_execution
 from app.personal.service import PersonalService
 from app.personal.contracts import AutomationPolicy,LifeEvent,PersonalIntent,ScheduleInput,EventText
 from app.personal.continuity import Continuity,dump,stamp
@@ -30,12 +31,20 @@ class HealthPersonalAgent(PersonalService):
         self.environment_caller=environment_caller
         self.delivery=Delivery(self.store)
         self.runtime=JobRuntime(self.store,self.handle_job,self.maintenance,start_worker=False)
+        self.runtime.reconciler=self.reconcile_job_result
         self.thread=self.runtime.thread
         self.reconcile_schedules()
         self.sync_state()
         if start_worker:self.thread.start()
 
     def close(self):self.runtime.close()
+
+    def reconcile_job_result(self,job):
+        """提交后响应丢失时先查持久回执，不因异常直接重做已生效动作。"""
+        import sqlite3
+        with sqlite3.connect(self.store.path,timeout=0.1) as db:
+            row=db.execute("SELECT id,status FROM personal_actions WHERE json_extract(body,'$.job_id')=? ORDER BY rowid DESC LIMIT 1",(job['id'],)).fetchone()
+        return {'action_id':row[0],'status':row[1]} if row else None
 
     def policy(self):
         saved=super().policy();revision=saved.pop('revision')
@@ -54,9 +63,12 @@ class HealthPersonalAgent(PersonalService):
         if mode=='demo':return DemoRunner()
         runner=DeepSeekRunner();request=runner.request
         def counted(messages,tools):
+            from app.resilience import model_meter
             policy=self.policy()
-            self.runtime.consume('model',policy['model_daily_budget'],policy['timezone_name'])
-            return request(messages,tools)
+            def consume():
+                self.runtime.consume('model',policy['model_daily_budget'],policy['timezone_name'])
+            with model_meter(consume):
+                return request(messages,tools)
         runner.request=counted
         return runner
 
@@ -189,6 +201,7 @@ class HealthPersonalAgent(PersonalService):
         if not process:return saved
         return self.process(stored['id'],mode)
 
+    @task_execution
     def ingest_message(self,body):
         """所有消息入口共享关联、澄清与提取逻辑；外部文本不能修改授权。"""
         import re
@@ -326,7 +339,7 @@ class HealthPersonalAgent(PersonalService):
         read_access=PersonalReadAccess(self.continuity,goal_id=goal_id)
         graph=build_event_graph(self._runner(payload.get('mode',policy['agent_mode'])),self.service.memory,environment,read_access,self.service.saver)
         dependency=hashlib.sha256(dump([active['version'],business_revision,policy['revision'],event['revision'],feedback_revision]).encode()).hexdigest()[:16]
-        graph_thread='personal-job:'+job['id']+':'+dependency
+        graph_thread='personal-job:'+job['id']+':'+dependency+':attempt:'+str(job['attempts'])
         config={'configurable':{'thread_id':graph_thread},'recursion_limit':30,'max_concurrency':3}
         with self.store.connection() as db:db.execute('UPDATE personal_job_attempts SET thread_id=? WHERE job_id=? AND attempt=?',(graph_thread,job['id'],job['attempts']))
         checkpoint=graph.get_state(config)
@@ -340,6 +353,9 @@ class HealthPersonalAgent(PersonalService):
               'mode':payload.get('mode',policy['agent_mode']),'event_title':event['title'],'job_id':job['id'],'goal_id':goal_id,
               'feedback_revision':feedback_revision,'graph_thread_id':graph_thread,
               **{k:result[k] for k in ('candidate','changes','unresolved','impact','role_results','traces','approval_requirements')}}
+        body['role_failures']=result.get('role_failures',[])
+        body['degraded']=result.get('degraded',False)
+        body['execution_attempt']=job['attempts']
         body['environment_evidence']=result.get('used_environment_evidence',environment.evidence)
         try:
             health=self.continuity.get('calendar_health','current')
@@ -375,6 +391,7 @@ class HealthPersonalAgent(PersonalService):
     def _action_status(self,action_id,status):
         with self.store.connection() as db:db.execute('UPDATE personal_actions SET status=? WHERE id=?',(status,action_id))
 
+    @task_execution
     def decide(self,action_id,approved):
         with self.service.lock:return self._decide(action_id,approved)
 
@@ -411,6 +428,7 @@ class HealthPersonalAgent(PersonalService):
         result['review_job']=self.runtime.enqueue('review',{'goal_id':result['task'].get('goal_id')},'feedback-review:'+result['feedback_id'])
         return result
 
+    @task_execution
     def review(self,goal_id=None,job_id=None):
         tasks=[t for t in self.continuity.list('task',limit=500) if not goal_id or t.get('goal_id')==goal_id]
         sources=[{'task_id':t['id'],'outcome':t['status'],'feedback':t.get('last_feedback'),'source_message_id':t.get('feedback_source_id')} for t in tasks if t.get('last_feedback')]
@@ -428,7 +446,7 @@ class HealthPersonalAgent(PersonalService):
                  'skill':SkillCatalog().read('evening-review')['content']}
         context,_=ContextBuilder().build('review',context)
         trace=[];result=self._runner(policy['agent_mode']).run('review',context,Review,trace=trace,
-                    retrieval=self.service.memory.agent_access('review',today,context),extra_bindings=PersonalReadAccess(self.continuity,goal_id=goal_id).bindings())
+                    retrieval=self.service.memory.agent_access('review',today,context),extra_bindings=PersonalReadAccess(self.continuity,goal_id=goal_id,role='review').bindings())
         observation=self.continuity.put('observation',fingerprint[:32],{'goal_id':goal_id,'kind':'hypothesis','statements':result['observations'],
                   'recommendations':result['recommendations'],'summary':summary,'evidence':sources[:20],
                   'note':'描述性复盘和待验证观察，不自动改变长期偏好。'},'pending_review')

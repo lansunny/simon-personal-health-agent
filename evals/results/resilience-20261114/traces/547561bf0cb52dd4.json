@@ -1,0 +1,32 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 239.970537,
+    "requested_seconds": 239.970537
+  },
+  {
+    "event": "scope.stopped",
+    "code": "SUPERSEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.start",
+    "layer": "control",
+    "budget_seconds": 0.5,
+    "requested_seconds": 0.5
+  },
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 239.96769,
+    "requested_seconds": 239.96769
+  },
+  {
+    "event": "scope.start",
+    "layer": "control",
+    "budget_seconds": 0.5,
+    "requested_seconds": 0.5
+  }
+]

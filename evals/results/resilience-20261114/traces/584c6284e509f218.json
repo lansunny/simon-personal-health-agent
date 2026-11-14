@@ -1,0 +1,74 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 0.15,
+    "requested_seconds": 0.15
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:analysis",
+    "budget_seconds": 0.10871828999079299,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:router",
+    "budget_seconds": 0.10751858999719843,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:activity",
+    "budget_seconds": 0.09602711998159066,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:diet",
+    "budget_seconds": 0.09486395997810178,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:sleep",
+    "budget_seconds": 0.09360566998366267,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.start",
+    "layer": "control",
+    "budget_seconds": 0.5,
+    "requested_seconds": 0.5
+  },
+  {
+    "event": "scope.start",
+    "layer": "control",
+    "budget_seconds": 0.5,
+    "requested_seconds": 0.5
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  }
+]

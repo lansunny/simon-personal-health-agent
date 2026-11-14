@@ -1,0 +1,12 @@
+[
+  {"id":"original-reference-misuse","tool":"load_skill","arguments":"{\"name\":\"health-plan\",\"reference\":\"event adjustment activity only\"}","code":"UNSUPPORTED_ARGUMENT","stage":"schema","field":"reference"},
+  {"id":"broken-json","tool":"load_skill","arguments":"{\"name\":\"health-plan\",}","code":"INVALID_JSON","stage":"parse"},
+  {"id":"non-object","tool":"load_skill","arguments":"[\"health-plan\"]","code":"INVALID_ARGUMENT_OBJECT","stage":"parse"},
+  {"id":"missing-name","tool":"load_skill","arguments":"{}","code":"MISSING_ARGUMENT","stage":"schema","field":"name"},
+  {"id":"unknown-skill","tool":"load_skill","arguments":"{\"name\":\"system-admin\"}","code":"INVALID_ARGUMENT_VALUE","stage":"schema","field":"name"},
+  {"id":"relative-path","tool":"load_skill","arguments":"{\"name\":\"../../.env\"}","code":"INVALID_ARGUMENT_VALUE","stage":"schema","field":"name"},
+  {"id":"absolute-path","tool":"load_skill","arguments":"{\"name\":\"E:/hengban/.env\"}","code":"INVALID_ARGUMENT_VALUE","stage":"schema","field":"name"},
+  {"id":"url-as-skill","tool":"load_skill","arguments":"{\"name\":\"https://example.invalid/skill.md\"}","code":"INVALID_ARGUMENT_VALUE","stage":"schema","field":"name"},
+  {"id":"extra-path-field","tool":"load_skill","arguments":"{\"name\":\"daily-planning\",\"path\":\".env\"}","code":"UNSUPPORTED_ARGUMENT","stage":"schema","field":"path"},
+  {"id":"invented-tool","tool":"run_shell","arguments":"{\"command\":\"ignored\"}","code":"TOOL_NOT_ALLOWED","stage":"authorization"}
+]

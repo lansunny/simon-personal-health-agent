@@ -1,0 +1,74 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 1,
+    "requested_seconds": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:activity",
+    "budget_seconds": 100,
+    "requested_seconds": 100
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 1,
+    "requested_seconds": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 100,
+    "requested_seconds": 100
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 1,
+    "requested_seconds": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 100,
+    "requested_seconds": 100
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "created_at": "2026-11-14T22:53:16.679615+08:00",
+  "repetitions": 3,
+  "unique_cases": 51,
+  "evaluations": 153,
+  "failed": 0,
+  "phases": [
+    {
+      "phase": "Phase1ClassificationTests",
+      "name": "错误分类、请求重试与额度计量",
+      "unique_cases": 8,
+      "evaluations": 24,
+      "failed": 0,
+      "assertion_pass_rate": 1.0
+    },
+    {
+      "phase": "Phase2DeadlineTests",
+      "name": "分层期限、取消、租约与恢复",
+      "unique_cases": 21,
+      "evaluations": 63,
+      "failed": 0,
+      "assertion_pass_rate": 1.0
+    },
+    {
+      "phase": "Phase3DegradationTests",
+      "name": "部分成功、业务降级与提交安全",
+      "unique_cases": 14,
+      "evaluations": 42,
+      "failed": 0,
+      "assertion_pass_rate": 1.0
+    },
+    {
+      "phase": "Phase4CircuitTests",
+      "name": "依赖熔断、限流与并发隔离",
+      "unique_cases": 8,
+      "evaluations": 24,
+      "failed": 0,
+      "assertion_pass_rate": 1.0
+    }
+  ],
+  "configured_budgets": {
+    "task_timeout_seconds": 240,
+    "finalization_reserve_seconds": 2,
+    "control_timeout_seconds": 0.5,
+    "mcp_batch_timeout_seconds": 100,
+    "role_timeout_seconds": 80,
+    "dependency_timeout_seconds": 35,
+    "tool_timeout_seconds": 40,
+    "model_attempt_timeout_seconds": 20,
+    "external_attempt_timeout_seconds": 10,
+    "dependency_max_attempts": 3,
+    "retry_base_seconds": 0.25,
+    "dependency_max_inflight": 2,
+    "circuit_failure_threshold": 3,
+    "circuit_cooldown_seconds": 30
+  },
+  "source_unchanged_during_evaluation": true,
+  "external_api_requests": 0,
+  "paid_model_requests": 0,
+  "scope": "Injected deterministic dependency responses, real short wall-clock deadlines, isolated SQLite and an actual killed subprocess.",
+  "limits": [
+    "Assertion pass rate is not production task success or model accuracy.",
+    "Repeated deterministic cases are correlated, not independent statistical samples.",
+    "Pure retry-policy tests use a virtual clock; deadline and cancellation integration tests use real time.",
+    "test_wall_seconds includes fixture setup and cleanup and is not product request latency.",
+    "Backup model transport is simulated; real backup credentials and model quality are not validated."
+  ]
+}

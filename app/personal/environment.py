@@ -2,10 +2,12 @@
 import hashlib
 import threading
 from datetime import date,datetime,timedelta,timezone
-from pydantic import Field
+from pydantic import Field,create_model
+from typing import Literal
 from app.schemas import InputModel
 from app.errors import BudgetExceeded
-from app.multi_agent.tools import ToolBinding
+from app.execution import ExecutionStopped,check,task_execution
+from app.multi_agent.tools import ToolBinding,ENVIRONMENT_PURPOSES_BY_ROLE,ROLE_TOOL_ALLOWLIST
 from app.integrations.mcp_client import call_tools
 from app.personal.continuity import dump
 
@@ -68,6 +70,7 @@ class EnvironmentAccess:
                 'environment_queries_allowed':bool(self.policy.get('allow_environment_queries')),
                 'note':{'trip_unconfirmed':'当天有出差，请确认目的城市和当地起点。','revoked':'用户已撤回位置。','expired':'之前保存的位置已过期或确认时间无效，请重新点击定位。','missing':'尚未保存已授权位置，可点击定位或填写城市和起点。'}[status]}
 
+    @task_execution
     def query(self,purpose,target_date='',radius_m=2000,categories=None):
         with self.lock:
             if self.calls>=self.max_calls:return {'status':'limit_reached','message':'本次环境查询额度已用完。'}
@@ -104,22 +107,28 @@ class EnvironmentAccess:
         try:self.runtime.consume('external',self.policy['external_daily_budget'],self.policy['timezone_name'])
         except (ValueError,BudgetExceeded):return {'status':'limit_reached','message':'当日外部查询预算已用完。'}
         try:result=self.caller([{'name':purpose,'arguments':args}])[0]
+        except ExecutionStopped:raise
         except Exception:
             result={'tool':purpose,'status':'unavailable','message':'环境服务暂不可用；未据此假设天气或路线。'}
         result.update(id='ENV_'+key[:20],target_date=target,location_basis=location,
                       fetched_at=datetime.now(timezone.utc).isoformat(),cached=False)
         if location.get('accuracy_m') is not None and location['accuracy_m']>100:
             result['precision_note']=f"起点精度约{location['accuracy_m']:g}米，距离和路线基于该近似起点，出发前确认实际起点。"
+        check()
         self.continuity.put('environment',key,{'evidence':result,'fetched_at':result['fetched_at']})
         with self.lock:self.evidence.append(result)
         return result
 
     def bindings(self,role):
-        allowed={'activity':{'weather','outing'},'diet':{'restaurants'},'sleep':{'weather'},'coordinator':{'weather','outing','restaurants'},'advisor':{'weather','outing','restaurants'}}.get(role,set())
+        if 'read_location' not in ROLE_TOOL_ALLOWLIST.get(role,()):return {}
+        allowed=ENVIRONMENT_PURPOSES_BY_ROLE.get(role,frozenset())
         def query(**args):
             if args['purpose'] not in allowed:return {'status':'denied','message':'该角色不能请求此类环境能力。'}
             return self.query(**args)
         from app.multi_agent.tools import NoArguments
         bindings={'read_location':ToolBinding(NoArguments,self.location_context,'读取已授权位置是否有效、精度及联网范围；有坐标无需重复询问城市，不会触发新的系统授权。')}
-        if allowed:bindings['query_environment']=ToolBinding(EnvironmentQuery,query,'按当前授权起点查询天气、附近场地或餐馆。仅返回工具证据；位置过期需补充。')
+        if allowed and self.policy.get('allow_environment_queries'):
+            schema=create_model(role.title()+'EnvironmentQuery',__base__=EnvironmentQuery,
+                purpose=(Literal[*sorted(allowed)],Field(description='仅查询本角色获准的环境信息用途。')))
+            bindings['query_environment']=ToolBinding(schema,query,'按当前授权起点查询本角色允许的环境信息。仅返回工具证据；位置过期需补充。')
         return bindings

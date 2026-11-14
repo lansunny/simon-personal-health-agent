@@ -19,6 +19,8 @@ from app.config import settings
 from app.integrations.mcp_client import call_tools
 from app.multi_agent.tools import recent_records, summarize_records
 from app.multi_agent.rules import validate_plan, diff_plans
+from app.multi_agent.execution import invoke_role,role_failure
+from app.execution import check
 
 
 def build_graph(runner, checkpointer, memory=None, capability_factory=None, external_caller=None, meal_templates_provider=None):
@@ -30,7 +32,7 @@ def build_graph(runner, checkpointer, memory=None, capability_factory=None, exte
         context, report = context_builder.build(role, context)
         trace.append(f"{role}: context_units={report['after_units']}/{report['budget_units']}; reduced={','.join(report['reduced_fields']) or 'none'}")
         retrieval = memory.agent_access(role, context.get('as_of') or date.today().isoformat(), context) if memory else None
-        result = runner.run(role,context,output_type,trace=trace,retrieval=retrieval,extra_bindings=extras)
+        result = invoke_role(runner,role,context,output_type,trace=trace,retrieval=retrieval,extra_bindings=extras)
         return result, trace, retrieval.evidence if retrieval else []
 
     def intake(state):
@@ -152,7 +154,13 @@ def build_graph(runner, checkpointer, memory=None, capability_factory=None, exte
         return {'retrieved_evidence': supplements, 'answer': result, 'status': 'answered', 'events': trace + ['answer: 信息查询结束，不修改计划']}
 
     def gather(state):
-        return {'events': ['gather: 本次所选分支全部完成']}
+        return {'degraded':bool(state.get('role_failures')), 'events': ['gather: 已汇合全部领域结果与失败状态']}
+
+    def after_gather(state):
+        failures={f['role'] for f in state.get('role_failures',[])}
+        review_required=state['intent_plan']['intent']=='review' or any(w in state.get('user_message','') for w in ('复盘','回顾'))
+        if failures-({'review'} if not review_required else set()):return 'blocked'
+        return 'finish_review' if state['intent_plan']['intent']=='review' else 'coordinate'
 
     def finish_review(state):
         return {'status': 'reviewed', 'answer': {'text': '；'.join(state['review']['observations'] + state['review']['recommendations']), 'evidence_ids': []},
@@ -210,21 +218,25 @@ def build_graph(runner, checkpointer, memory=None, capability_factory=None, exte
                 'retrieved_evidence': state.get('retrieved_evidence', []), 'life_events': state.get('life_events', [])[:12], 'additional_event_count': max(0, len(state.get('life_events', []))-12)}
 
     def diet(state):
-        result, trace, supplements = run_role('diet', worker_context(state), DietAdvice, state.get('source_message_id'))
+        try:result, trace, supplements = run_role('diet', worker_context(state), DietAdvice, state.get('source_message_id'))
+        except Exception as exc:return {'role_failures':[role_failure('diet',exc)],'events':['diet: 领域未完成，保留其他草稿']}
         return {'retrieved_evidence': supplements, 'diet': result, 'events': trace + ['diet: 饮食草稿完成']}
 
     def activity(state):
-        result, trace, supplements = run_role('activity', worker_context(state), ActivityAdvice, state.get('source_message_id'))
+        try:result, trace, supplements = run_role('activity', worker_context(state), ActivityAdvice, state.get('source_message_id'))
+        except Exception as exc:return {'role_failures':[role_failure('activity',exc)],'events':['activity: 领域未完成，保留其他草稿']}
         return {'retrieved_evidence': supplements, 'activity': result, 'events': trace + ['activity: 活动草稿完成']}
 
     def sleep(state):
-        result, trace, supplements = run_role('sleep', worker_context(state), SleepAdvice, state.get('source_message_id'))
+        try:result, trace, supplements = run_role('sleep', worker_context(state), SleepAdvice, state.get('source_message_id'))
+        except Exception as exc:return {'role_failures':[role_failure('sleep',exc)],'events':['sleep: 领域未完成，保留其他草稿']}
         return {'sleep': result, 'retrieved_evidence': supplements, 'events': trace + ['sleep: 作息建议完成']}
 
     def review(state):
         context = {'records': state['recent_records'], 'previous_plan': state.get('previous_plan'), 'as_of': state['as_of'],
                    'memory_context': state.get('memory_context', []), 'retrieved_evidence': state.get('retrieved_evidence', []), 'history_summary': state['summary'] if state.get('history_evidence') and state['intent_plan'].get('history_query', {}).get('kind') == 'records' else None}
-        result, trace, supplements = run_role('review', context, Review, state.get('source_message_id'))
+        try:result, trace, supplements = run_role('review', context, Review, state.get('source_message_id'))
+        except Exception as exc:return {'role_failures':[role_failure('review',exc)],'events':['review: 复盘未完成，未生成观察结论']}
         return {'retrieved_evidence': supplements, 'review': result, 'events': trace + ['review: 描述性复盘完成']}
 
     def coordinate(state):
@@ -248,6 +260,8 @@ def build_graph(runner, checkpointer, memory=None, capability_factory=None, exte
         context['retrieved_evidence'] = state.get('retrieved_evidence', [])
         number = state.get("coordination_round", 0) + 1
         result, trace, supplements = run_role('coordinator', context, Plan, state.get('source_message_id'))
+        if state.get('degraded'):
+            result['rationale'] += ' 辅助复盘未完成，本候选不包含新的复盘结论。'
         # 第一阶段仅做可验证的局部保护；第二阶段再做角色定向返工。
         previous = state.get('previous_plan')
         if previous:
@@ -289,9 +303,10 @@ def build_graph(runner, checkpointer, memory=None, capability_factory=None, exte
         return "coordinate" if state["coordination_round"] < 2 else "blocked"
 
     def blocked(state):
-        return {"status": "needs_manual_revision", "events": ["blocked: 修改一次仍有冲突，停止"]}
+        return {"status": "needs_manual_revision", "events": ["blocked: 必需领域未完成，停止候选提交" if state.get('role_failures') else "blocked: 修改一次仍有冲突，停止"]}
 
     def confirm(state):
+        check()
         decision = interrupt({"message": "请确认这份候选周计划", "proposal": state["proposal"],
                               'changes': state.get('plan_diff', []), "mode": state.get('mode', runner.mode)})
         # Node restarts on resume: no write side effects before interrupt.
@@ -321,8 +336,8 @@ def build_graph(runner, checkpointer, memory=None, capability_factory=None, exte
     # 所选分支均为单节点，处于同一 superstep；gather 在本轮所有分支完成后执行一次。
     for worker in ('diet', 'activity', 'sleep', 'review'):
         graph.add_edge(worker, 'gather')
-    graph.add_conditional_edges('gather', lambda s: 'finish_review' if s['intent_plan']['intent'] == 'review' else 'coordinate',
-                                {'finish_review': 'finish_review', 'coordinate': 'coordinate'})
+    graph.add_conditional_edges('gather', after_gather,
+                                {'finish_review':'finish_review','coordinate':'coordinate','blocked':'blocked'})
     for node in ('answer_query', 'finish_review', 'clarification_limit'):
         graph.add_edge(node, END)
     graph.add_edge("coordinate", "validate")

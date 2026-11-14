@@ -1,0 +1,14 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 239.986456,
+    "requested_seconds": 239.986456
+  },
+  {
+    "event": "scope.start",
+    "layer": "control",
+    "budget_seconds": 0.5,
+    "requested_seconds": 0.5
+  }
+]

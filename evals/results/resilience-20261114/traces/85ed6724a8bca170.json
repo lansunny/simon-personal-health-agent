@@ -1,0 +1,20 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 2,
+    "requested_seconds": 2
+  },
+  {
+    "event": "scope.start",
+    "layer": "tool:history",
+    "budget_seconds": 0.04,
+    "requested_seconds": 0.04
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "tool:history",
+    "retryable": false
+  }
+]

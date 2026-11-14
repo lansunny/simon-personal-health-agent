@@ -1,0 +1,55 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 35,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 10,
+    "requested_seconds": 10
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "limited",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.error",
+    "code": "RATE_LIMITED",
+    "dependency": "limited",
+    "retryable": true,
+    "http_status": 429,
+    "attempt": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 35,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 35,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 10,
+    "requested_seconds": 10
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "limited",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "limited",
+    "attempts": 1
+  }
+]

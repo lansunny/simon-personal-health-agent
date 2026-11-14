@@ -122,6 +122,8 @@ class AdviceAnswer(Output):
 
 
 class GraphState(TypedDict, total=False):
+    role_failures: Annotated[list[dict],operator.add]
+    degraded: bool
     quantitative_records: list[dict]
     life_events: list[dict]
     automation_policy: dict

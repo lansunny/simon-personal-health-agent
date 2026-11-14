@@ -16,6 +16,8 @@ from app.multi_agent.memory_parsing import explicit_proposals
 from app.multi_agent.context_builder import ContextBudgetError
 from app.multi_agent.graph import build_graph
 from app.errors import BudgetExceeded
+from app.config import settings
+from app.execution import ExecutionStopped,task_execution,detached,check,scope
 
 
 class Conflict(Exception):
@@ -77,7 +79,26 @@ class Service:
                 status = state.get('status', 'failed')
             return self._present(self.store.finish(run_id, state, status))
 
+    @task_execution
     def generate(self, mode, user_message='', city='', use_external=False, location=None, timezone_offset=0, conversation_id=None, source_message_id=None):
+        marker={}
+        try:
+            return self._generate(mode,user_message,city,use_external,location,timezone_offset,conversation_id,source_message_id,marker)
+        except ExecutionStopped as exc:
+            self._record_stopped(marker.get('id'),exc)
+            raise
+
+    def _record_stopped(self,run_id,error):
+        if not run_id:return
+        with detached(),scope('control',settings.control_timeout_seconds),self.lock:
+            self.active_runs.discard(run_id)
+            run=self.store.run(run_id)
+            if run['status']!='running':return
+            state={**run.get('state',{}),'failure':error.details()}
+            status='timed_out' if error.code=='DEADLINE_EXCEEDED' else 'cancelled' if error.code=='CANCELLED' else 'failed'
+            self.store.finish(run_id,state,status,str(error))
+
+    def _generate(self, mode, user_message='', city='', use_external=False, location=None, timezone_offset=0, conversation_id=None, source_message_id=None,marker=None):
         with self.lock:
             profile = self.store.profile()
             if profile is None:
@@ -94,6 +115,7 @@ class Service:
             source_message_id = source_message_id or self.memory.message('user', user_message)
             run_id = uuid4().hex
             self.store.create_run(run_id, mode, active['version'] if active else 0, self.store.revision())
+            if marker is not None:marker['id']=run_id
             self.memory.link_message(source_message_id, run_id)
             start = (local_now.date() - timedelta(days=6)).isoformat()
             personal=getattr(self,'personal',None)
@@ -111,16 +133,27 @@ class Service:
         try:
             graph.invoke(initial,self.config(run_id))
         except Exception as exc:
-            with self.lock:
+            with detached(),scope('control',settings.control_timeout_seconds),self.lock:
                 snapshot=self.reader.get_state(self.config(run_id))
                 failed_state=dict(snapshot.values or {})
                 if isinstance(exc,BudgetExceeded):failed_state['failure']=exc.details()
-                self.store.finish(run_id,failed_state,'failed',str(exc) if isinstance(exc,(ModelCallError,ContextBudgetError,BudgetExceeded)) else f'生成失败（{type(exc).__name__}），请检查输入和配置。')
+                if isinstance(exc,ExecutionStopped):failed_state['failure']=exc.details()
+                status='cancelled' if isinstance(exc,ExecutionStopped) and exc.code=='CANCELLED' else 'timed_out' if isinstance(exc,ExecutionStopped) and exc.code=='DEADLINE_EXCEEDED' else 'failed'
+                self.store.finish(run_id,failed_state,status,str(exc) if isinstance(exc,(ModelCallError,ContextBudgetError,BudgetExceeded,ExecutionStopped)) else f'生成失败（{type(exc).__name__}），请检查输入和配置。')
+            if isinstance(exc,ExecutionStopped):raise
         finally:
             with self.lock:self.active_runs.discard(run_id)
         return self.get_run(run_id)
 
+    @task_execution
     def reply(self,run_id,message,city='',expected_round=0,location=None,use_external=None,source_message_id=None,refresh_location=False):
+        try:
+            return self._reply(run_id,message,city,expected_round,location,use_external,source_message_id,refresh_location)
+        except ExecutionStopped as exc:
+            self._record_stopped(run_id,exc)
+            raise
+
+    def _reply(self,run_id,message,city='',expected_round=0,location=None,use_external=None,source_message_id=None,refresh_location=False):
         with self.lock:
             run=self.get_run(run_id)
             if run['status']!='waiting_clarification':raise Conflict('此任务当前不在等待补充信息。')
@@ -140,15 +173,19 @@ class Service:
             self.active_runs.add(run_id)
         try:graph.invoke(Command(resume={'message':message,'city':city,'location':location},update=update),self.config(run_id))
         except Exception as exc:
-            with self.lock:
+            with detached(),scope('control',settings.control_timeout_seconds),self.lock:
                 snapshot=self.reader.get_state(self.config(run_id))
                 failed_state=dict(snapshot.values or {})
                 if isinstance(exc,BudgetExceeded):failed_state['failure']=exc.details()
-                self.store.finish(run_id,failed_state,'failed',str(exc) if isinstance(exc,(ModelCallError,ContextBudgetError,BudgetExceeded)) else '恢复任务未完成，请重新生成。')
+                if isinstance(exc,ExecutionStopped):failed_state['failure']=exc.details()
+                status='cancelled' if isinstance(exc,ExecutionStopped) and exc.code=='CANCELLED' else 'timed_out' if isinstance(exc,ExecutionStopped) and exc.code=='DEADLINE_EXCEEDED' else 'failed'
+                self.store.finish(run_id,failed_state,status,str(exc) if isinstance(exc,(ModelCallError,ContextBudgetError,BudgetExceeded,ExecutionStopped)) else '恢复任务未完成，请重新生成。')
+            if isinstance(exc,ExecutionStopped):raise
         finally:
             with self.lock:self.active_runs.discard(run_id)
         return self.get_run(run_id)
 
+    @task_execution
     def decide(self, run_id, approved, source_message_id=None):
         with self.lock:
             source_message_id = source_message_id or self.memory.message('user', '确认候选计划' if approved else '拒绝候选计划', run_id)
@@ -207,7 +244,7 @@ class Service:
         elif status == 'rejected':
             reply = '候选未采用，原计划继续保留。'
         elif status == 'needs_manual_revision':
-            reply = '方案返工后仍有约束冲突，请调整需求。'
+            reply = '部分必需领域暂未完成，其他有效草稿已保留；本次未提交新计划。' if state.get('role_failures') else '方案返工后仍有约束冲突，请调整需求。'
         else:
             reply = state.get('analysis', {}).get('reason') or '任务已更新。'
         run['reply'] = reply

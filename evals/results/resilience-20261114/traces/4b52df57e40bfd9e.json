@@ -1,0 +1,7 @@
+[
+  {
+    "event": "circuit.open",
+    "dependency": "generation",
+    "failures": 3
+  }
+]

@@ -1,0 +1,2621 @@
+[
+  {
+    "id": "Phase1ClassificationTests.test_auth_error_is_permanent_and_does_not_trip_circuit",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.021218,
+    "observations": {
+      "attempts": 1,
+      "circuit_failures": 0,
+      "retryable": false
+    },
+    "trace_events": 4,
+    "trace_counts": {
+      "scope.start": 2,
+      "dependency.attempt": 1,
+      "dependency.error": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_backup_model_is_explicit_and_each_attempt_is_metered",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.031704,
+    "observations": {
+      "primary_attempts": 3,
+      "backup_attempts": 1,
+      "metered_requests": 4
+    },
+    "trace_events": 17,
+    "trace_counts": {
+      "scope.start": 7,
+      "dependency.attempt": 4,
+      "dependency.error": 3,
+      "dependency.backoff": 2,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_daily_budget_does_not_retry_or_make_network_request",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.021913,
+    "observations": {
+      "physical_requests": 0,
+      "budget_error_propagated": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_model_transient_retry_and_physical_meter",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.018886,
+    "observations": {
+      "physical_requests": 2,
+      "metered_requests": 2,
+      "recovered": true
+    },
+    "trace_events": 9,
+    "trace_counts": {
+      "scope.start": 4,
+      "dependency.attempt": 2,
+      "dependency.error": 1,
+      "dependency.backoff": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_permanent_job_error_is_not_retried",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.11787,
+    "observations": {
+      "job_status": "failed",
+      "handler_calls": 1
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_real_agent_usage_counts_each_transport_attempt",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.349305,
+    "observations": {
+      "persisted_model_usage": 2,
+      "physical_attempts": 2
+    },
+    "trace_events": 8,
+    "trace_counts": {
+      "scope.start": 3,
+      "dependency.attempt": 2,
+      "dependency.error": 1,
+      "dependency.backoff": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_retry_after_respected_without_exceeding_parent_budget",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.03313,
+    "observations": {
+      "short_retry_after_recovered": true,
+      "long_retry_after_attempts": 1,
+      "oversleep_seconds": 0
+    },
+    "trace_events": 14,
+    "trace_counts": {
+      "scope.start": 7,
+      "dependency.attempt": 3,
+      "dependency.error": 2,
+      "dependency.backoff": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_transient_job_retries_preserve_deadline_and_stop_at_limit",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.173085,
+    "observations": {
+      "job_attempts": 3,
+      "deadline_reset": false,
+      "terminal_status": "failed"
+    },
+    "trace_events": 6,
+    "trace_counts": {
+      "scope.start": 6
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_already_running_old_attempt_cannot_write_after_reclaim",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.208686,
+    "observations": {
+      "old_handler_started": true,
+      "old_late_rows": 0,
+      "new_effect_rows": 1,
+      "recovered_attempt": 2
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_attempt_timeout_is_retryable_but_parent_timeout_is_not",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.022647,
+    "observations": {
+      "attempt_recovered": true,
+      "task_expiry_propagated": true
+    },
+    "trace_events": 17,
+    "trace_counts": {
+      "scope.start": 7,
+      "dependency.attempt": 3,
+      "scope.stopped": 4,
+      "dependency.error": 1,
+      "dependency.backoff": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_child_deadline_does_not_cancel_sibling",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.008382,
+    "observations": {
+      "failed_child": "activity",
+      "unaffected_sibling": "diet"
+    },
+    "trace_events": 4,
+    "trace_counts": {
+      "scope.start": 3,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_control_state_write_failure_remains_recoverable_without_false_success",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.742558,
+    "observations": {
+      "false_success_reported": false,
+      "recovered_attempt": 2,
+      "recovered_status": "succeeded"
+    },
+    "trace_events": 4,
+    "trace_counts": {
+      "scope.start": 4
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_dependency_leaves_parent_time_for_degradation_and_finalization",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.020127,
+    "observations": {
+      "parent_budget": 10,
+      "allocated_dependency_budget": 9.0,
+      "parent_remaining": 0.5,
+      "parent_alive": true
+    },
+    "trace_events": 6,
+    "trace_counts": {
+      "scope.start": 3,
+      "dependency.attempt": 1,
+      "scope.stopped": 2
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_dependency_timeout_allows_next_dependency_with_remaining_budget",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.029457,
+    "observations": {
+      "late_result_rejected": true,
+      "backup_with_remaining_budget": true
+    },
+    "trace_events": 10,
+    "trace_counts": {
+      "scope.start": 5,
+      "dependency.attempt": 2,
+      "scope.stopped": 2,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_expired_queued_job_is_not_started",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.112506,
+    "observations": {
+      "attempts": 0,
+      "status": "timed_out"
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase2DeadlineTests.test_legacy_future_jobs_migrate_without_expiring_before_due_time",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.122629,
+    "observations": {
+      "future_due_preserved": true,
+      "manual_early_run_gets_current_budget": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_model_dependency_timeout_can_use_backup_but_parent_timeout_cannot",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.03061,
+    "observations": {
+      "dependency_expiry_can_fallback": true,
+      "node_or_task_expiry_stops_fallback": true
+    },
+    "trace_events": 29,
+    "trace_counts": {
+      "scope.start": 14,
+      "dependency.attempt": 4,
+      "scope.stopped": 10,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_overall_graph_deadline_prevents_downstream_coordination_and_activation",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.348505,
+    "observations": {
+      "timeout_origin": "task",
+      "coordinator_called": false,
+      "active_plan": false,
+      "run_status": "timed_out"
+    },
+    "trace_events": 12,
+    "trace_counts": {
+      "scope.start": 8,
+      "scope.stopped": 4
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_parent_deadline_dominates_all_children",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.008839,
+    "observations": {
+      "timeout_origin": "task",
+      "children_cannot_extend_parent": true
+    },
+    "trace_events": 12,
+    "trace_counts": {
+      "scope.start": 6,
+      "scope.stopped": 6
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_process_exit_recovery_reconciles_existing_idempotent_effect",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.456939,
+    "observations": {
+      "actual_child_exit": true,
+      "recovered_attempt": 2,
+      "durable_effect_count": 1
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_reclaimed_attempt_never_enters_old_handler_or_overwrites_attempt_status",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.12607,
+    "observations": {
+      "old_handler_calls": 0,
+      "old_attempt_status": "interrupted",
+      "recovered_attempt": 2
+    },
+    "trace_events": 5,
+    "trace_counts": {
+      "scope.start": 4,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_root_entry_deadline_bounds_uncooperative_work_and_rejects_its_late_write",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.108185,
+    "observations": {
+      "deadline_seconds": 0.04,
+      "returned_seconds": 0.04572349999216385,
+      "late_business_rows": 0
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 1,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_running_cancellation_blocks_late_business_write",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.190925,
+    "observations": {
+      "job_status": "cancelled",
+      "late_business_rows": 0
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase2DeadlineTests.test_shutdown_signal_stops_running_job_without_waiting_for_handler",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.183194,
+    "observations": {
+      "shutdown_observed": true,
+      "job_status": "cancelled",
+      "handler_return_required": false
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase2DeadlineTests.test_task_deadline_returns_before_late_handler_and_fences_write",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.20005,
+    "observations": {
+      "deadline_seconds": 0.08,
+      "returned_seconds": 0.0925252000160981,
+      "late_business_rows": 0
+    },
+    "trace_events": 3,
+    "trace_counts": {
+      "scope.start": 2,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_timeout_during_entry_preparation_finalizes_created_run",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.217506,
+    "observations": {
+      "timeout_phase": "entry_preparation",
+      "durable_status": "timed_out",
+      "active_plan": false
+    },
+    "trace_events": 3,
+    "trace_counts": {
+      "scope.start": 2,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_tool_timeout_can_be_reported_to_agent_while_parent_remains_live",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.060371,
+    "observations": {
+      "tool_error": "TOOL_TIMEOUT",
+      "timeout_layer": "tool:history",
+      "parent_alive": true
+    },
+    "trace_events": 3,
+    "trace_counts": {
+      "scope.start": 2,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_transaction_rolls_back_when_deadline_expires_before_commit",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.063917,
+    "observations": {
+      "rows_after_expired_transaction": 0
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 1,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_transient_sqlite_lock_is_classified_without_rerunning_permanent_errors",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.17772,
+    "observations": {
+      "sqlite_busy_retryable": true,
+      "status": "retry"
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_actual_tool_timeout_preserves_success_and_runs_next_tool",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.06601,
+    "observations": {
+      "statuses": [
+        "ok",
+        "unavailable",
+        "ok"
+      ],
+      "failed_tool_code": "DEPENDENCY_TIMEOUT",
+      "next_tool_executed": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_batch_local_deadline_keeps_completed_tool_results",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.060142,
+    "observations": {
+      "first_success_preserved": true,
+      "remaining_status": "TOOL_BATCH_TIMEOUT",
+      "parent_alive": true
+    },
+    "trace_events": 3,
+    "trace_counts": {
+      "scope.start": 2,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_cancelling_generation_prevents_confirming_its_pending_candidate",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 1.196866,
+    "observations": {
+      "cancelled_candidate_blocked": true,
+      "active_version_unchanged": true
+    },
+    "trace_events": 13,
+    "trace_counts": {
+      "scope.start": 13
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_event_coordinator_failure_uses_validated_program_candidate_with_confirmation",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 1.517003,
+    "observations": {
+      "degraded": true,
+      "program_constraints_passed": true,
+      "confirmation_required": true,
+      "applied_after_confirmation": true
+    },
+    "trace_events": 13,
+    "trace_counts": {
+      "scope.start": 13
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_event_required_domain_failure_blocks_candidate_without_changing_plan",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 1.154308,
+    "observations": {
+      "execution_status": "succeeded",
+      "business_status": "blocked",
+      "active_version_unchanged": true
+    },
+    "trace_events": 11,
+    "trace_counts": {
+      "scope.start": 11
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_explicit_review_failure_cannot_be_reported_as_completed_review",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.23935,
+    "observations": {
+      "requested_review_completed": false,
+      "status": "needs_manual_revision"
+    },
+    "trace_events": 4,
+    "trace_counts": {
+      "scope.start": 4
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_mcp_later_failure_preserves_earlier_success",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.014251,
+    "observations": {
+      "calls": [
+        "weather",
+        "restaurants"
+      ],
+      "returned_statuses": [
+        "ok",
+        "unavailable"
+      ],
+      "first_success_preserved": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_node_timeout_blocks_only_required_domain_without_expiring_whole_task",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.321915,
+    "observations": {
+      "origin": "node:activity",
+      "parent_alive": true,
+      "diet_preserved": true,
+      "status": "needs_manual_revision"
+    },
+    "trace_events": 7,
+    "trace_counts": {
+      "scope.start": 6,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_optional_review_failure_still_yields_explicit_degraded_candidate",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.250233,
+    "observations": {
+      "task_status": "waiting_confirmation",
+      "degraded": true,
+      "confirmation_still_required": true
+    },
+    "trace_events": 8,
+    "trace_counts": {
+      "scope.start": 8
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_receipt_reconciliation_prevents_retry_after_effect_was_already_applied",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.116054,
+    "observations": {
+      "reconciled_status": "applied",
+      "replayed_handler_calls": 0,
+      "job_status": "succeeded"
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_required_domain_failure_keeps_other_drafts_but_blocks_confirmation",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.262227,
+    "observations": {
+      "task_status": "needs_manual_revision",
+      "diet_draft_preserved": true,
+      "sleep_draft_preserved": true,
+      "committed": false
+    },
+    "trace_events": 7,
+    "trace_counts": {
+      "scope.start": 7
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_stale_and_duplicate_confirmation_remain_transactionally_safe",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.428672,
+    "observations": {
+      "stale_candidate_blocked": true,
+      "plan_unchanged_after_stale_submit": true,
+      "plan_versions_after_duplicate_confirmation": 1
+    },
+    "trace_events": 17,
+    "trace_counts": {
+      "scope.start": 17
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_weather_primary_failure_uses_backup_and_both_failed_remain_unknown",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.008868,
+    "observations": {
+      "primary_failure": {
+        "primary_attempts": 1,
+        "secondary_attempts": 1,
+        "status": "ok",
+        "fallback_used": true
+      },
+      "both_failed": {
+        "status": "unavailable",
+        "forecast": [],
+        "business_weather_state": "unknown"
+      }
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase3DegradationTests.test_weather_unknown_produces_indoor_candidate_without_route_invention",
+    "phase": "Phase3DegradationTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.260364,
+    "observations": {
+      "sessions": 1,
+      "weather_state": "unknown",
+      "route_status": "indoor",
+      "confirmation_required": true
+    },
+    "trace_events": 5,
+    "trace_counts": {
+      "scope.start": 5
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_circuit_state_and_single_probe_are_shared_across_store_instances",
+    "phase": "Phase4CircuitTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.053366,
+    "observations": {
+      "state_shared": true,
+      "concurrent_probe_rejected": true,
+      "recovered": true
+    },
+    "trace_events": 14,
+    "trace_counts": {
+      "scope.start": 6,
+      "dependency.attempt": 3,
+      "dependency.error": 3,
+      "circuit.open": 1,
+      "circuit.half_open": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_continuous_dependency_failure_opens_then_recovers_via_probe",
+    "phase": "Phase4CircuitTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.051878,
+    "observations": {
+      "dependency_failures": 3,
+      "blocked_without_transport": true,
+      "half_open_recovered": true
+    },
+    "trace_events": 19,
+    "trace_counts": {
+      "scope.start": 9,
+      "dependency.attempt": 4,
+      "dependency.error": 3,
+      "circuit.open": 1,
+      "circuit.half_open": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_healthy_parallel_routes_fit_dependency_capacity_without_losing_candidates",
+    "phase": "Phase4CircuitTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 1.069491,
+    "observations": {
+      "retained_candidates": 6,
+      "successful_route_requests": 12,
+      "peak_http_concurrency": 2
+    },
+    "trace_events": 65,
+    "trace_counts": {
+      "scope.start": 33,
+      "dependency.attempt": 16,
+      "dependency.success": 16
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_inflight_success_does_not_erase_new_rate_limit_pause",
+    "phase": "Phase4CircuitTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.023937,
+    "observations": {
+      "inflight_success_preserves_throttle": true,
+      "recovered_after_retry_after": true
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase4CircuitTests.test_rate_limit_throttles_same_dependency_without_counting_provider_outage",
+    "phase": "Phase4CircuitTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.030669,
+    "observations": {
+      "throttle_respected": true,
+      "outage_failures": 0,
+      "recovered_after_wait": true
+    },
+    "trace_events": 9,
+    "trace_counts": {
+      "scope.start": 5,
+      "dependency.attempt": 2,
+      "dependency.error": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_success_from_old_circuit_generation_cannot_close_new_open_circuit",
+    "phase": "Phase4CircuitTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.040558,
+    "observations": {
+      "old_success_ignored": true,
+      "circuit_still_open": true
+    },
+    "trace_events": 1,
+    "trace_counts": {
+      "circuit.open": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_timed_out_work_retains_bulkhead_slot_until_actual_completion",
+    "phase": "Phase4CircuitTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.071288,
+    "observations": {
+      "late_slot_retained": true,
+      "overload_fast_rejected": true,
+      "slot_recovered": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 1,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_unrelated_dependency_remains_available",
+    "phase": "Phase4CircuitTests",
+    "repetition": 1,
+    "passed": true,
+    "test_wall_seconds": 0.046347,
+    "observations": {
+      "weather_open": true,
+      "model_available": true
+    },
+    "trace_events": 17,
+    "trace_counts": {
+      "scope.start": 8,
+      "dependency.attempt": 4,
+      "dependency.error": 3,
+      "circuit.open": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_auth_error_is_permanent_and_does_not_trip_circuit",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.018489,
+    "observations": {
+      "attempts": 1,
+      "circuit_failures": 0,
+      "retryable": false
+    },
+    "trace_events": 4,
+    "trace_counts": {
+      "scope.start": 2,
+      "dependency.attempt": 1,
+      "dependency.error": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_backup_model_is_explicit_and_each_attempt_is_metered",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.030727,
+    "observations": {
+      "primary_attempts": 3,
+      "backup_attempts": 1,
+      "metered_requests": 4
+    },
+    "trace_events": 17,
+    "trace_counts": {
+      "scope.start": 7,
+      "dependency.attempt": 4,
+      "dependency.error": 3,
+      "dependency.backoff": 2,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_daily_budget_does_not_retry_or_make_network_request",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.014808,
+    "observations": {
+      "physical_requests": 0,
+      "budget_error_propagated": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_model_transient_retry_and_physical_meter",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.017332,
+    "observations": {
+      "physical_requests": 2,
+      "metered_requests": 2,
+      "recovered": true
+    },
+    "trace_events": 9,
+    "trace_counts": {
+      "scope.start": 4,
+      "dependency.attempt": 2,
+      "dependency.error": 1,
+      "dependency.backoff": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_permanent_job_error_is_not_retried",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.123625,
+    "observations": {
+      "job_status": "failed",
+      "handler_calls": 1
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_real_agent_usage_counts_each_transport_attempt",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.316246,
+    "observations": {
+      "persisted_model_usage": 2,
+      "physical_attempts": 2
+    },
+    "trace_events": 8,
+    "trace_counts": {
+      "scope.start": 3,
+      "dependency.attempt": 2,
+      "dependency.error": 1,
+      "dependency.backoff": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_retry_after_respected_without_exceeding_parent_budget",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.028955,
+    "observations": {
+      "short_retry_after_recovered": true,
+      "long_retry_after_attempts": 1,
+      "oversleep_seconds": 0
+    },
+    "trace_events": 14,
+    "trace_counts": {
+      "scope.start": 7,
+      "dependency.attempt": 3,
+      "dependency.error": 2,
+      "dependency.backoff": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_transient_job_retries_preserve_deadline_and_stop_at_limit",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.173549,
+    "observations": {
+      "job_attempts": 3,
+      "deadline_reset": false,
+      "terminal_status": "failed"
+    },
+    "trace_events": 6,
+    "trace_counts": {
+      "scope.start": 6
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_already_running_old_attempt_cannot_write_after_reclaim",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.213507,
+    "observations": {
+      "old_handler_started": true,
+      "old_late_rows": 0,
+      "new_effect_rows": 1,
+      "recovered_attempt": 2
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_attempt_timeout_is_retryable_but_parent_timeout_is_not",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.022448,
+    "observations": {
+      "attempt_recovered": true,
+      "task_expiry_propagated": true
+    },
+    "trace_events": 17,
+    "trace_counts": {
+      "scope.start": 7,
+      "dependency.attempt": 3,
+      "scope.stopped": 4,
+      "dependency.error": 1,
+      "dependency.backoff": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_child_deadline_does_not_cancel_sibling",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.008738,
+    "observations": {
+      "failed_child": "activity",
+      "unaffected_sibling": "diet"
+    },
+    "trace_events": 4,
+    "trace_counts": {
+      "scope.start": 3,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_control_state_write_failure_remains_recoverable_without_false_success",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.782673,
+    "observations": {
+      "false_success_reported": false,
+      "recovered_attempt": 2,
+      "recovered_status": "succeeded"
+    },
+    "trace_events": 4,
+    "trace_counts": {
+      "scope.start": 4
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_dependency_leaves_parent_time_for_degradation_and_finalization",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.021226,
+    "observations": {
+      "parent_budget": 10,
+      "allocated_dependency_budget": 9.0,
+      "parent_remaining": 0.5,
+      "parent_alive": true
+    },
+    "trace_events": 6,
+    "trace_counts": {
+      "scope.start": 3,
+      "dependency.attempt": 1,
+      "scope.stopped": 2
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_dependency_timeout_allows_next_dependency_with_remaining_budget",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.030395,
+    "observations": {
+      "late_result_rejected": true,
+      "backup_with_remaining_budget": true
+    },
+    "trace_events": 10,
+    "trace_counts": {
+      "scope.start": 5,
+      "dependency.attempt": 2,
+      "scope.stopped": 2,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_expired_queued_job_is_not_started",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.122127,
+    "observations": {
+      "attempts": 0,
+      "status": "timed_out"
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase2DeadlineTests.test_legacy_future_jobs_migrate_without_expiring_before_due_time",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.158992,
+    "observations": {
+      "future_due_preserved": true,
+      "manual_early_run_gets_current_budget": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_model_dependency_timeout_can_use_backup_but_parent_timeout_cannot",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.032598,
+    "observations": {
+      "dependency_expiry_can_fallback": true,
+      "node_or_task_expiry_stops_fallback": true
+    },
+    "trace_events": 29,
+    "trace_counts": {
+      "scope.start": 14,
+      "dependency.attempt": 4,
+      "scope.stopped": 10,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_overall_graph_deadline_prevents_downstream_coordination_and_activation",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.33626,
+    "observations": {
+      "timeout_origin": "task",
+      "coordinator_called": false,
+      "active_plan": false,
+      "run_status": "timed_out"
+    },
+    "trace_events": 12,
+    "trace_counts": {
+      "scope.start": 8,
+      "scope.stopped": 4
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_parent_deadline_dominates_all_children",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.008054,
+    "observations": {
+      "timeout_origin": "task",
+      "children_cannot_extend_parent": true
+    },
+    "trace_events": 12,
+    "trace_counts": {
+      "scope.start": 6,
+      "scope.stopped": 6
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_process_exit_recovery_reconciles_existing_idempotent_effect",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.478947,
+    "observations": {
+      "actual_child_exit": true,
+      "recovered_attempt": 2,
+      "durable_effect_count": 1
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_reclaimed_attempt_never_enters_old_handler_or_overwrites_attempt_status",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.130094,
+    "observations": {
+      "old_handler_calls": 0,
+      "old_attempt_status": "interrupted",
+      "recovered_attempt": 2
+    },
+    "trace_events": 5,
+    "trace_counts": {
+      "scope.start": 4,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_root_entry_deadline_bounds_uncooperative_work_and_rejects_its_late_write",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.104188,
+    "observations": {
+      "deadline_seconds": 0.04,
+      "returned_seconds": 0.045663600001716986,
+      "late_business_rows": 0
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 1,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_running_cancellation_blocks_late_business_write",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.190503,
+    "observations": {
+      "job_status": "cancelled",
+      "late_business_rows": 0
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase2DeadlineTests.test_shutdown_signal_stops_running_job_without_waiting_for_handler",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.168219,
+    "observations": {
+      "shutdown_observed": true,
+      "job_status": "cancelled",
+      "handler_return_required": false
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase2DeadlineTests.test_task_deadline_returns_before_late_handler_and_fences_write",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.208683,
+    "observations": {
+      "deadline_seconds": 0.08,
+      "returned_seconds": 0.10127399998600595,
+      "late_business_rows": 0
+    },
+    "trace_events": 3,
+    "trace_counts": {
+      "scope.start": 2,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_timeout_during_entry_preparation_finalizes_created_run",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.256853,
+    "observations": {
+      "timeout_phase": "entry_preparation",
+      "durable_status": "timed_out",
+      "active_plan": false
+    },
+    "trace_events": 3,
+    "trace_counts": {
+      "scope.start": 2,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_tool_timeout_can_be_reported_to_agent_while_parent_remains_live",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.062998,
+    "observations": {
+      "tool_error": "TOOL_TIMEOUT",
+      "timeout_layer": "tool:history",
+      "parent_alive": true
+    },
+    "trace_events": 3,
+    "trace_counts": {
+      "scope.start": 2,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_transaction_rolls_back_when_deadline_expires_before_commit",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.057458,
+    "observations": {
+      "rows_after_expired_transaction": 0
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 1,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_transient_sqlite_lock_is_classified_without_rerunning_permanent_errors",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.180056,
+    "observations": {
+      "sqlite_busy_retryable": true,
+      "status": "retry"
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_actual_tool_timeout_preserves_success_and_runs_next_tool",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.051828,
+    "observations": {
+      "statuses": [
+        "ok",
+        "unavailable",
+        "ok"
+      ],
+      "failed_tool_code": "DEPENDENCY_TIMEOUT",
+      "next_tool_executed": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_batch_local_deadline_keeps_completed_tool_results",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.058382,
+    "observations": {
+      "first_success_preserved": true,
+      "remaining_status": "TOOL_BATCH_TIMEOUT",
+      "parent_alive": true
+    },
+    "trace_events": 3,
+    "trace_counts": {
+      "scope.start": 2,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_cancelling_generation_prevents_confirming_its_pending_candidate",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 1.236383,
+    "observations": {
+      "cancelled_candidate_blocked": true,
+      "active_version_unchanged": true
+    },
+    "trace_events": 13,
+    "trace_counts": {
+      "scope.start": 13
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_event_coordinator_failure_uses_validated_program_candidate_with_confirmation",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 1.581051,
+    "observations": {
+      "degraded": true,
+      "program_constraints_passed": true,
+      "confirmation_required": true,
+      "applied_after_confirmation": true
+    },
+    "trace_events": 13,
+    "trace_counts": {
+      "scope.start": 13
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_event_required_domain_failure_blocks_candidate_without_changing_plan",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 1.16187,
+    "observations": {
+      "execution_status": "succeeded",
+      "business_status": "blocked",
+      "active_version_unchanged": true
+    },
+    "trace_events": 11,
+    "trace_counts": {
+      "scope.start": 11
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_explicit_review_failure_cannot_be_reported_as_completed_review",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.237348,
+    "observations": {
+      "requested_review_completed": false,
+      "status": "needs_manual_revision"
+    },
+    "trace_events": 4,
+    "trace_counts": {
+      "scope.start": 4
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_mcp_later_failure_preserves_earlier_success",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.010035,
+    "observations": {
+      "calls": [
+        "weather",
+        "restaurants"
+      ],
+      "returned_statuses": [
+        "ok",
+        "unavailable"
+      ],
+      "first_success_preserved": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_node_timeout_blocks_only_required_domain_without_expiring_whole_task",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.329027,
+    "observations": {
+      "origin": "node:activity",
+      "parent_alive": true,
+      "diet_preserved": true,
+      "status": "needs_manual_revision"
+    },
+    "trace_events": 7,
+    "trace_counts": {
+      "scope.start": 6,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_optional_review_failure_still_yields_explicit_degraded_candidate",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.247312,
+    "observations": {
+      "task_status": "waiting_confirmation",
+      "degraded": true,
+      "confirmation_still_required": true
+    },
+    "trace_events": 8,
+    "trace_counts": {
+      "scope.start": 8
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_receipt_reconciliation_prevents_retry_after_effect_was_already_applied",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.113565,
+    "observations": {
+      "reconciled_status": "applied",
+      "replayed_handler_calls": 0,
+      "job_status": "succeeded"
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_required_domain_failure_keeps_other_drafts_but_blocks_confirmation",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.257954,
+    "observations": {
+      "task_status": "needs_manual_revision",
+      "diet_draft_preserved": true,
+      "sleep_draft_preserved": true,
+      "committed": false
+    },
+    "trace_events": 7,
+    "trace_counts": {
+      "scope.start": 7
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_stale_and_duplicate_confirmation_remain_transactionally_safe",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.436184,
+    "observations": {
+      "stale_candidate_blocked": true,
+      "plan_unchanged_after_stale_submit": true,
+      "plan_versions_after_duplicate_confirmation": 1
+    },
+    "trace_events": 17,
+    "trace_counts": {
+      "scope.start": 17
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_weather_primary_failure_uses_backup_and_both_failed_remain_unknown",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.008985,
+    "observations": {
+      "primary_failure": {
+        "primary_attempts": 1,
+        "secondary_attempts": 1,
+        "status": "ok",
+        "fallback_used": true
+      },
+      "both_failed": {
+        "status": "unavailable",
+        "forecast": [],
+        "business_weather_state": "unknown"
+      }
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase3DegradationTests.test_weather_unknown_produces_indoor_candidate_without_route_invention",
+    "phase": "Phase3DegradationTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.256357,
+    "observations": {
+      "sessions": 1,
+      "weather_state": "unknown",
+      "route_status": "indoor",
+      "confirmation_required": true
+    },
+    "trace_events": 5,
+    "trace_counts": {
+      "scope.start": 5
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_circuit_state_and_single_probe_are_shared_across_store_instances",
+    "phase": "Phase4CircuitTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.057671,
+    "observations": {
+      "state_shared": true,
+      "concurrent_probe_rejected": true,
+      "recovered": true
+    },
+    "trace_events": 14,
+    "trace_counts": {
+      "scope.start": 6,
+      "dependency.attempt": 3,
+      "dependency.error": 3,
+      "circuit.open": 1,
+      "circuit.half_open": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_continuous_dependency_failure_opens_then_recovers_via_probe",
+    "phase": "Phase4CircuitTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.055253,
+    "observations": {
+      "dependency_failures": 3,
+      "blocked_without_transport": true,
+      "half_open_recovered": true
+    },
+    "trace_events": 19,
+    "trace_counts": {
+      "scope.start": 9,
+      "dependency.attempt": 4,
+      "dependency.error": 3,
+      "circuit.open": 1,
+      "circuit.half_open": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_healthy_parallel_routes_fit_dependency_capacity_without_losing_candidates",
+    "phase": "Phase4CircuitTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 1.060844,
+    "observations": {
+      "retained_candidates": 6,
+      "successful_route_requests": 12,
+      "peak_http_concurrency": 2
+    },
+    "trace_events": 65,
+    "trace_counts": {
+      "scope.start": 33,
+      "dependency.attempt": 16,
+      "dependency.success": 16
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_inflight_success_does_not_erase_new_rate_limit_pause",
+    "phase": "Phase4CircuitTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.025181,
+    "observations": {
+      "inflight_success_preserves_throttle": true,
+      "recovered_after_retry_after": true
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase4CircuitTests.test_rate_limit_throttles_same_dependency_without_counting_provider_outage",
+    "phase": "Phase4CircuitTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.028478,
+    "observations": {
+      "throttle_respected": true,
+      "outage_failures": 0,
+      "recovered_after_wait": true
+    },
+    "trace_events": 9,
+    "trace_counts": {
+      "scope.start": 5,
+      "dependency.attempt": 2,
+      "dependency.error": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_success_from_old_circuit_generation_cannot_close_new_open_circuit",
+    "phase": "Phase4CircuitTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.037887,
+    "observations": {
+      "old_success_ignored": true,
+      "circuit_still_open": true
+    },
+    "trace_events": 1,
+    "trace_counts": {
+      "circuit.open": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_timed_out_work_retains_bulkhead_slot_until_actual_completion",
+    "phase": "Phase4CircuitTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.069988,
+    "observations": {
+      "late_slot_retained": true,
+      "overload_fast_rejected": true,
+      "slot_recovered": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 1,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_unrelated_dependency_remains_available",
+    "phase": "Phase4CircuitTests",
+    "repetition": 2,
+    "passed": true,
+    "test_wall_seconds": 0.044585,
+    "observations": {
+      "weather_open": true,
+      "model_available": true
+    },
+    "trace_events": 17,
+    "trace_counts": {
+      "scope.start": 8,
+      "dependency.attempt": 4,
+      "dependency.error": 3,
+      "circuit.open": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_auth_error_is_permanent_and_does_not_trip_circuit",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.019739,
+    "observations": {
+      "attempts": 1,
+      "circuit_failures": 0,
+      "retryable": false
+    },
+    "trace_events": 4,
+    "trace_counts": {
+      "scope.start": 2,
+      "dependency.attempt": 1,
+      "dependency.error": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_backup_model_is_explicit_and_each_attempt_is_metered",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.034541,
+    "observations": {
+      "primary_attempts": 3,
+      "backup_attempts": 1,
+      "metered_requests": 4
+    },
+    "trace_events": 17,
+    "trace_counts": {
+      "scope.start": 7,
+      "dependency.attempt": 4,
+      "dependency.error": 3,
+      "dependency.backoff": 2,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_daily_budget_does_not_retry_or_make_network_request",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.014647,
+    "observations": {
+      "physical_requests": 0,
+      "budget_error_propagated": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_model_transient_retry_and_physical_meter",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.018515,
+    "observations": {
+      "physical_requests": 2,
+      "metered_requests": 2,
+      "recovered": true
+    },
+    "trace_events": 9,
+    "trace_counts": {
+      "scope.start": 4,
+      "dependency.attempt": 2,
+      "dependency.error": 1,
+      "dependency.backoff": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_permanent_job_error_is_not_retried",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.120434,
+    "observations": {
+      "job_status": "failed",
+      "handler_calls": 1
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_real_agent_usage_counts_each_transport_attempt",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.304173,
+    "observations": {
+      "persisted_model_usage": 2,
+      "physical_attempts": 2
+    },
+    "trace_events": 8,
+    "trace_counts": {
+      "scope.start": 3,
+      "dependency.attempt": 2,
+      "dependency.error": 1,
+      "dependency.backoff": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_retry_after_respected_without_exceeding_parent_budget",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.02858,
+    "observations": {
+      "short_retry_after_recovered": true,
+      "long_retry_after_attempts": 1,
+      "oversleep_seconds": 0
+    },
+    "trace_events": 14,
+    "trace_counts": {
+      "scope.start": 7,
+      "dependency.attempt": 3,
+      "dependency.error": 2,
+      "dependency.backoff": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase1ClassificationTests.test_transient_job_retries_preserve_deadline_and_stop_at_limit",
+    "phase": "Phase1ClassificationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.160237,
+    "observations": {
+      "job_attempts": 3,
+      "deadline_reset": false,
+      "terminal_status": "failed"
+    },
+    "trace_events": 6,
+    "trace_counts": {
+      "scope.start": 6
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_already_running_old_attempt_cannot_write_after_reclaim",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.200692,
+    "observations": {
+      "old_handler_started": true,
+      "old_late_rows": 0,
+      "new_effect_rows": 1,
+      "recovered_attempt": 2
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_attempt_timeout_is_retryable_but_parent_timeout_is_not",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.023997,
+    "observations": {
+      "attempt_recovered": true,
+      "task_expiry_propagated": true
+    },
+    "trace_events": 17,
+    "trace_counts": {
+      "scope.start": 7,
+      "dependency.attempt": 3,
+      "scope.stopped": 4,
+      "dependency.error": 1,
+      "dependency.backoff": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_child_deadline_does_not_cancel_sibling",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.008432,
+    "observations": {
+      "failed_child": "activity",
+      "unaffected_sibling": "diet"
+    },
+    "trace_events": 4,
+    "trace_counts": {
+      "scope.start": 3,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_control_state_write_failure_remains_recoverable_without_false_success",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.762645,
+    "observations": {
+      "false_success_reported": false,
+      "recovered_attempt": 2,
+      "recovered_status": "succeeded"
+    },
+    "trace_events": 4,
+    "trace_counts": {
+      "scope.start": 4
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_dependency_leaves_parent_time_for_degradation_and_finalization",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.021136,
+    "observations": {
+      "parent_budget": 10,
+      "allocated_dependency_budget": 9.0,
+      "parent_remaining": 0.5,
+      "parent_alive": true
+    },
+    "trace_events": 6,
+    "trace_counts": {
+      "scope.start": 3,
+      "dependency.attempt": 1,
+      "scope.stopped": 2
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_dependency_timeout_allows_next_dependency_with_remaining_budget",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.028864,
+    "observations": {
+      "late_result_rejected": true,
+      "backup_with_remaining_budget": true
+    },
+    "trace_events": 10,
+    "trace_counts": {
+      "scope.start": 5,
+      "dependency.attempt": 2,
+      "scope.stopped": 2,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_expired_queued_job_is_not_started",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.112996,
+    "observations": {
+      "attempts": 0,
+      "status": "timed_out"
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase2DeadlineTests.test_legacy_future_jobs_migrate_without_expiring_before_due_time",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.118087,
+    "observations": {
+      "future_due_preserved": true,
+      "manual_early_run_gets_current_budget": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_model_dependency_timeout_can_use_backup_but_parent_timeout_cannot",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.031359,
+    "observations": {
+      "dependency_expiry_can_fallback": true,
+      "node_or_task_expiry_stops_fallback": true
+    },
+    "trace_events": 29,
+    "trace_counts": {
+      "scope.start": 14,
+      "dependency.attempt": 4,
+      "scope.stopped": 10,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_overall_graph_deadline_prevents_downstream_coordination_and_activation",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.329667,
+    "observations": {
+      "timeout_origin": "task",
+      "coordinator_called": false,
+      "active_plan": false,
+      "run_status": "timed_out"
+    },
+    "trace_events": 11,
+    "trace_counts": {
+      "scope.start": 7,
+      "scope.stopped": 4
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_parent_deadline_dominates_all_children",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.009196,
+    "observations": {
+      "timeout_origin": "task",
+      "children_cannot_extend_parent": true
+    },
+    "trace_events": 12,
+    "trace_counts": {
+      "scope.start": 6,
+      "scope.stopped": 6
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_process_exit_recovery_reconciles_existing_idempotent_effect",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.433513,
+    "observations": {
+      "actual_child_exit": true,
+      "recovered_attempt": 2,
+      "durable_effect_count": 1
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_reclaimed_attempt_never_enters_old_handler_or_overwrites_attempt_status",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.128363,
+    "observations": {
+      "old_handler_calls": 0,
+      "old_attempt_status": "interrupted",
+      "recovered_attempt": 2
+    },
+    "trace_events": 5,
+    "trace_counts": {
+      "scope.start": 4,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_root_entry_deadline_bounds_uncooperative_work_and_rejects_its_late_write",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.107472,
+    "observations": {
+      "deadline_seconds": 0.04,
+      "returned_seconds": 0.0483527000178583,
+      "late_business_rows": 0
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 1,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_running_cancellation_blocks_late_business_write",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.173071,
+    "observations": {
+      "job_status": "cancelled",
+      "late_business_rows": 0
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase2DeadlineTests.test_shutdown_signal_stops_running_job_without_waiting_for_handler",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.167823,
+    "observations": {
+      "shutdown_observed": true,
+      "job_status": "cancelled",
+      "handler_return_required": false
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase2DeadlineTests.test_task_deadline_returns_before_late_handler_and_fences_write",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.187703,
+    "observations": {
+      "deadline_seconds": 0.08,
+      "returned_seconds": 0.08222800001385622,
+      "late_business_rows": 0
+    },
+    "trace_events": 3,
+    "trace_counts": {
+      "scope.start": 2,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_timeout_during_entry_preparation_finalizes_created_run",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.216146,
+    "observations": {
+      "timeout_phase": "entry_preparation",
+      "durable_status": "timed_out",
+      "active_plan": false
+    },
+    "trace_events": 3,
+    "trace_counts": {
+      "scope.start": 2,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_tool_timeout_can_be_reported_to_agent_while_parent_remains_live",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.04902,
+    "observations": {
+      "tool_error": "TOOL_TIMEOUT",
+      "timeout_layer": "tool:history",
+      "parent_alive": true
+    },
+    "trace_events": 3,
+    "trace_counts": {
+      "scope.start": 2,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_transaction_rolls_back_when_deadline_expires_before_commit",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.060965,
+    "observations": {
+      "rows_after_expired_transaction": 0
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 1,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase2DeadlineTests.test_transient_sqlite_lock_is_classified_without_rerunning_permanent_errors",
+    "phase": "Phase2DeadlineTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.179612,
+    "observations": {
+      "sqlite_busy_retryable": true,
+      "status": "retry"
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_actual_tool_timeout_preserves_success_and_runs_next_tool",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.049496,
+    "observations": {
+      "statuses": [
+        "ok",
+        "unavailable",
+        "ok"
+      ],
+      "failed_tool_code": "DEPENDENCY_TIMEOUT",
+      "next_tool_executed": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_batch_local_deadline_keeps_completed_tool_results",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.059107,
+    "observations": {
+      "first_success_preserved": true,
+      "remaining_status": "TOOL_BATCH_TIMEOUT",
+      "parent_alive": true
+    },
+    "trace_events": 3,
+    "trace_counts": {
+      "scope.start": 2,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_cancelling_generation_prevents_confirming_its_pending_candidate",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 1.151457,
+    "observations": {
+      "cancelled_candidate_blocked": true,
+      "active_version_unchanged": true
+    },
+    "trace_events": 13,
+    "trace_counts": {
+      "scope.start": 13
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_event_coordinator_failure_uses_validated_program_candidate_with_confirmation",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 1.548874,
+    "observations": {
+      "degraded": true,
+      "program_constraints_passed": true,
+      "confirmation_required": true,
+      "applied_after_confirmation": true
+    },
+    "trace_events": 13,
+    "trace_counts": {
+      "scope.start": 13
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_event_required_domain_failure_blocks_candidate_without_changing_plan",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 1.170488,
+    "observations": {
+      "execution_status": "succeeded",
+      "business_status": "blocked",
+      "active_version_unchanged": true
+    },
+    "trace_events": 11,
+    "trace_counts": {
+      "scope.start": 11
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_explicit_review_failure_cannot_be_reported_as_completed_review",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.240973,
+    "observations": {
+      "requested_review_completed": false,
+      "status": "needs_manual_revision"
+    },
+    "trace_events": 4,
+    "trace_counts": {
+      "scope.start": 4
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_mcp_later_failure_preserves_earlier_success",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.011283,
+    "observations": {
+      "calls": [
+        "weather",
+        "restaurants"
+      ],
+      "returned_statuses": [
+        "ok",
+        "unavailable"
+      ],
+      "first_success_preserved": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_node_timeout_blocks_only_required_domain_without_expiring_whole_task",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.343047,
+    "observations": {
+      "origin": "node:activity",
+      "parent_alive": true,
+      "diet_preserved": true,
+      "status": "needs_manual_revision"
+    },
+    "trace_events": 7,
+    "trace_counts": {
+      "scope.start": 6,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_optional_review_failure_still_yields_explicit_degraded_candidate",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.271563,
+    "observations": {
+      "task_status": "waiting_confirmation",
+      "degraded": true,
+      "confirmation_still_required": true
+    },
+    "trace_events": 8,
+    "trace_counts": {
+      "scope.start": 8
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_receipt_reconciliation_prevents_retry_after_effect_was_already_applied",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.118866,
+    "observations": {
+      "reconciled_status": "applied",
+      "replayed_handler_calls": 0,
+      "job_status": "succeeded"
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 2
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_required_domain_failure_keeps_other_drafts_but_blocks_confirmation",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.256628,
+    "observations": {
+      "task_status": "needs_manual_revision",
+      "diet_draft_preserved": true,
+      "sleep_draft_preserved": true,
+      "committed": false
+    },
+    "trace_events": 7,
+    "trace_counts": {
+      "scope.start": 7
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_stale_and_duplicate_confirmation_remain_transactionally_safe",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.424313,
+    "observations": {
+      "stale_candidate_blocked": true,
+      "plan_unchanged_after_stale_submit": true,
+      "plan_versions_after_duplicate_confirmation": 1
+    },
+    "trace_events": 17,
+    "trace_counts": {
+      "scope.start": 17
+    }
+  },
+  {
+    "id": "Phase3DegradationTests.test_weather_primary_failure_uses_backup_and_both_failed_remain_unknown",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.009467,
+    "observations": {
+      "primary_failure": {
+        "primary_attempts": 1,
+        "secondary_attempts": 1,
+        "status": "ok",
+        "fallback_used": true
+      },
+      "both_failed": {
+        "status": "unavailable",
+        "forecast": [],
+        "business_weather_state": "unknown"
+      }
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase3DegradationTests.test_weather_unknown_produces_indoor_candidate_without_route_invention",
+    "phase": "Phase3DegradationTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.285499,
+    "observations": {
+      "sessions": 1,
+      "weather_state": "unknown",
+      "route_status": "indoor",
+      "confirmation_required": true
+    },
+    "trace_events": 5,
+    "trace_counts": {
+      "scope.start": 5
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_circuit_state_and_single_probe_are_shared_across_store_instances",
+    "phase": "Phase4CircuitTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.0654,
+    "observations": {
+      "state_shared": true,
+      "concurrent_probe_rejected": true,
+      "recovered": true
+    },
+    "trace_events": 14,
+    "trace_counts": {
+      "scope.start": 6,
+      "dependency.attempt": 3,
+      "dependency.error": 3,
+      "circuit.open": 1,
+      "circuit.half_open": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_continuous_dependency_failure_opens_then_recovers_via_probe",
+    "phase": "Phase4CircuitTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.049602,
+    "observations": {
+      "dependency_failures": 3,
+      "blocked_without_transport": true,
+      "half_open_recovered": true
+    },
+    "trace_events": 19,
+    "trace_counts": {
+      "scope.start": 9,
+      "dependency.attempt": 4,
+      "dependency.error": 3,
+      "circuit.open": 1,
+      "circuit.half_open": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_healthy_parallel_routes_fit_dependency_capacity_without_losing_candidates",
+    "phase": "Phase4CircuitTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 1.055934,
+    "observations": {
+      "retained_candidates": 6,
+      "successful_route_requests": 12,
+      "peak_http_concurrency": 2
+    },
+    "trace_events": 65,
+    "trace_counts": {
+      "scope.start": 33,
+      "dependency.attempt": 16,
+      "dependency.success": 16
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_inflight_success_does_not_erase_new_rate_limit_pause",
+    "phase": "Phase4CircuitTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.024919,
+    "observations": {
+      "inflight_success_preserves_throttle": true,
+      "recovered_after_retry_after": true
+    },
+    "trace_events": 0,
+    "trace_counts": {}
+  },
+  {
+    "id": "Phase4CircuitTests.test_rate_limit_throttles_same_dependency_without_counting_provider_outage",
+    "phase": "Phase4CircuitTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.029129,
+    "observations": {
+      "throttle_respected": true,
+      "outage_failures": 0,
+      "recovered_after_wait": true
+    },
+    "trace_events": 9,
+    "trace_counts": {
+      "scope.start": 5,
+      "dependency.attempt": 2,
+      "dependency.error": 1,
+      "dependency.success": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_success_from_old_circuit_generation_cannot_close_new_open_circuit",
+    "phase": "Phase4CircuitTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.035195,
+    "observations": {
+      "old_success_ignored": true,
+      "circuit_still_open": true
+    },
+    "trace_events": 1,
+    "trace_counts": {
+      "circuit.open": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_timed_out_work_retains_bulkhead_slot_until_actual_completion",
+    "phase": "Phase4CircuitTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.076155,
+    "observations": {
+      "late_slot_retained": true,
+      "overload_fast_rejected": true,
+      "slot_recovered": true
+    },
+    "trace_events": 2,
+    "trace_counts": {
+      "scope.start": 1,
+      "scope.stopped": 1
+    }
+  },
+  {
+    "id": "Phase4CircuitTests.test_unrelated_dependency_remains_available",
+    "phase": "Phase4CircuitTests",
+    "repetition": 3,
+    "passed": true,
+    "test_wall_seconds": 0.073669,
+    "observations": {
+      "weather_open": true,
+      "model_available": true
+    },
+    "trace_events": 17,
+    "trace_counts": {
+      "scope.start": 8,
+      "dependency.attempt": 4,
+      "dependency.error": 3,
+      "circuit.open": 1,
+      "dependency.success": 1
+    }
+  }
+]

@@ -4,12 +4,14 @@
 
 **用多智能体协调运动、饮食与睡眠，让个人计划持续跟上生活变化。**
 
-An event-driven health personal agent with LangGraph orchestration, persistent memory and MCP tools.
+An event-driven health personal agent with multi-agent orchestration, long-term memory and a bounded, recoverable runtime.
 
 <img alt="Python 3.13" src="https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white" />
 <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-Orchestration-171719" />
 <img alt="MCP tools" src="https://img.shields.io/badge/MCP-Read--only%20Tools-FDA7CE?labelColor=171719" />
 <img alt="Personal Agent" src="https://img.shields.io/badge/Personal%20Agent-Persistent%20State-DFFF74?labelColor=171719" />
+<img alt="90 regression checks" src="https://img.shields.io/badge/Regression-90%20passing-DFFF74?labelColor=171719" />
+<img alt="153 controlled fault checks" src="https://img.shields.io/badge/Fault%20checks-153%2F153-FDA7CE?labelColor=171719" />
 
 </div>
 
@@ -17,6 +19,8 @@ An event-driven health personal agent with LangGraph orchestration, persistent m
   <a href="#why-simon">项目定位</a> ·
   <a href="#architecture">多智能体架构</a> ·
   <a href="#memory">记忆管理</a> ·
+  <a href="#runtime">运行时保障</a> ·
+  <a href="#evaluation">评测证据</a> ·
   <a href="#quickstart">快速开始</a> ·
   <a href="#scope">功能支持</a>
 </p>
@@ -40,14 +44,15 @@ Simon 将这句话作为日程变化处理：提取事件、识别冲突、按�
 
 ## 工程重点
 
-| 核心问题 | Simon 的实现 |
+| 架构能力 | 实现机制 |
 | --- | --- |
-| **如何组织多角色协作？** | 两张显式 LangGraph：健康任务图负责规划，事件图负责增量调整；按领域分流、并行执行、状态汇合。 |
-| **如何接续用户的生活？** | 持久化 Session / Goal / Task，将日程事件、候选行动、执行反馈和复盘关联起来。 |
-| **如何处理窗口外的信息？** | 角色 ContextBuilder、跨任务偏好、原始存档及参数化历史补查，支持在工具循环中继续取证。 |
-| **如何让建议落到真实环境？** | 通过 MCP 查询天气、POI、餐馆和双向步行路线；以候选 ID、来源、时效和预算约束生成计划。 |
-| **如何控制模型行动？** | Pydantic 输出契约、程序校验、有限返工、检查点、人工确认及分项自动调整授权。 |
-| **如何持续执行又避免重复？** | SQLite 持久任务、租约、幂等键、有限重试与依赖版本检查；模型/网络请求在业务锁外运行。 |
+| **Multi-Agent Orchestration** | 双 LangGraph 编排完整规划与事件增量调整；领域条件路由、并行分支、reducer 汇合、有限协调返工。 |
+| **Persistent Personal State** | Session / Goal / Task 持续状态，将对话、日程事件、候选行动、执行反馈与复盘关联。 |
+| **Context & Memory** | 角色独立 messages、ContextBuilder、偏好生命周期与原文版本存档；工具循环支持按需历史补查。 |
+| **Grounded Planning** | MCP 获取天气、POI、餐馆与双向步行路线；程序校验候选 ID、证据时效、行程预算与量化口径。 |
+| **Controlled Actions** | Pydantic 契约、工具白名单、程序校验、interrupt / resume、分项自动授权和事务版本检查。 |
+| **Recoverable Execution** | 持久 Job、租约与执行代次、取消、幂等回执；模型与网络调用在业务锁外运行。 |
+| **Runtime Resilience** | 分层 Deadline、有限重试、备用源、领域失败隔离、依赖熔断与并发控制；迟到结果不能绕过提交检查。 |
 
 <a id="architecture"></a>
 ## 多智能体架构
@@ -122,6 +127,49 @@ flowchart TB
 
 实现入口：[MCP 服务](app/integrations/mcp_server.py) · [天气适配](app/integrations/weather_providers.py) · [天气规则](app/multi_agent/weather_rules.py) · [量化](app/multi_agent/quantification.py)
 
+<a id="runtime"></a>
+## 有执行边界的 Agent Runtime
+
+模型负责理解、选择与解释；运行时负责时间、权限、恢复和提交。重试、工具补查与备用源共享父级剩余预算，不能通过重新调用延长整次任务。
+
+| 执行边界 | 默认预算 | 失败处理 |
+| --- | ---: | --- |
+| 整体任务 | 240 s | 停止后续调度与提交，保存终态或核对持久回执 |
+| 领域 / 角色节点 | 80 s | 必需领域失败阻断候选；辅助复盘可明确降级 |
+| 单工具 | 40 s | 保留已完成证据，反馈缺项，其他工具按剩余预算继续 |
+| 单依赖，含重试与退避 | 35 s | 瞬时错误有限重试，父级允许时才切备用源 |
+| 单次模型 / 外部 HTTP | 20 / 10 s | 每次尝试独立计量，仍受全部父级期限约束 |
+
+- **依赖隔离：** 模型、天气与地图分别管理健康状态。持续依赖故障触发熔断，冷却后有限探测；429按 `Retry-After` 暂停，不计为业务或模型参数错误。
+- **部分成功：** MCP 后续工具失败不覆盖已有结果。缺少天气时生成带说明的室内候选；必需领域未完成时保留有效草稿，停止不完整候选的提交。
+- **取消与恢复：** 业务事务提交前核对期限、取消标记、owner 与 attempt。旧执行迟到、重复确认和进程退出后的重放均受版本与幂等约束。
+- **未知结果核对：** 已完成的合法提交通过持久 action 回执恢复；超时不等于撤回此前已经生效的动作。
+
+实现入口：[执行 Scope](app/execution.py) · [依赖控制器](app/resilience.py) · [运行时设计](docs/reliability.md)
+
+<a id="evaluation"></a>
+## 故障注入与可复现验证
+
+**51 个独立场景 × 3 轮 = 153 次工程断言检查，全部通过；完整回归 90 项通过。**
+
+| 评测层 | 场景数 | 检查次数 | 未通过 |
+| --- | ---: | ---: | ---: |
+| 错误分类、请求重试与额度计量 | 8 | 24 | 0 |
+| 分层期限、取消、租约与恢复 | 21 | 63 | 0 |
+| 部分成功、业务降级与提交安全 | 14 | 42 | 0 |
+| 依赖熔断、限流与并发隔离 | 8 | 24 | 0 |
+
+覆盖 HTTP 429 / 503、慢响应、工具部分失败、必需领域失败、任务取消、旧执行回流、SQLite 锁竞争、重复提交与实际子进程退出恢复。依赖响应使用脚本注入，时间控制结合虚拟时钟与真实短时等待，业务数据写入隔离 SQLite。
+
+这些结果验证指定故障下的恢复行为和状态不变量，不代表生产任务成功率或真实模型准确率。本轮未调用付费模型与外部 API。
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 -B -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe -X utf8 -B evals/run_fault_evaluation.py --repetitions 3 --output outputs/evaluation/my-fault-run
+```
+
+公开证据：[评测说明](docs/evaluation.md) · [机器可读汇总](evals/results/resilience-20261114/summary.json) · [逐例观察](evals/results/resilience-20261114/cases.json) · [故障场景源码](tests/test_resilience.py)
+
 <a id="quickstart"></a>
 ## 快速开始
 
@@ -149,6 +197,8 @@ Copy-Item .env.example .env
 
 ```text
 app/
+├── execution.py     # 继承期限、取消、执行范围与迟到结果隔离
+├── resilience.py    # 依赖分类、有限重试、熔断与并发控制
 ├── personal/        # 持续会话、目标、事项、事件图、任务与反馈
 ├── multi_agent/     # 健康图、State、角色、上下文、规则与工具循环
 ├── integrations/    # 本地 stdio MCP 与地图/天气/搜索适配
@@ -157,6 +207,8 @@ app/
 frontend/mobile/vivid/   # 对话式界面、毛绒伙伴与动态玻璃
 android/                 # Android WebView 与设备能力适配
 scripts/                 # 示例数据初始化
+tests/                   # 输入契约、工具权限与分层故障场景
+evals/                   # 故障注入执行器与公开评测记录
 docs/                    # 架构、记忆、上手及实现范围
 ```
 
@@ -171,6 +223,8 @@ docs/                    # 架构、记忆、上手及实现范围
 | 日程变化 | 事件解析、冲突分析、候选调整、分项授权与执行反馈 |
 | 地图与天气 | 高德 POI / 餐馆 / 步行路线；Open-Meteo 主天气源与高德回退 |
 | 个人记忆 | 偏好生命周期、原文存档、版本查询与 Agent 按需补查 |
+| 运行时保障 | 分层期限、有限重试、备用源、熔断、领域隔离、取消与执行代次保护 |
+| 工程验证 | 51个故障场景、三轮153次检查；90项完整回归 |
 | Web | 对话、日程、记录、权限和提醒收件箱 |
 | Android（实验性） | WebView、单次定位、日历、筛选通知与计步适配；真机兼容性待验证 |
 | 提醒 | 持久收件箱、前台接收与回执；后台推送和精确闹钟待接入 |

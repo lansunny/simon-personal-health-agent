@@ -1,0 +1,80 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 240,
+    "requested_seconds": 240
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:analysis",
+    "budget_seconds": 80,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:router",
+    "budget_seconds": 80,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:activity",
+    "budget_seconds": 80,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:sleep",
+    "budget_seconds": 80,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:diet",
+    "budget_seconds": 80,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:coordinator",
+    "budget_seconds": 80,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 240,
+    "requested_seconds": 240
+  },
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 240.0,
+    "requested_seconds": 240.0
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:activity",
+    "budget_seconds": 80,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:coordinator",
+    "budget_seconds": 80,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "control",
+    "budget_seconds": 0.5,
+    "requested_seconds": 0.5
+  },
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 240,
+    "requested_seconds": 240
+  }
+]

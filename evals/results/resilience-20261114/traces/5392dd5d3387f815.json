@@ -1,0 +1,26 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 10,
+    "requested_seconds": 10
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:activity",
+    "budget_seconds": 1,
+    "requested_seconds": 1
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "node:activity",
+    "retryable": false
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:diet",
+    "budget_seconds": 3,
+    "requested_seconds": 3
+  }
+]

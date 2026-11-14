@@ -1,0 +1,38 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 239.974271,
+    "requested_seconds": 239.974271
+  },
+  {
+    "event": "scope.start",
+    "layer": "control",
+    "budget_seconds": 0.5,
+    "requested_seconds": 0.5
+  },
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 239.947582,
+    "requested_seconds": 239.947582
+  },
+  {
+    "event": "scope.start",
+    "layer": "control",
+    "budget_seconds": 0.5,
+    "requested_seconds": 0.5
+  },
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 239.922341,
+    "requested_seconds": 239.922341
+  },
+  {
+    "event": "scope.start",
+    "layer": "control",
+    "budget_seconds": 0.5,
+    "requested_seconds": 0.5
+  }
+]

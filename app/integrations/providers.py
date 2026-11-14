@@ -5,13 +5,21 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 from app.config import settings
+from app.execution import ExecutionStopped,remaining,check,scope
+from app.resilience import controller,identity,DependencyFailure
+from urllib.parse import urlparse
+from contextvars import copy_context
 
 
 def fetch(url, body=None):
     payload = json.dumps(body).encode() if body is not None else None
     request = Request(url, data=payload, headers={'Content-Type': 'application/json', 'User-Agent': 'Simon-Learning/1.0'})
-    with urlopen(request, timeout=12) as response:
-        return json.load(response)
+    host=urlparse(url).hostname or 'unknown'
+    provider='amap' if host.endswith('amap.com') else 'open_meteo' if host.endswith('open-meteo.com') else 'search'
+    def invoke():
+        with urlopen(request, timeout=remaining(settings.external_attempt_timeout_seconds)) as response:
+            return json.load(response)
+    return controller().call(identity('http:'+provider,provider,settings.amap_api_key if provider=='amap' else ''),invoke)
 
 
 def result(status, data=None, sources=None, message=''):
@@ -75,7 +83,17 @@ def ingredients(query: str = ''):
 def execute(name, arguments):
     allowed = {'weather': weather, 'search': search, 'venues': venues, 'ingredients': ingredients, 'outing': outing, 'restaurants': restaurants}
     try:
-        return allowed[name](**arguments)
+        # 父进程只传绝对期限和健康状态库路径，不传模型密钥或用户档案。
+        import os
+        deadline=os.getenv('SIMON_MCP_DEADLINE_AT')
+        seconds=(datetime.fromisoformat(deadline)-datetime.now(timezone.utc)).total_seconds() if deadline else settings.tool_timeout_seconds
+        with scope('tool:'+name,min(seconds,settings.tool_timeout_seconds)):
+            return allowed[name](**arguments)
+    except ExecutionStopped as exc:
+        if not exc.layer.startswith('tool:'):raise
+        return {**result('unavailable',message='工具执行超过时间预算。'),'code':'TOOL_TIMEOUT'}
+    except DependencyFailure as exc:
+        return {**result('unavailable',message='工具依赖暂不可用。'),**exc.details()}
     except Exception:
         # 不回传带查询 Key 的 URL 或原始网络异常。
         return result('unavailable', message='工具暂不可用，请稍后重试或手动补充信息。')
@@ -148,6 +166,8 @@ def _discover(city='', place_name='', start_place='', latitude=None, longitude=N
                 path = paths[0]
                 return {'status': 'ok', 'distance_m': int(path['distance']), 'duration_seconds': int(path['duration']),
                         'instructions': [step.get('instruction', '') for step in path.get('steps', [])][:30]}
+            except ExecutionStopped:
+                raise
             except Exception:
                 return {'status': 'unavailable'}
 
@@ -157,12 +177,17 @@ def _discover(city='', place_name='', start_place='', latitude=None, longitude=N
             return candidate
 
         # 最多六个候选；网络并发仅用于缩短等待，不改变 Agent 的选择职责。
-        with ThreadPoolExecutor(max_workers=6) as pool:
-            data['candidates'] = list(pool.map(attach_routes, candidates[:6]))
+        with ThreadPoolExecutor(max_workers=min(6,settings.dependency_max_inflight)) as pool:
+            futures=[pool.submit(copy_context().run,attach_routes,c) for c in candidates[:6]]
+            data['candidates'] = [future.result() for future in futures]
         data['origin'] = origin
         sources.append({'title': '高德 POI 与双向步行路径', 'url': 'https://www.amap.com/'})
         return result('ok' if candidates else 'empty', data, sources,
                       f'找到 {len(candidates)} 个真实候选，由' + ('饮食' if dining else '运动') + ' Agent 比较选择。营业、菜单、费用和预约情况需向商家确认。')
+    except ExecutionStopped:
+        raise
+    except DependencyFailure as exc:
+        return {**result('partial' if data.get('candidates') else 'unavailable',data,sources,'部分环境证据未取得，不能据此确认可执行路线。'),**exc.details()}
     except ValueError as exc:
         return result('provider_error', data, sources, amap_error(str(exc)))
     except Exception:

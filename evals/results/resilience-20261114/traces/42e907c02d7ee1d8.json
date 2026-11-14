@@ -1,0 +1,104 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 35,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 10,
+    "requested_seconds": 10
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "weather",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.error",
+    "code": "DEPENDENCY_TIMEOUT",
+    "dependency": "weather",
+    "retryable": true,
+    "http_status": null,
+    "attempt": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 35,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 10,
+    "requested_seconds": 10
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "weather",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.error",
+    "code": "DEPENDENCY_TIMEOUT",
+    "dependency": "weather",
+    "retryable": true,
+    "http_status": null,
+    "attempt": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 35,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 10,
+    "requested_seconds": 10
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "weather",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.error",
+    "code": "DEPENDENCY_TIMEOUT",
+    "dependency": "weather",
+    "retryable": true,
+    "http_status": null,
+    "attempt": 1
+  },
+  {
+    "event": "circuit.open",
+    "dependency": "weather",
+    "failures": 3
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 35,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 10,
+    "requested_seconds": 10
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "model",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "model",
+    "attempts": 1
+  }
+]

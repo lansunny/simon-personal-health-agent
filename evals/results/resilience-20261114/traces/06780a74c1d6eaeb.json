@@ -1,0 +1,14 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 2,
+    "requested_seconds": 2
+  },
+  {
+    "event": "scope.start",
+    "layer": "tool-batch",
+    "budget_seconds": 0.09,
+    "requested_seconds": 0.09
+  }
+]

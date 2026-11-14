@@ -81,12 +81,24 @@ def create_app(data_dir=None):
     from fastapi.responses import JSONResponse
     from app.multi_agent.runners.deepseek import ModelCallError
     from app.errors import BudgetExceeded
+    from app.execution import ExecutionStopped
+    import sqlite3
+    @app.exception_handler(sqlite3.OperationalError)
+    async def storage_unavailable(request,exc):
+        transient=getattr(exc,'sqlite_errorcode',None) in (sqlite3.SQLITE_BUSY,sqlite3.SQLITE_LOCKED,sqlite3.SQLITE_IOERR)
+        return JSONResponse(status_code=503 if transient else 500,content={
+            'detail':'存储暂未完成操作，请先核对任务与计划状态再决定是否重试。',
+            'code':'STATE_UNAVAILABLE' if transient else 'STATE_ERROR','effect_status':'unknown'})
+    @app.exception_handler(ExecutionStopped)
+    async def execution_stopped(request,exc):
+        return JSONResponse(status_code=504 if exc.code=='DEADLINE_EXCEEDED' else 409,
+                            content={'detail':str(exc),**exc.details(),'effect_status':'reconcile_required'})
     @app.exception_handler(BudgetExceeded)
     async def daily_budget_exceeded(request,exc):
         return JSONResponse(status_code=429,content={'detail':str(exc),'code':'daily_budget_exceeded','budget':exc.details()})
     @app.exception_handler(ModelCallError)
     async def model_error(request,exc):
-        return JSONResponse(status_code=502,content={'detail':str(exc)})
+        return JSONResponse(status_code=502,content={'detail':str(exc),**exc.details()})
     @app.exception_handler(Conflict)
     async def conflict(request,exc):
         return JSONResponse(status_code=409,content={'detail':str(exc)})

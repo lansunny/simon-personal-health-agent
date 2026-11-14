@@ -1,0 +1,2 @@
+# Optional scorer dependency; application dependencies remain in agent.txt/web.txt.
+jsonschema==4.26.0

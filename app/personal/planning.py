@@ -8,6 +8,7 @@ from app.multi_agent.state import ActivityAdvice,DietAdvice,SleepAdvice,Plan
 from app.multi_agent.quantification import attach_quantification,quantity_changes
 from app.multi_agent.dining import attach_dining
 from app.personal.schedule_engine import detect_impact,reconcile,validate_candidate,normalize
+from app.multi_agent.execution import invoke_role,role_failure
 
 
 def dt(value):return datetime.fromisoformat(value)
@@ -21,6 +22,8 @@ def adapt_schedule(plan,events,policy,profile,now):
 
 
 class EventState(TypedDict,total=False):
+    role_failures:Annotated[list[dict],operator.add]
+    degraded:bool
     event:dict
     events:list[dict]
     base_plan:dict
@@ -80,12 +83,18 @@ def build_event_graph(runner,memory,environment=None,read_access=None,checkpoint
             if read_access:
                 from app.personal.capabilities import PersonalReadAccess
                 extras.update(PersonalReadAccess(read_access.continuity,read_access.session_id,read_access.goal_id,role).bindings())
-            result=runner.run(role,context,schema,trace=trace,retrieval=memory.agent_access(role,state['now'][:10],context),extra_bindings=extras)
+            try:result=invoke_role(runner,role,context,schema,trace=trace,retrieval=memory.agent_access(role,state['now'][:10],context),extra_bindings=extras)
+            except Exception as exc:return {'role_failures':[role_failure(role,exc)],'traces':trace+[role+': 领域未完成，候选不得自动生效']}
             return {'role_results':[{'role':role,'result':result}],'traces':trace}
         return run
 
     def coordinate(state):
         results={r['role']:r['result'] for r in state.get('role_results',[])}
+        if state.get('role_failures'):
+            return {'candidate':state['base_plan'],'changes':[],
+                    'unresolved':['必需领域未完成，保留有效草稿并等待重新处理。'],
+                    'approval_requirements':[],'degraded':False,
+                    'traces':['event: 必需领域失败，阻断候选，正式计划未改变']}
         evidence={e.get('id',str(i)):e for i,e in enumerate(state.get('external_evidence',[])+(environment.evidence if environment else []))}
         evidence=list(evidence.values())
         candidate,changes,unresolved,requirements=reconcile(state['base_plan'],state['events'],state['event'],state['profile'],state['policy'],dt(state['now']),evidence,results,state.get('preferred_slots'))
@@ -99,9 +108,15 @@ def build_event_graph(runner,memory,environment=None,read_access=None,checkpoint
                      'external_evidence':evidence,'life_event':state['event'],'impact':state['impact'],
                      'as_of':state['now'][:10],'validation_errors':unresolved,'proposed_changes':changes}
             context,_=ContextBuilder().build('coordinator',context)
-            result=runner.run('coordinator',context,Plan,trace=trace,extra_bindings=environment.bindings('coordinator') if environment else None)
+            try:result=invoke_role(runner,'coordinator',context,Plan,trace=trace,extra_bindings=environment.bindings('coordinator') if environment else None)
+            except Exception as exc:
+                failure=role_failure('coordinator',exc)
+                # 时间解由确定性reconcile产生；解释失败不伪造模型结论，仍经下面全部规则校验。
+                result={'rationale':'本候选依据程序时间约束生成，协调解释暂不可用。'}
+                state={**state,'degraded':True}
+                trace.append('coordinator: '+failure['code']+'，使用已验证的程序时间解')
             for role,key in [('diet','diet_suggestions'),('activity','activity_suggestions'),('sleep','sleep_suggestions')]:
-                if role in results:candidate[key]=result.get(key,[])
+                if role in results:candidate[key]=result.get(key,results[role].get('suggestions',candidate.get(key,[])))
             candidate['rationale']=result['rationale']
         if read_access and results.get('diet',{}).get('meal_choices'):
             from app.personal.nutrition import bind_meals
@@ -116,6 +131,7 @@ def build_event_graph(runner,memory,environment=None,read_access=None,checkpoint
         errors=validate_candidate(candidate,state['events'],state['profile'],state['policy'],changes,dt(state['now']))
         candidate['schedule_conflicts']=list(dict.fromkeys(unresolved+errors))
         return {'candidate':candidate,'changes':changes,'unresolved':candidate['schedule_conflicts'],'approval_requirements':requirements,
+                'degraded':state.get('degraded',False),
                 'used_environment_evidence':evidence,
                 'traces':trace+['event: 程序完成时间、来源、分段和量化校验']}
 

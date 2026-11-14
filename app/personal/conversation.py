@@ -8,8 +8,10 @@ from app.personal.capabilities import PersonalReadAccess
 from app.multi_agent.context_builder import ContextBuilder
 from app.personal.location_conversation import nearby_requests,asks_location_status,location_reply,collect_nearby
 from app.personal.local_replies import local_reply
+from app.execution import task_execution
 
 
+@task_execution
 def chat(agent,body):
     continuity=agent.continuity
     session=continuity.session(timezone_name=body.timezone_name,session_id=body.session_id)
@@ -64,7 +66,7 @@ def chat(agent,body):
             continuity.message(session_id,'assistant',run['reply'],run['id'])
             agent.update_live(session_id,goal_id)
             return {'session_id':session_id,'goal_id':goal_id,'reply':run['reply'],'run':run}
-    access=PersonalReadAccess(continuity,session_id,goal_id)
+    access=PersonalReadAccess(continuity,session_id,goal_id,role='personal_supervisor')
     context=access.continuity.working_context(session_id,goal_id)
     text=body.message.strip()
     if queries:
@@ -151,7 +153,7 @@ def chat(agent,body):
                  'dialogue':[{'role':m['role'],'content':m['content'][:800]} for m in continuity.messages(session_id,10)],
                  'records':agent.store.records_range((datetime.fromisoformat(today)-timedelta(days=6)).date().isoformat(),today)}
         initial,_=ContextBuilder().build('advisor',initial)
-        bindings={**access.bindings(),**environment.bindings('advisor')}
+        bindings={**PersonalReadAccess(continuity,session_id,goal_id,role='advisor').bindings(),**environment.bindings('advisor')}
         result=agent._runner(body.mode).run('advisor',initial,AdviceAnswer,
                   retrieval=agent.service.memory.agent_access('advisor',today,initial),extra_bindings=bindings)
         reply=result['text'];extra['evidence_ids']=result.get('evidence_ids',[])

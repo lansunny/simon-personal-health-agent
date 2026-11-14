@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="408" viewBox="0 0 1200 408" role="img" aria-labelledby="title desc">
-  <title id="title">Simon — Health Personal Agent</title><desc id="desc">LangGraph multi-agent coordination, persistent memory and controlled actions.</desc>
+  <title id="title">Simon — Health Personal Agent</title><desc id="desc">LangGraph multi-agent coordination, persistent memory, controlled actions and a recoverable runtime.</desc>
   <defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#171719" opacity=".08"/></pattern></defs>
   <rect width="1200" height="408" rx="28" fill="#faf8f2"/>
   <rect x="748" width="452" height="408" rx="28" fill="#fda7ce"/>
@@ -9,7 +9,7 @@
     <text x="52" y="58" font-size="13" font-weight="700" letter-spacing="2">PERSONAL AGENT / MULTI-AGENT SYSTEM</text>
     <text x="48" y="183" font-size="112" font-weight="800" letter-spacing="-7">simon</text><circle cx="393" cy="157" r="13" fill="#c5ef45"/>
     <text x="54" y="240" font-size="28" font-weight="600">让健康计划，接得住生活的变化。</text>
-    <text x="54" y="284" font-size="18" fill="#5c5a5d">LangGraph orchestration · Persistent memory · MCP tools</text>
+    <text x="54" y="284" font-size="18" fill="#5c5a5d">LangGraph agents · Long-term memory · Resilient runtime</text>
     <rect x="52" y="324" width="641" height="44" rx="22" fill="#171719"/>
     <text x="78" y="352" font-size="15" fill="#dfff74" font-weight="600">EVENT → CONTEXT → AGENTS → REVIEWABLE ACTION</text>
     <rect x="850" y="49" width="236" height="54" rx="15" fill="#171719"/>

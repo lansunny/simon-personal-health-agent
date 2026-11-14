@@ -1,0 +1,101 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 5,
+    "requested_seconds": 5
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 4.5,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 0.5,
+    "requested_seconds": 0.5
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "slow-first",
+    "attempt": 1
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "attempt",
+    "retryable": false
+  },
+  {
+    "event": "dependency.error",
+    "code": "DEPENDENCY_TIMEOUT",
+    "dependency": "slow-first",
+    "retryable": true,
+    "http_status": null,
+    "attempt": 1
+  },
+  {
+    "event": "dependency.backoff",
+    "dependency": "slow-first",
+    "seconds": 0.25
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 0.5,
+    "requested_seconds": 0.5
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "slow-first",
+    "attempt": 2
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "slow-first",
+    "attempts": 2
+  },
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 0.1,
+    "requested_seconds": 0.1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 0.09000000000002047,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 0.09000000000003183,
+    "requested_seconds": 0.09000000000003183
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "root-expired",
+    "attempt": 1
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  }
+]

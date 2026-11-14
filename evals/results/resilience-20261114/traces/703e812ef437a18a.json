@@ -1,0 +1,360 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 5,
+    "requested_seconds": 5
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 4.499751599994488,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 4.494015000003856,
+    "requested_seconds": 4.494015000003856
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 4.401490410001133,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 4.400871710007777,
+    "requested_seconds": 4.400871710007777
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 4.309418879990699,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 4.308863679994829,
+    "requested_seconds": 4.308863679994829
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 4.217349059993285,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 4.216678859986132,
+    "requested_seconds": 4.216678859986132
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 4.125154409988317,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 4.124933819985017,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 4.1244069099775515,
+    "requested_seconds": 4.1244069099775515
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 4.124093319987878,
+    "requested_seconds": 4.124093319987878
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 4.032065879987203,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 4.031402179971337,
+    "requested_seconds": 4.031402179971337
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 4.018397220000042,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 4.017521320027299,
+    "requested_seconds": 4.017521320027299
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 3.939970230002655,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 3.9394088300177827,
+    "requested_seconds": 3.9394088300177827
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 3.9260998799989464,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 3.9254650799848605,
+    "requested_seconds": 3.9254650799848605
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 3.8478263399912978,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 3.8472149400040507,
+    "requested_seconds": 3.8472149400040507
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 3.8340362699964317,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 3.8334478699835017,
+    "requested_seconds": 3.8334478699835017
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 3.7556940599897644,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 3.755133959959494,
+    "requested_seconds": 3.755133959959494
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 3.741481349998503,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 3.740915150003275,
+    "requested_seconds": 3.740915150003275
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 3.6635511599859454,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 3.662998459971277,
+    "requested_seconds": 3.662998459971277
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 3.6495569700084163,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 3.6489802700234577,
+    "requested_seconds": 3.6489802700234577
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "http:amap:f7e0e8af5bd07042",
+    "attempts": 1
+  }
+]

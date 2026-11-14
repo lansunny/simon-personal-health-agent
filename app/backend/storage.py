@@ -43,11 +43,15 @@ class Store:
 
     @contextmanager
     def connection(self):
-        db = sqlite3.connect(self.path, timeout=30)
+        from app.execution import remaining,check
+        db = sqlite3.connect(self.path, timeout=max(0.001,remaining(30)))
         db.row_factory = sqlite3.Row
         try:
             with db:
                 yield db
+                if db.total_changes:
+                    check(db)
+                    db.execute('PRAGMA busy_timeout='+str(max(1,int(remaining(30)*1000))))
         finally:
             db.close()
 

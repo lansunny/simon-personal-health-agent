@@ -13,6 +13,9 @@
 | 地理环境 | 高德POI、餐馆与双向步行路线，Open-Meteo天气与高德回退 | `app/integrations/` |
 | 计划量化 | 时间冲突、路线分段、MET情景估算、餐食标签计算 | `app/multi_agent/quantification.py` |
 | 持久任务 | SQLite任务、租约、幂等、重试、版本检查与日调用预算 | `app/personal/runtime.py` |
+| 执行范围 | 整体、节点、工具、依赖和单次请求的继承期限；取消与迟到提交拦截 | `app/execution.py` |
+| 依赖保障 | 有限重试、退避、备用模型/天气源、熔断探测与并发隔离 | `app/resilience.py` |
+| 故障评测 | 51场景、三轮153次工程断言，含真实子进程退出和状态恢复 | `tests/test_resilience.py` |
 
 ## 客户端
 

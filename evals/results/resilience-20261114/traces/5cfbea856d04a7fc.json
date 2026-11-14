@@ -1,0 +1,48 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 35,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 20,
+    "requested_seconds": 20
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "model:offline-model:2d72c14bb39f08f4",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.error",
+    "code": "DEPENDENCY_HTTP_ERROR",
+    "dependency": "model:offline-model:2d72c14bb39f08f4",
+    "retryable": true,
+    "http_status": 503,
+    "attempt": 1
+  },
+  {
+    "event": "dependency.backoff",
+    "dependency": "model:offline-model:2d72c14bb39f08f4",
+    "seconds": 0.25
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 20,
+    "requested_seconds": 20
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "model:offline-model:2d72c14bb39f08f4",
+    "attempt": 2
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "model:offline-model:2d72c14bb39f08f4",
+    "attempts": 2
+  }
+]

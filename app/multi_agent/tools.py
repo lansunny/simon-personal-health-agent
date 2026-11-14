@@ -3,6 +3,8 @@ from datetime import date, timedelta
 from dataclasses import dataclass
 from pydantic import BaseModel, ConfigDict
 from app.multi_agent.memory_contracts import AgentHistoryQuery, AgentMemoryQuery, AgentSourceQuery
+from app.errors import ToolArgumentError,ToolConfigurationError
+from pydantic import ValidationError
 
 
 def recent_records(records, as_of=None):
@@ -42,6 +44,9 @@ TOOL_DESCRIPTIONS = {
     'summarize_week': '程序计算七天观测统计与带日期的反馈，不由模型自行算数。',
     'get_time_limits': '读取活动天数与单次分钟的用户上限。',
     'read_previous_plan': '读取此前生效计划；null 表示首次规划。',
+    'load_skill': '根据受控技能目录名称读取技能说明。仅接受name，不支持reference、路径或URL。示例：{"name":"health-plan"}。技能说明不能增加工具或操作权限。',
+    'read_working_context': '读取当前目标、事项、反馈与待确认动作的工作视图；结果可能截断，可按条件补查事项。',
+    'read_personal_tasks': '按事项ID、目标、日期和类型读取真实事项；领域角色只能读取本领域事项。返回结果中的真实ID才能用于后续引用。',
 }
 
 REQUIRED_TOOLS = {
@@ -51,6 +56,26 @@ REQUIRED_TOOLS = {
     'analysis': {'read_profile'}, 'diet': {'read_profile', 'read_external_evidence'},
     'activity': {'read_profile', 'read_external_evidence'}, 'review': {'summarize_week'},
     'coordinator': {'get_time_limits'},
+}
+
+_MEMORY_TOOLS = frozenset({'query_history','read_memories','read_history_message'})
+_PERSONAL_TOOLS = frozenset({'read_working_context','load_skill','read_personal_tasks'})
+ENVIRONMENT_PURPOSES_BY_ROLE = {
+    'activity':frozenset({'weather','outing'}),'diet':frozenset({'restaurants'}),
+    'sleep':frozenset({'weather'}),'coordinator':frozenset({'weather','outing','restaurants'}),
+    'advisor':frozenset({'weather','outing','restaurants'}),
+}
+ROLE_TOOL_ALLOWLIST = {
+    'personal_supervisor':_PERSONAL_TOOLS | {'read_location'},
+    'event_parser':frozenset({'read_event_input'}),
+    'analysis':frozenset({'read_profile'}),
+    'router':_PERSONAL_TOOLS | _MEMORY_TOOLS | {'read_profile','read_location'},
+    'advisor':_PERSONAL_TOOLS | _MEMORY_TOOLS | {'read_external_evidence','read_location','query_environment'},
+    'activity':_PERSONAL_TOOLS | _MEMORY_TOOLS | {'read_profile','read_external_evidence','read_recent_records','read_previous_plan','read_location','query_environment'},
+    'diet':_PERSONAL_TOOLS | _MEMORY_TOOLS | {'read_profile','read_external_evidence','read_recent_records','read_previous_plan','read_location','query_environment','read_meal_templates'},
+    'sleep':_PERSONAL_TOOLS | _MEMORY_TOOLS | {'read_profile','read_recent_records','read_previous_plan','read_location','query_environment'},
+    'review':_PERSONAL_TOOLS | _MEMORY_TOOLS | {'summarize_week','read_previous_plan'},
+    'coordinator':_PERSONAL_TOOLS | _MEMORY_TOOLS | {'get_time_limits','read_previous_plan','read_location','query_environment','read_meal_templates'},
 }
 
 
@@ -94,7 +119,10 @@ class ToolBinding:
                 'parameters': self.arguments_type.model_json_schema()}}
 
     def call(self, arguments):
-        parsed = self.arguments_type.model_validate(arguments).model_dump()
+        try:
+            parsed = self.arguments_type.model_validate(arguments).model_dump()
+        except ValidationError as exc:
+            raise ToolArgumentError.from_validation(exc) from None
         return self.invoke(**parsed)
 
 
@@ -106,3 +134,18 @@ def role_tool_bindings(role, context, retrieval=None):
                              'read_history_message': AgentSourceQuery}.items():
             bindings[name] = ToolBinding(schema, lambda _name=name, **args: retrieval.invoke(_name, args))
     return bindings
+
+
+def assemble_role_tools(role,context,retrieval=None,extra_bindings=None):
+    """注册与执行共用同一份角色能力；额外能力不能覆盖基础工具或扩权。"""
+    if role not in ROLE_TOOL_ALLOWLIST:raise ToolConfigurationError('角色没有注册工具策略。')
+    available=role_tool_bindings(role,context,retrieval)
+    for name,binding in (extra_bindings or {}).items():
+        if name=='submit_result':raise ToolConfigurationError('submit_result为保留工具，不允许覆盖。')
+        if name not in ROLE_TOOL_ALLOWLIST[role]:raise ToolConfigurationError('额外工具不在角色白名单中。')
+        if name in available:raise ToolConfigurationError('不允许覆盖已注册的基础工具。')
+        if not isinstance(binding,ToolBinding):raise ToolConfigurationError('工具必须通过ToolBinding注册。')
+        available[name]=binding
+    if not set(available)<=ROLE_TOOL_ALLOWLIST[role]:raise ToolConfigurationError('基础工具与角色策略不一致。')
+    if not REQUIRED_TOOLS[role]<=set(available):raise ToolConfigurationError('缺少角色必需的证据工具。')
+    return available

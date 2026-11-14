@@ -1,0 +1,171 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 100,
+    "requested_seconds": 100
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:activity",
+    "budget_seconds": 80,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 35,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 20,
+    "requested_seconds": 20
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "model:offline-model:2d72c14bb39f08f4",
+    "attempt": 1
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "dependency",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "dependency",
+    "retryable": false
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 35,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 20,
+    "requested_seconds": 20
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "model:offline-backup:bb017f8766a1b153",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.success",
+    "dependency": "model:offline-backup:bb017f8766a1b153",
+    "attempts": 1
+  },
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 100,
+    "requested_seconds": 100
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:activity",
+    "budget_seconds": 80,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 35,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 20,
+    "requested_seconds": 20
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "model:offline-model:2d72c14bb39f08f4",
+    "attempt": 1
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "node:activity",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "node:activity",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "node:activity",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "node:activity",
+    "retryable": false
+  },
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 100,
+    "requested_seconds": 100
+  },
+  {
+    "event": "scope.start",
+    "layer": "node:activity",
+    "budget_seconds": 80,
+    "requested_seconds": 80
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 35,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 20,
+    "requested_seconds": 20
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "model:offline-model:2d72c14bb39f08f4",
+    "attempt": 1
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "task",
+    "retryable": false
+  }
+]

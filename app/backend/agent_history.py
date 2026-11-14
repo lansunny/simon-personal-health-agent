@@ -3,6 +3,7 @@ import copy
 import json
 from datetime import date, timedelta
 from uuid import uuid4
+from app.execution import check,ExecutionStopped
 
 
 class AgentHistoryAccess:
@@ -33,6 +34,7 @@ class AgentHistoryAccess:
                 self._collect_sources(item)
 
     def invoke(self, name, arguments):
+        check()
         if self.calls >= self.max_calls:
             return {'status': 'limit_reached', 'message': '补查额度已用完，请依据已有证据提交，或明确说明缺失。',
                     'remaining_calls': 0}
@@ -56,10 +58,13 @@ class AgentHistoryAccess:
                     'status': 'ok', 'data': data, 'retrieved_as_of': self.as_of,
                     'remaining_calls': self.max_calls - self.calls,
                     'message': '来自本机历史；截断片段不代表完整原文，缺少记录不等于未执行。'}
+            check()
             self._collect_sources(data)
             self.evidence.append(copy.deepcopy(item))
             self.cache[cache_key] = copy.deepcopy(item)
             return item
+        except ExecutionStopped:
+            raise
         except (ValueError, KeyError) as exc:
             # 只返回受控错误，不暴露 sqlite/请求正文等内部异常。
             return {'status': 'invalid_query', 'message': str(exc) if isinstance(exc, ValueError) else '没有找到该来源。',

@@ -5,12 +5,14 @@ from pathlib import Path
 from pydantic import Field
 from typing import Literal
 from app.schemas import InputModel
-from app.multi_agent.tools import ToolBinding
+from app.multi_agent.tools import ToolBinding,ROLE_TOOL_ALLOWLIST
+from app.errors import ToolConfigurationError
 
 
 class SkillRead(InputModel):
-    name: str = Field(min_length=1,max_length=60)
-    reference: str = Field(default='',max_length=100)
+    name: Literal['health-plan','daily-planning','evening-review'] = Field(
+        description='从技能目录中选择要读取的技能名称。仅支持列出的名称，不支持路径或附加说明。',
+        examples=['health-plan'])
 
 
 class TaskQuery(InputModel):
@@ -33,9 +35,8 @@ class SkillCatalog:
 
     def list(self):return [{'name':name,'description':v['description']} for name,v in self.catalog.items()]
 
-    def read(self,name,reference=''):
+    def read(self,name):
         if name not in self.catalog:raise ValueError('技能不在受控目录中。')
-        if reference:raise ValueError('当前技能没有附加文件，不能读取任意路径。')
         record=self.catalog[name];content=(self.root/record['file']).read_text(encoding='utf-8')
         return {'name':name,'content':content,'version':hashlib.sha256(content.encode()).hexdigest()[:16],
                 'requested_tools':record['tools'],'note':'工具权限仍由程序和用户授权决定。'}
@@ -58,9 +59,10 @@ class PersonalReadAccess:
         return value
 
     def bindings(self):
+        if self.role not in ROLE_TOOL_ALLOWLIST:raise ToolConfigurationError('绑定个人工具前必须指定有效角色。')
         from app.multi_agent.tools import NoArguments
-        def load(name,reference=''):
-            result=self.catalog.read(name,reference)
+        def load(name):
+            result=self.catalog.read(name)
             self.loaded.append({'name':name,'version':result['version']});return result
         def tasks(task_id='',goal_id='',limit=8,kind='',start_date='',end_date=''):
             role_kind={'activity':'activity','diet':'meal','sleep':'sleep'}.get(self.role)
@@ -73,8 +75,9 @@ class PersonalReadAccess:
                 return task
             items=[t for t in self.continuity.list('task',limit=1000) if (not kind or t['kind']==kind) and (not (goal_id or self.goal_id) or t.get('goal_id')==(goal_id or self.goal_id)) and (not start_date or str(t.get('start_at') or t.get('date') or '')[:10]>=start_date) and (not end_date or str(t.get('start_at') or t.get('date') or '')[:10]<=end_date)]
             return sorted(items,key=lambda t:t.get('start_at') or '9999')[:limit]
-        return {
+        bindings = {
             'read_working_context':ToolBinding(NoArguments,self.working_context),
             'load_skill':ToolBinding(SkillRead,load),
             'read_personal_tasks':ToolBinding(TaskQuery,tasks),
         }
+        return {name:binding for name,binding in bindings.items() if name in ROLE_TOOL_ALLOWLIST[self.role]}

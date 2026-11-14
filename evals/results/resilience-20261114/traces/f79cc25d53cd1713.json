@@ -1,0 +1,27 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 35,
+    "requested_seconds": 35
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 10,
+    "requested_seconds": 10
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "auth",
+    "attempt": 1
+  },
+  {
+    "event": "dependency.error",
+    "code": "AUTH_CONFIGURATION",
+    "dependency": "auth",
+    "retryable": false,
+    "http_status": 401,
+    "attempt": 1
+  }
+]

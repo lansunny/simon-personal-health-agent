@@ -174,6 +174,14 @@ class PersonalService:
             if row['status']!='pending':raise ValueError('该调整不处于可确认状态。')
             status='rejected'
             if approved:
+                if body.get('job_id'):
+                    from app.execution import current_job_id,check
+                    job=db.execute('SELECT status,cancel_requested FROM personal_jobs WHERE id=?',(body['job_id'],)).fetchone()
+                    if not job or job['cancel_requested'] or job['status'] in ('failed','timed_out','cancelled','cancelling','superseded'):
+                        raise ValueError('生成任务未有效完成或已取消，请重新处理。')
+                    if job['status']!='succeeded' and current_job_id()!=body['job_id']:
+                        raise ValueError('候选仍在生成，请等待任务结束。')
+                    check(db)
                 current=db.execute('SELECT version FROM plans WHERE active=1').fetchone()
                 event=db.execute('SELECT revision FROM life_events WHERE id=?',(row['event_id'],)).fetchone()
                 revision=db.execute('SELECT revision FROM meta WHERE id=1').fetchone()[0]

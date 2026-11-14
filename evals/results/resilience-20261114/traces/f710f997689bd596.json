@@ -1,0 +1,14 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 0.05,
+    "requested_seconds": 0.05
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "attempt",
+    "retryable": false
+  }
+]

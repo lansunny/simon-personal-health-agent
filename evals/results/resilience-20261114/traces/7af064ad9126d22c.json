@@ -1,0 +1,37 @@
+[
+  {
+    "event": "scope.start",
+    "layer": "task",
+    "budget_seconds": 10,
+    "requested_seconds": 10
+  },
+  {
+    "event": "scope.start",
+    "layer": "dependency",
+    "budget_seconds": 9.0,
+    "requested_seconds": 100
+  },
+  {
+    "event": "scope.start",
+    "layer": "attempt",
+    "budget_seconds": 9.0,
+    "requested_seconds": 9.0
+  },
+  {
+    "event": "dependency.attempt",
+    "dependency": "optional",
+    "attempt": 1
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "dependency",
+    "retryable": false
+  },
+  {
+    "event": "scope.stopped",
+    "code": "DEADLINE_EXCEEDED",
+    "layer": "dependency",
+    "retryable": false
+  }
+]

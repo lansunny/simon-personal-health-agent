@@ -33,6 +33,25 @@ class Settings:
     agent_max_retrieval_calls: int = 3
     agent_history_max_days: int = 90
     tool_result_budget_units: int = 8000
+    # 时间预算按父级剩余量裁剪；重试、排队和备用源共享原预算。
+    task_timeout_seconds: float = 240
+    finalization_reserve_seconds: float = 2
+    control_timeout_seconds: float = 0.5
+    mcp_batch_timeout_seconds: float = 100
+    dependency_health_db: str = field(default_factory=lambda: os.getenv('SIMON_RESILIENCE_DB', str(PROJECT_ROOT/'data'/'dependency_health.sqlite3')))
+    role_timeout_seconds: float = 80
+    dependency_timeout_seconds: float = 35
+    tool_timeout_seconds: float = 40
+    model_attempt_timeout_seconds: float = 20
+    external_attempt_timeout_seconds: float = 10
+    dependency_max_attempts: int = 3
+    retry_base_seconds: float = 0.25
+    dependency_max_inflight: int = 2
+    circuit_failure_threshold: int = 3
+    circuit_cooldown_seconds: float = 30
+    backup_model: str = field(default_factory=lambda: os.getenv('SIMON_BACKUP_MODEL', '').strip())
+    backup_base_url: str = field(default_factory=lambda: os.getenv('SIMON_BACKUP_BASE_URL', '').strip())
+    backup_api_key: str = field(default_factory=lambda: os.getenv('SIMON_BACKUP_API_KEY', '').strip(), repr=False)
 
 
 settings = Settings()

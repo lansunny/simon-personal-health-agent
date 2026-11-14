@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-14",
+  "command": ".venv/Scripts/python.exe -X utf8 -B -m unittest discover -s tests -v",
+  "tests": 90,
+  "failures": 0,
+  "errors": 0,
+  "result": "OK",
+  "wall_seconds": 16.806,
+  "scope": "Exported public package: input contracts, role permissions, planning/event flows and fault injection."
+}

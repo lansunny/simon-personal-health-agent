@@ -10,6 +10,7 @@ Simon包含会话控制器与两张显式LangGraph。身份问候、位置状态
 | 个人状态 | Session / Goal / Task、事件、候选行动、反馈、复盘 | [agent.py](../app/personal/agent.py)、[continuity.py](../app/personal/continuity.py) |
 | 图编排 | 条件路由、角色并行、汇合、有限返工和中断 | [健康图](../app/multi_agent/graph.py)、[事件图](../app/personal/planning.py) |
 | 角色运行 | 独立messages、结构化提交、工具反馈循环、预算 | [deepseek.py](../app/multi_agent/runners/deepseek.py) |
+| 执行保障 | 继承期限、取消、有限重试、备用源、熔断和并发隔离 | [execution.py](../app/execution.py)、[resilience.py](../app/resilience.py) |
 | 证据与约束 | MCP、记忆补查、路线/时间约束、量化计算 | [integrations](../app/integrations)、[schedule_engine.py](../app/personal/schedule_engine.py) |
 | 持久化 | 业务SQLite、LangGraph检查点、任务与来源日志 | [storage.py](../app/backend/storage.py)、[runtime.py](../app/personal/runtime.py) |
 
@@ -31,6 +32,7 @@ flowchart TD
     external --> sleep
     external --> review
     diet & activity & sleep & review --> gather
+    gather -->|必需领域失败| blocked
     gather -->|仅复盘| finish_review
     gather -->|规划| coordinate
     coordinate --> validate
@@ -43,7 +45,7 @@ flowchart TD
 - `analyze`检查服务范围，专业支持字段的硬约束由程序控制。
 - `intake`提取领域、时间、位置、查询范围和临时约束；`clarify_task`允许有界澄清，恢复时刷新有效位置与上下文。
 - `external`只调用已授权工具，失败、缺失和未配置保留为证据状态。
-- 同一superstep的所选角色完成后汇合。Review负责反馈分析，validate负责程序校验。
+- 同一superstep汇合领域结果与失败状态。必需领域失败阻断候选；辅助Review失败可以明确降级，用户要求的复盘仍必须成功。Review负责反馈分析，validate负责程序校验。
 - `coordinate → validate`最多两次协调，即首稿加一次返工；仍冲突则停止。
 - `confirm`通过interrupt等待明确决定，恢复后形成批准或拒绝结果。
 
@@ -90,7 +92,9 @@ ContextBuilder组装输入 → 独立messages → 模型请求工具
 ## 持久化与恢复
 
 - 业务SQLite保存档案、记录、版本、事件、候选、事项与来源日志；独立checkpoint库保存图执行状态。
-- 后台Job使用租约、尝试记录和幂等键；事件图根据检查点和依赖恢复或重算。
+- 后台Job使用绝对期限、租约、执行代次和幂等键；自动重试不刷新期限。事件检查点按attempt隔离，新执行基于最新业务快照重算，持久行动回执用于恢复已生效结果。
 - 健康图恢复等待澄清与确认的任务；失败任务根据保存的状态重新发起。
 - 两个数据库没有跨库原子事务，业务版本与幂等收尾负责避免重复提交。
 - 使用本地单用户、单进程运行方式。
+
+分层超时传播、领域降级和熔断状态详见[运行时保障](reliability.md)，故障验证详见[评测说明](evaluation.md)。

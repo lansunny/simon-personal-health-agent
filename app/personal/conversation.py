@@ -152,8 +152,10 @@ def chat(agent,body):
                  'location_context':location_context,'memory_context':memories,'external_evidence':evidence,
                  'dialogue':[{'role':m['role'],'content':m['content'][:800]} for m in continuity.messages(session_id,10)],
                  'records':agent.store.records_range((datetime.fromisoformat(today)-timedelta(days=6)).date().isoformat(),today)}
+        initial,wiki_tools=agent.wiki.prepare('advisor',initial)
         initial,_=ContextBuilder().build('advisor',initial)
         bindings={**PersonalReadAccess(continuity,session_id,goal_id,role='advisor').bindings(),**environment.bindings('advisor')}
+        bindings.update(wiki_tools)
         result=agent._runner(body.mode).run('advisor',initial,AdviceAnswer,
                   retrieval=agent.service.memory.agent_access('advisor',today,initial),extra_bindings=bindings)
         reply=result['text'];extra['evidence_ids']=result.get('evidence_ids',[])

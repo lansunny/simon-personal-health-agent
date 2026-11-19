@@ -3,6 +3,7 @@ from pydantic import Field
 from app.schemas import InputModel
 from app.personal.contracts import SessionInput,GoalInput,TaskInput,TaskFeedback,PersonalChatInput,JobInput,ScheduleInput,MealTemplateInput
 from app.personal.environment import LocationInput,EnvironmentQuery
+from app.personal.wiki_contracts import DreamRequest,WikiRetraction
 
 
 class StateChange(InputModel):
@@ -28,6 +29,41 @@ def bridge_auth(token):
 
 
 router=APIRouter(prefix='/api/personal',tags=['健康Personal Agent后端'])
+
+
+@router.get('/wiki')
+def scenario_wiki(request:Request,role:str='coordinator',scene:str='routine'):
+    from app.personal.scenario_wiki import SCENES,ROLE_TOPICS
+    if scene not in SCENES or role not in ROLE_TOPICS:raise HTTPException(422,'不支持的场景或角色。')
+    wiki=request.app.state.personal.wiki
+    return {'version':wiki.current_version(),'pages':[wiki.page(scene+'.'+domain) for domain in sorted(ROLE_TOPICS[role])]}
+
+
+@router.get('/wiki/builds')
+def wiki_builds(request:Request):return request.app.state.personal.wiki.builds()
+
+
+@router.get('/wiki/pages/{page_id}')
+def wiki_page(page_id:str,request:Request,version:str='',markdown:bool=False):
+    from app.personal.wiki_contracts import WikiPageRead
+    from fastapi.responses import PlainTextResponse
+    page_id=WikiPageRead(page_id=page_id).page_id
+    wiki=request.app.state.personal.wiki
+    return PlainTextResponse(wiki.markdown(page_id,version)) if markdown else wiki.page(page_id,version)
+
+
+@router.get('/wiki/sources/{case_id}')
+def wiki_source(case_id:str,request:Request):return request.app.state.personal.wiki.source(case_id)
+
+
+@router.post('/wiki/dream')
+def dream_wiki(body:DreamRequest,request:Request):
+    return request.app.state.personal.runtime.enqueue('consolidate',{'mode':body.mode},'wiki-api:'+body.idempotency_key)
+
+
+@router.post('/wiki/cases/{case_id}/retract')
+def retract_wiki(case_id:str,body:WikiRetraction,request:Request):
+    return request.app.state.personal.wiki.retract(case_id,body.expected_version,body.reason)
 
 
 @router.post('/sessions')

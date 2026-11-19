@@ -22,6 +22,8 @@ def adapt_schedule(plan,events,policy,profile,now):
 
 
 class EventState(TypedDict,total=False):
+    wiki_snapshot:str
+    wiki_usage:Annotated[list[dict],operator.add]
     role_failures:Annotated[list[dict],operator.add]
     degraded:bool
     event:dict
@@ -54,7 +56,9 @@ def build_event_graph(runner,memory,environment=None,read_access=None,checkpoint
         for logical_id in state.get('preferred_slots',{}):
             role='diet' if logical_id.startswith('meal:') else 'sleep' if logical_id.startswith('sleep:') else 'activity'
             if role not in selected:selected.append(role)
-        return {'impact':impact,'selected':selected,'traces':['event: 按领域影响和依赖关系调度']}
+        wiki=getattr(memory,'wiki',None)
+        return {'impact':impact,'selected':selected,'wiki_snapshot':wiki.current_version() if wiki else '',
+                'traces':['event: 按领域影响和依赖关系调度']}
 
     def external(state):
         if not environment or not state['policy'].get('allow_environment_queries'):return {'external_evidence':[]}
@@ -78,14 +82,20 @@ def build_event_graph(runner,memory,environment=None,read_access=None,checkpoint
                     'tasks':[t for t in working['tasks'] if t['kind']==kind][:6],'pending_count':working['pending_count']}
             if read_access and role=='diet':
                 context['meal_templates']=[{'id':t['id'],'name':t['name']} for t in read_access.continuity.list('meal_template',limit=8)]
-            context,_=ContextBuilder().build(role,context)
             trace=[];extras=environment.bindings(role) if environment else {}
+            wiki=getattr(memory,'wiki',None)
+            if wiki:
+                context,wiki_tools=wiki.prepare(role,context,state.get('wiki_snapshot',''))
+                extras.update(wiki_tools)
+            context,_=ContextBuilder().build(role,context)
             if read_access:
                 from app.personal.capabilities import PersonalReadAccess
                 extras.update(PersonalReadAccess(read_access.continuity,read_access.session_id,read_access.goal_id,role).bindings())
             try:result=invoke_role(runner,role,context,schema,trace=trace,retrieval=memory.agent_access(role,state['now'][:10],context),extra_bindings=extras)
             except Exception as exc:return {'role_failures':[role_failure(role,exc)],'traces':trace+[role+': 领域未完成，候选不得自动生效']}
-            return {'role_results':[{'role':role,'result':result}],'traces':trace}
+            from app.personal.scenario_wiki import usage
+            return {'role_results':[{'role':role,'result':result}],'traces':trace,
+                    'wiki_usage':[usage(role,context,result)]}
         return run
 
     def coordinate(state):
@@ -108,7 +118,13 @@ def build_event_graph(runner,memory,environment=None,read_access=None,checkpoint
                      'external_evidence':evidence,'life_event':state['event'],'impact':state['impact'],
                      'as_of':state['now'][:10],'validation_errors':unresolved,'proposed_changes':changes}
             context,_=ContextBuilder().build('coordinator',context)
-            try:result=invoke_role(runner,'coordinator',context,Plan,trace=trace,extra_bindings=environment.bindings('coordinator') if environment else None)
+            extras=environment.bindings('coordinator') if environment else {}
+            wiki=getattr(memory,'wiki',None)
+            if wiki:
+                context,wiki_tools=wiki.prepare('coordinator',context,state.get('wiki_snapshot',''))
+                extras.update(wiki_tools)
+                context,_=ContextBuilder().build('coordinator',context)
+            try:result=invoke_role(runner,'coordinator',context,Plan,trace=trace,extra_bindings=extras)
             except Exception as exc:
                 failure=role_failure('coordinator',exc)
                 # 时间解由确定性reconcile产生；解释失败不伪造模型结论，仍经下面全部规则校验。
@@ -118,6 +134,8 @@ def build_event_graph(runner,memory,environment=None,read_access=None,checkpoint
             for role,key in [('diet','diet_suggestions'),('activity','activity_suggestions'),('sleep','sleep_suggestions')]:
                 if role in results:candidate[key]=result.get(key,results[role].get('suggestions',candidate.get(key,[])))
             candidate['rationale']=result['rationale']
+            from app.personal.scenario_wiki import usage
+            candidate['wiki_usage']=state.get('wiki_usage',[])+[usage('coordinator',context,result)]
         if read_access and results.get('diet',{}).get('meal_choices'):
             from app.personal.nutrition import bind_meals
             candidate=bind_meals(candidate,results['diet']['meal_choices'],read_access.continuity.list('meal_template',limit=20))

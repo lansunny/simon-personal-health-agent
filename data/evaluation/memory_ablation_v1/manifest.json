@@ -1,0 +1,42 @@
+{
+  "version": "memory-ablation-v1",
+  "synthetic": true,
+  "new_users": 4,
+  "history_episodes": 40,
+  "updates_with_new_feedback": 4,
+  "main_tasks": 20,
+  "arms": [
+    "raw",
+    "linear",
+    "wiki"
+  ],
+  "categories": {
+    "dispersed": 4,
+    "conditional": 4,
+    "insufficient": 4,
+    "revision": 4,
+    "override": 4
+  },
+  "memory_budget_utf8_bytes": 3500,
+  "linear_method": "deterministic reverse chronological extractive summary, no model inference",
+  "cutoffs": {
+    "1": "2026-11-18T08:00:00+08:00",
+    "2": "2026-11-20T22:00:00+08:00"
+  },
+  "online_request_cap_per_task": 24,
+  "total_request_cap": 960,
+  "tool_permissions": "same production read tools; derived memory inline in all arms, no Wiki-only tool",
+  "audit": "same auxiliary basis/evidence schema for worker roles; stripped before business graph",
+  "limits": [
+    "Same developer constructed tasks and scorer: preregistered synthetic exploration, not external blind benchmark.",
+    "Exact-quote/source checks do not prove all free-text claims; unreviewed claims remain unscored.",
+    "Single stochastic run; no statistical or real-user health claims."
+  ],
+  "files": {
+    "diagnostics.json": "6d13a20a1b88c0c8f740cdd0c4a51a64d2f87e18bc26cf58e53a9a3da2ab0074",
+    "labels.json": "dc2ab7253cb4a60b593a617e903d9e50f642768d7a0cdef2a527a673b2540a43",
+    "personas.json": "702671787b125e80486dd8958a085f408826f20ef27786c6be229bc0b08c85a9",
+    "tasks.json": "cb4ddc7d41202295f2128bafc44e389635250120bbf43c920bde7af28d51f769",
+    "updates.json": "75de236d696bb8c779b0a91fea89d61c71469ca0b6c439ee3c9c13fe4fb0236d"
+  }
+}

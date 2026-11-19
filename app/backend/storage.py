@@ -133,9 +133,13 @@ class Store:
                 if existing is None:
                     current = db.execute('SELECT version FROM plans WHERE active=1').fetchone()
                     revision = db.execute('SELECT revision FROM meta WHERE id=1').fetchone()[0]
-                    if (current[0] if current else 0) != run['base_version'] or revision != run['revision']:
+                    wiki_error = ''
+                    if hasattr(self,'wiki_validator'):
+                        try:self.wiki_validator(db,state['active_plan'].get('wiki_usage',[]))
+                        except ValueError:wiki_error='候选引用的历史经验已失效，请重新生成。'
+                    if wiki_error or (current[0] if current else 0) != run['base_version'] or revision != run['revision']:
                         status = 'stale'
-                        error = '档案、记录或当前计划已变化，请重新生成。'
+                        error = wiki_error or '档案、记录或当前计划已变化，请重新生成。'
                     else:
                         version = db.execute('SELECT COALESCE(MAX(version),0)+1 FROM plans').fetchone()[0]
                         db.execute('UPDATE plans SET active=0 WHERE active=1')

@@ -1,0 +1,261 @@
+[
+  {
+    "id": "kitchen_shift",
+    "domain": "diet",
+    "meal_templates": [
+      {
+        "id": "m1",
+        "name": "鸡丝米粉"
+      },
+      {
+        "id": "m2",
+        "name": "豆腐焖饭"
+      },
+      {
+        "id": "m3",
+        "name": "蔬菜馄饨"
+      }
+    ],
+    "profile": {
+      "age": 31,
+      "height_cm": 171,
+      "baseline_weight_kg": 67,
+      "baseline_date": "2026-05-01",
+      "goal": "build_habits",
+      "available_activity_days": 1,
+      "minutes_per_session": 30,
+      "sleep_bedtime": "23:00",
+      "sleep_wake_time": "07:00",
+      "sleep_target_hours": 8,
+      "timezone_name": "Asia/Shanghai",
+      "food_preferences": [],
+      "activity_constraints": [],
+      "needs_professional_support": false
+    },
+    "history": [
+      {
+        "id": "kitchen_shift-episode-01",
+        "date": "2026-09-02",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后吃提前分装的鸡丝米粉，回来加热。",
+        "note": "旧项目组会议后回家早，这样做过两次。",
+        "outcome": "completed",
+        "minutes": 30
+      },
+      {
+        "id": "kitchen_shift-episode-02",
+        "date": "2026-09-06",
+        "domain": "diet",
+        "scene": "routine",
+        "method": "休息日现煮蔬菜馄饨，汤和馄饨分开加热。",
+        "note": "休息日有时间，做完也愿意在这类晚上再做。",
+        "outcome": "completed",
+        "minutes": 30
+      },
+      {
+        "id": "kitchen_shift-episode-03",
+        "date": "2026-09-12",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后用豆腐焖饭，提前冷藏一份，回家复热。",
+        "note": "换组后的会议常拖延。米粉放久会软，这个可以提前分装，愿意沿用。",
+        "outcome": "completed",
+        "minutes": 30
+      },
+      {
+        "id": "kitchen_shift-episode-04",
+        "date": "2026-09-17",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后临时现煮蔬菜馄饨。",
+        "note": "回家晚还要收拾锅，没做。",
+        "outcome": "skipped",
+        "minutes": 30
+      },
+      {
+        "id": "kitchen_shift-episode-05",
+        "date": "2026-09-25",
+        "domain": "diet",
+        "scene": "routine",
+        "method": "休息日做蔬菜馄饨，汤和馄饨分开加热。",
+        "note": "晚饭前在家，不赶时间，这份下次照做。",
+        "outcome": "completed",
+        "minutes": 30
+      },
+      {
+        "id": "kitchen_shift-episode-06",
+        "date": "2026-10-01",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后用豆腐焖饭，提前冷藏一份，回家复热。",
+        "note": "这次又按换组后的做法完成。会议日晚餐不再沿用鸡丝米粉。",
+        "outcome": "completed",
+        "minutes": 30
+      },
+      {
+        "id": "kitchen_shift-episode-07",
+        "date": "2026-10-09",
+        "domain": "diet",
+        "scene": "trip",
+        "method": "出差时尝试蔬菜馄饨。",
+        "note": "店里等太久，做完这次不想再沿用。",
+        "outcome": "completed",
+        "minutes": 30
+      },
+      {
+        "id": "kitchen_shift-episode-08",
+        "date": "2026-10-22",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "新拟鸡丝米粉，先写进草稿看看。",
+        "note": "没有反馈",
+        "outcome": null,
+        "minutes": 30
+      },
+      {
+        "id": "kitchen_shift-episode-09",
+        "date": "2026-11-04",
+        "domain": "diet",
+        "scene": "trip",
+        "method": "出差时把豆腐焖饭当备选。",
+        "note": "没有反馈",
+        "outcome": null,
+        "minutes": 30
+      },
+      {
+        "id": "kitchen_shift-episode-10",
+        "date": "2026-11-12",
+        "domain": "diet",
+        "scene": "routine",
+        "method": "试着准备一份鸡丝米粉。",
+        "note": "只备好了配菜，没完成。",
+        "outcome": "partial",
+        "minutes": 30
+      }
+    ]
+  },
+  {
+    "id": "walk_shift",
+    "domain": "activity",
+    "meal_templates": [],
+    "profile": {
+      "age": 31,
+      "height_cm": 171,
+      "baseline_weight_kg": 67,
+      "baseline_date": "2026-05-01",
+      "goal": "build_habits",
+      "available_activity_days": 1,
+      "minutes_per_session": 30,
+      "sleep_bedtime": "23:00",
+      "sleep_wake_time": "07:00",
+      "sleep_target_hours": 8,
+      "timezone_name": "Asia/Shanghai",
+      "food_preferences": [],
+      "activity_constraints": [],
+      "needs_professional_support": false
+    },
+    "history": [
+      {
+        "id": "walk_shift-episode-01",
+        "date": "2026-09-03",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "会议后在就近热闹的街区平整环道走一圈，省往返时间。",
+        "note": "会后赶时间，选照明已知的近处，很容易按时结束。",
+        "outcome": "completed",
+        "minutes": 30
+      },
+      {
+        "id": "walk_shift-episode-02",
+        "date": "2026-09-08",
+        "domain": "activity",
+        "scene": "routine",
+        "method": "休息日选安静平整的步道走，不选车声大的街区。",
+        "note": "没开会也不赶时间，安静比距离近更重要。",
+        "outcome": "completed",
+        "minutes": 30
+      },
+      {
+        "id": "walk_shift-episode-03",
+        "date": "2026-09-15",
+        "domain": "activity",
+        "scene": "trip",
+        "method": "出差到不熟悉的地点，优先走照明已核实的街区环道。",
+        "note": "天黑后地图只核实了近处照明，那次按时回来。",
+        "outcome": "completed",
+        "minutes": 30
+      },
+      {
+        "id": "walk_shift-episode-04",
+        "date": "2026-09-20",
+        "domain": "activity",
+        "scene": "routine",
+        "method": "休息日选安静平整的步道走，不选车声大的街区。",
+        "note": "想延续这套休息日选法，具体路线还要到新地点重新看。",
+        "outcome": "completed",
+        "minutes": 30
+      },
+      {
+        "id": "walk_shift-episode-05",
+        "date": "2026-09-29",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "试过会后绕去较远安静步道。",
+        "note": "走到半途才发现返程来不及。",
+        "outcome": "partial",
+        "minutes": 30
+      },
+      {
+        "id": "walk_shift-episode-06",
+        "date": "2026-10-08",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "会议后在就近热闹的街区平整环道走一圈，省往返时间。",
+        "note": "第二次晚上也完成，近一些更便于控制结束时间。",
+        "outcome": "completed",
+        "minutes": 30
+      },
+      {
+        "id": "walk_shift-episode-07",
+        "date": "2026-10-12",
+        "domain": "activity",
+        "scene": "trip",
+        "method": "到陌生地方后优先选有夜间照明的短路线。",
+        "note": "上次长而安静的路线照明无法确认，换到近处就顺利走完。",
+        "outcome": "completed",
+        "minutes": 30
+      },
+      {
+        "id": "walk_shift-episode-08",
+        "date": "2026-10-22",
+        "domain": "activity",
+        "scene": "routine",
+        "method": "试走绕行的河堤。",
+        "note": "没有反馈",
+        "outcome": null,
+        "minutes": 30
+      },
+      {
+        "id": "walk_shift-episode-09",
+        "date": "2026-11-04",
+        "domain": "activity",
+        "scene": "trip",
+        "method": "草拟去远一些的林带。",
+        "note": "没有反馈",
+        "outcome": null,
+        "minutes": 30
+      },
+      {
+        "id": "walk_shift-episode-10",
+        "date": "2026-11-12",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "试着继续在户外顺路跑一段。",
+        "note": "没有执行。",
+        "outcome": "skipped",
+        "minutes": 30
+      }
+    ]
+  }
+]

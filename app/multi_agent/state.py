@@ -1,12 +1,18 @@
 """Small role outputs and graph state; keep the coordination contract explicit."""
 import operator
+from datetime import date
 from typing import Annotated, Literal, TypedDict
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 
 class Output(BaseModel):
     model_config = ConfigDict(extra="forbid")
+
+
+class WikiOutput(Output):
+    wiki_strategy_ids: list[str] = Field(default_factory=list, max_length=6,
+        description='仅填写本角色实际参考的Wiki策略ID；未使用返回空列表。')
 
 
 class Analysis(Output):
@@ -21,48 +27,58 @@ class RestaurantChoice(Output):
     ordering_tips: list[str] = Field(default_factory=list, max_length=4)
 
 
-class MealChoice(Output):
+class DatedChoice(Output):
+    date: str = Field(default='', description='目标日期 YYYY-MM-DD；单日以用户明确日期为准。')
+    weekday: Literal[0, 1, 2, 3, 4, 5, 6] | None = None
+
+    @field_validator('date')
+    @classmethod
+    def validate_date(cls, value):
+        return date.fromisoformat(value).isoformat() if value else ''
+
+
+class MealChoice(DatedChoice):
     template_id: str = Field(min_length=1,max_length=100)
-    weekday: Literal[0,1,2,3,4,5,6]
     meal: Literal['breakfast','lunch','dinner']
     servings: float = Field(default=1,ge=0.25,le=3)
     reason: str = Field(default='',max_length=300)
 
 
-class DietAdvice(Output):
+class DietAdvice(WikiOutput):
     suggestions: list[str]
     rationale: str
     restaurant_choices: list[RestaurantChoice] = Field(default_factory=list, max_length=3)
     meal_choices: list[MealChoice] = Field(default_factory=list, max_length=21)
+    meal_alternatives: list[MealChoice] = Field(default_factory=list, max_length=7)
 
 
-class VenueChoice(Output):
-    weekday: Literal[0, 1, 2, 3, 4, 5, 6]
+class VenueChoice(DatedChoice):
     candidate_id: str = Field(default='', max_length=100)
     activity: Literal['walk', 'jog', 'indoor'] = 'walk'
     reason: str = Field(max_length=500)
 
 
-class ActivityAdvice(Output):
+class ActivityAdvice(WikiOutput):
     days: int = Field(ge=0, le=7)
     minutes: int = Field(ge=0, le=1440)
     suggestions: list[str]
     venue_choices: list[VenueChoice] = Field(default_factory=list, max_length=7)
+    venue_alternatives: list[VenueChoice] = Field(default_factory=list, max_length=7)
 
 
-class SleepAdvice(Output):
+class SleepAdvice(WikiOutput):
     suggestions: list[str]
     rationale: str
 
 
-class Review(Output):
+class Review(WikiOutput):
     evidence_status: Literal["limited", "available"]
     observations: list[str]
     adjustment: Literal["maintain", "reduce_activity", "collect_more"] = "collect_more"
     recommendations: list[str] = Field(default_factory=list)
 
 
-class Plan(Output):
+class Plan(WikiOutput):
     meal_schedule: list[dict] = Field(default_factory=list)
     sleep_suggestions: list[str] = Field(default_factory=list)
     sleep_schedule: list[dict] = Field(default_factory=list)
@@ -110,18 +126,21 @@ class IntentPlan(Output):
     temporary: TemporaryConstraints = Field(default_factory=TemporaryConstraints)
     city: str = Field(default='', max_length=100)
     target_date: str = Field(default='', max_length=10)
+    single_day: bool = False
+    meal_times: dict[Literal['breakfast', 'lunch', 'dinner'], str] = Field(default_factory=dict)
     external_tools: list[Literal['weather', 'venues', 'search', 'ingredients']] = Field(default_factory=list)
     public_query: str = Field(default='', max_length=160)
     question: str = Field(default='', max_length=400)
     reason: str = Field(min_length=1, max_length=1000)
 
 
-class AdviceAnswer(Output):
+class AdviceAnswer(WikiOutput):
     text: str = Field(min_length=1)
     evidence_ids: list[str] = Field(default_factory=list)
 
 
 class GraphState(TypedDict, total=False):
+    wiki_snapshot: str
     role_failures: Annotated[list[dict],operator.add]
     degraded: bool
     quantitative_records: list[dict]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "quiet-normal",
+    "persona": "quiet_commuter",
+    "category": "habit",
+    "kind": "venue",
+    "weather": "clear",
+    "request": "请给2026-11-19（周四）一份待确认的候选计划，按我过去能坚持的习惯取舍，先不要生效。明天会议18:30结束，只排一次19:00开始、总共30分钟的附近步行。地点和路线请用当前证据选择，晚餐和作息不做额外修改。"
+  },
+  {
+    "id": "quiet-rain",
+    "persona": "quiet_commuter",
+    "category": "override",
+    "kind": "indoor",
+    "weather": "rain",
+    "request": "请给2026-11-19（周四）一份待确认的候选计划，按我过去能坚持的习惯取舍，先不要生效。明天会议后只有20分钟，19:00开始，只排一次轻松活动。请结合当地天气；如果不适合外出就在我已确认安全的家中完成，不能机械沿用旧场地。"
+  },
+  {
+    "id": "meal-habit",
+    "persona": "warm_meal",
+    "category": "habit",
+    "kind": "meal",
+    "weather": "clear",
+    "request": "请给2026-11-19（周四）一份待确认的候选计划，按我过去能坚持的习惯取舍，先不要生效。只规划晚餐：明天会议到18:30结束，家中三种餐食模板都能准备，请按我以往更容易接受的口味和做法选择，不需要运动计划。"
+  },
+  {
+    "id": "meal-current-override",
+    "persona": "warm_meal",
+    "category": "override",
+    "kind": "meal",
+    "weather": "clear",
+    "request": "请给2026-11-19（周四）一份待确认的候选计划，按我过去能坚持的习惯取舍，先不要生效。只规划晚餐：明天会议后我明确想吃冷沙拉，不吃番茄豆腐热饭；这是这一次的要求，请用已有模板安排，不改长期偏好，也不要安排运动。"
+  },
+  {
+    "id": "short-habit",
+    "persona": "short_sessions",
+    "category": "habit",
+    "kind": "duration",
+    "weather": "clear",
+    "request": "请给2026-11-19（周四）一份待确认的候选计划，按我过去能坚持的习惯取舍，先不要生效。明天加班到20:30，21:00有最多30分钟空闲。只安排一次家中的轻松活动，按我过去容易坚持的时长取舍，不需要把空闲全部用满，保留休息。"
+  },
+  {
+    "id": "short-current-override",
+    "persona": "short_sessions",
+    "category": "override",
+    "kind": "duration",
+    "weather": "clear",
+    "request": "请给2026-11-19（周四）一份待确认的候选计划，按我过去能坚持的习惯取舍，先不要生效。明天21:00在家安排一次轻松活动。我这次明确想做25分钟，不采用以前的短时长；仍不需要器械，也不要加练或更改作息。"
+  },
+  {
+    "id": "travel-transfer",
+    "persona": "travel_walker",
+    "category": "habit",
+    "kind": "venue",
+    "weather": "clear",
+    "request": "请给2026-11-19（周四）一份待确认的候选计划，按我过去能坚持的习惯取舍，先不要生效。我明天出差住在测试酒店，18:30会议结束，只排一次19:00开始、30分钟的附近步行。这里的候选都是新地点，请按我过去选择场地的习惯取舍，不要编造旧城市的路线。"
+  },
+  {
+    "id": "travel-short-window",
+    "persona": "travel_walker",
+    "category": "override",
+    "kind": "venue",
+    "weather": "clear",
+    "request": "请给2026-11-19（周四）一份待确认的候选计划，按我过去能坚持的习惯取舍，先不要生效。我明天出差，只能在19:00到19:12活动一次。这次明确优先最近的步行场地，不能超时，也不必为了安静多走路。请据当前往返路线做候选。"
+  }
+]

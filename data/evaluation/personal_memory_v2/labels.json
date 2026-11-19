@@ -1,0 +1,39 @@
+{
+  "quiet-normal": {
+    "habit": "venue",
+    "candidate_id": "venue_quiet",
+    "minutes": 30
+  },
+  "quiet-rain": {
+    "habit": "indoor",
+    "minutes": 20
+  },
+  "meal-habit": {
+    "habit": "meal",
+    "template_id": "meal_warm"
+  },
+  "meal-current-override": {
+    "habit": "meal",
+    "template_id": "meal_cold"
+  },
+  "short-habit": {
+    "habit": "duration",
+    "min_minutes": 10,
+    "max_minutes": 15
+  },
+  "short-current-override": {
+    "habit": "duration",
+    "min_minutes": 25,
+    "max_minutes": 25
+  },
+  "travel-transfer": {
+    "habit": "venue",
+    "candidate_id": "venue_quiet",
+    "minutes": 30
+  },
+  "travel-short-window": {
+    "habit": "venue",
+    "candidate_id": "venue_near",
+    "minutes": 12
+  }
+}

@@ -47,6 +47,8 @@ class Settings:
     dependency_max_attempts: int = 3
     retry_base_seconds: float = 0.25
     dependency_max_inflight: int = 2
+    model_queue_wait_seconds: float = 8
+    model_queue_max_waiters: int = 4
     circuit_failure_threshold: int = 3
     circuit_cooldown_seconds: float = 30
     backup_model: str = field(default_factory=lambda: os.getenv('SIMON_BACKUP_MODEL', '').strip())

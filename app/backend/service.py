@@ -121,6 +121,7 @@ class Service:
             personal=getattr(self,'personal',None)
             initial = {'quantitative_records':self.store.records_range((local_now.date()-timedelta(days=90)).isoformat(),local_now.date().isoformat()), 'life_events':[{k:v for k,v in e.items() if k!='source_text'} for e in personal.events() if e['status']=='confirmed' and datetime.fromisoformat(e['end_at'])>local_now and datetime.fromisoformat(e['start_at'])<local_now+timedelta(days=8)] if personal else [], 'automation_policy':personal.policy() if personal else {}, 'profile': profile, 'base_profile': base_profile, 'records': self.store.records_range(start, local_now.date().isoformat()),
                        'memory_context': memories, 'source_message_id': source_message_id,
+                       'wiki_snapshot':personal.wiki.current_version() if personal and hasattr(personal,'wiki') else '',
                        'prefetched_environment': self.environment_cache if location and self.environment_cache and
                            self.environment_cache['location'] == location and
                            (datetime.now(timezone.utc) - datetime.fromisoformat(self.environment_cache['fetched_at'])).total_seconds() < 600 else None,

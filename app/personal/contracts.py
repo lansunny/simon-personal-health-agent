@@ -97,6 +97,9 @@ class AutomationPolicy(InputModel):
     model_daily_budget: int = Field(default=200, ge=0, le=1000)
     reviews_enabled: bool = False
     review_time: str = '21:30'
+    dreaming_enabled: bool = True
+    dreaming_time: str = '03:00'
+    dreaming_model_daily_budget: int = Field(default=8, ge=0, le=100)
     delivery_enabled: bool = False
 
     @field_validator('timezone_name')
@@ -107,7 +110,7 @@ class AutomationPolicy(InputModel):
         except Exception:raise ValueError('时区名称无效。') from None
         return value
 
-    @field_validator('earliest_time', 'latest_time', 'quiet_start', 'quiet_end', 'breakfast_time', 'lunch_time', 'dinner_time', 'review_time')
+    @field_validator('earliest_time', 'latest_time', 'quiet_start', 'quiet_end', 'breakfast_time', 'lunch_time', 'dinner_time', 'review_time', 'dreaming_time')
     @classmethod
     def clock(cls, value):
         import re

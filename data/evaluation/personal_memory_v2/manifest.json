@@ -1,0 +1,24 @@
+{
+  "version": "personal-memory-v2",
+  "reference_at": "2026-11-18T08:00:00+08:00",
+  "synthetic": true,
+  "personas": 4,
+  "historical_episodes": 48,
+  "tasks": 8,
+  "categories": {
+    "habit": 4,
+    "override": 4
+  },
+  "labels_sent_to_model": false,
+  "frozen_before_live_evaluation": true,
+  "files": {
+    "personas.json": "8e45d01787c34a0c513e787d62821d88adb4fc9c1e473928f9699a79f03ae1cf",
+    "tasks.json": "ca34338336980b0160fc5590657faf1becf20fb0084a7f61ffcb869819221fc6",
+    "labels.json": "95c7229069420891892ee3e4e728ca7b62ab40fcf1125d7379a8121f12f1fcdd"
+  },
+  "limits": [
+    "Constructed behavior cases, not real users or an official public memory benchmark.",
+    "Habit fit is measured through observable venue, meal-template and duration choices, not a blanket language-quality score.",
+    "Weather, venues and food labels are controlled fixtures, not live map truth or clinical evidence."
+  ]
+}

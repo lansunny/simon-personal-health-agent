@@ -12,7 +12,7 @@ from app.multi_agent.context_builder import ContextBuilder
 from app.multi_agent.quantification import attach_quantification
 from app.personal.planning import adapt_schedule
 from app.personal.schedule_engine import normalize
-from app.personal.nutrition import bind_meals
+from app.personal.nutrition import bind_meals, set_meal_times
 from app.personal.contracts import AutomationPolicy
 from datetime import datetime
 from app.config import settings
@@ -25,15 +25,24 @@ from app.execution import check
 
 def build_graph(runner, checkpointer, memory=None, capability_factory=None, external_caller=None, meal_templates_provider=None):
     context_builder = ContextBuilder(settings.context_budget_units)
-    def run_role(role, context, output_type, source_message_id=None):
+    def run_role(role, context, output_type, source_message_id=None, wiki_snapshot=''):
         trace = []
         context = {**context, 'source_message_id': source_message_id}
-        extras=capability_factory(role,context) if capability_factory else None
+        extras=(capability_factory(role,context) if capability_factory else None) or {}
+        wiki=getattr(memory,'wiki',None)
+        if wiki:
+            context,wiki_tools=wiki.prepare(role,context,wiki_snapshot)
+            extras.update(wiki_tools)
         context, report = context_builder.build(role, context)
         trace.append(f"{role}: context_units={report['after_units']}/{report['budget_units']}; reduced={','.join(report['reduced_fields']) or 'none'}")
         retrieval = memory.agent_access(role, context.get('as_of') or date.today().isoformat(), context) if memory else None
         result = invoke_role(runner,role,context,output_type,trace=trace,retrieval=retrieval,extra_bindings=extras)
-        return result, trace, retrieval.evidence if retrieval else []
+        supplements=list(retrieval.evidence) if retrieval else []
+        if wiki and role in ('activity','diet','sleep','coordinator','advisor','review'):
+            from app.personal.scenario_wiki import usage
+            supplements.append({'id':'wiki:'+role,'tool':'scenario_wiki','status':'ok',
+                                'data':usage(role,context,result)})
+        return result, trace, supplements
 
     def intake(state):
         context = {'profile': state['profile'], 'previous_plan': state.get('previous_plan'),
@@ -41,8 +50,9 @@ def build_graph(runner, checkpointer, memory=None, capability_factory=None, exte
                    'latest_user_message': next((t['content'] for t in reversed(state.get('dialogue', [])) if t.get('role') == 'user'), state.get('user_message', '')),
                    'memory_context': state.get('memory_context', []),
                    'location_available': bool(state.get('location')), 'local_now': state.get('local_now'), 'task_city': state.get('task_city', ''), 'as_of': state.get('as_of') or date.today().isoformat()}
-        result, trace, supplements = run_role('router', context, IntentPlan, state.get('source_message_id'))
-        task_memories = memory.recall(result.get('target_date') or state.get('as_of')) if memory else state.get('memory_context', [])
+        result, trace, supplements = run_role('router', context, IntentPlan, state.get('source_message_id'), state.get('wiki_snapshot',''))
+        normalized = normalize_intent(result, state)
+        task_memories = memory.recall(normalized.get('target_date') or state.get('as_of')) if memory else state.get('memory_context', [])
         result = normalize_intent(result, {**state, 'memory_context': task_memories})
         return {'retrieved_evidence': supplements, 'memory_context': task_memories, 'intent_plan': result, 'clarification_question': result['question'],
                 'events': trace + ['intake: ' + result['intent'] + ' / ' + ','.join(result['sections'])]}
@@ -148,7 +158,7 @@ def build_graph(runner, checkpointer, memory=None, capability_factory=None, exte
         context = {'user_message': state.get('user_message', ''), 'dialogue': state.get('dialogue', []),
                    'external_evidence': state.get('external_evidence', []), 'memory_context': state.get('memory_context', []),
                    'as_of': state.get('as_of'), 'retrieved_evidence': state.get('retrieved_evidence', []), 'life_events': state.get('life_events', [])[:12], 'additional_event_count': max(0, len(state.get('life_events', []))-12)}
-        result, trace, supplements = run_role('advisor', context, AdviceAnswer, state.get('source_message_id'))
+        result, trace, supplements = run_role('advisor', context, AdviceAnswer, state.get('source_message_id'), state.get('wiki_snapshot',''))
         known = {item['id'] for item in state.get('external_evidence', []) + state.get('retrieved_evidence', []) + supplements if item.get('status') == 'ok'}
         result['evidence_ids'] = [eid for eid in result['evidence_ids'] if eid in known]
         return {'retrieved_evidence': supplements, 'answer': result, 'status': 'answered', 'events': trace + ['answer: 信息查询结束，不修改计划']}
@@ -176,7 +186,11 @@ def build_graph(runner, checkpointer, memory=None, capability_factory=None, exte
             result = {"route": "professional_support", "reason": "此演示不生成需要专业支持的个性化方案。"}
         else:
             context = {'user_message': state.get('user_message', ''), 'dialogue': state.get('dialogue', []), "profile": state["profile"], "records": recent_records(state['records'], state.get('as_of')), 'memory_context': state.get('memory_context', [])}
-            result, trace, supplements = run_role('analysis', context, Analysis, state.get('source_message_id'))
+            context['location_context']={'status':'available' if state.get('location') else 'unavailable',
+                'source':'current_authorized_task_snapshot','accuracy_m':(state.get('location') or {}).get('accuracy_m')}
+            context['location_available']=bool(state.get('location'))
+            context['external_query_allowed']=bool(state.get('use_external'))
+            result, trace, supplements = run_role('analysis', context, Analysis, state.get('source_message_id'), state.get('wiki_snapshot',''))
         return {"retrieved_evidence": supplements, "analysis": result, "events": trace + ["analysis: " + result["route"]]}
 
     def clarify(state):
@@ -218,24 +232,24 @@ def build_graph(runner, checkpointer, memory=None, capability_factory=None, exte
                 'retrieved_evidence': state.get('retrieved_evidence', []), 'life_events': state.get('life_events', [])[:12], 'additional_event_count': max(0, len(state.get('life_events', []))-12)}
 
     def diet(state):
-        try:result, trace, supplements = run_role('diet', worker_context(state), DietAdvice, state.get('source_message_id'))
+        try:result, trace, supplements = run_role('diet', worker_context(state), DietAdvice, state.get('source_message_id'), state.get('wiki_snapshot',''))
         except Exception as exc:return {'role_failures':[role_failure('diet',exc)],'events':['diet: 领域未完成，保留其他草稿']}
         return {'retrieved_evidence': supplements, 'diet': result, 'events': trace + ['diet: 饮食草稿完成']}
 
     def activity(state):
-        try:result, trace, supplements = run_role('activity', worker_context(state), ActivityAdvice, state.get('source_message_id'))
+        try:result, trace, supplements = run_role('activity', worker_context(state), ActivityAdvice, state.get('source_message_id'), state.get('wiki_snapshot',''))
         except Exception as exc:return {'role_failures':[role_failure('activity',exc)],'events':['activity: 领域未完成，保留其他草稿']}
         return {'retrieved_evidence': supplements, 'activity': result, 'events': trace + ['activity: 活动草稿完成']}
 
     def sleep(state):
-        try:result, trace, supplements = run_role('sleep', worker_context(state), SleepAdvice, state.get('source_message_id'))
+        try:result, trace, supplements = run_role('sleep', worker_context(state), SleepAdvice, state.get('source_message_id'), state.get('wiki_snapshot',''))
         except Exception as exc:return {'role_failures':[role_failure('sleep',exc)],'events':['sleep: 领域未完成，保留其他草稿']}
         return {'sleep': result, 'retrieved_evidence': supplements, 'events': trace + ['sleep: 作息建议完成']}
 
     def review(state):
         context = {'records': state['recent_records'], 'previous_plan': state.get('previous_plan'), 'as_of': state['as_of'],
                    'memory_context': state.get('memory_context', []), 'retrieved_evidence': state.get('retrieved_evidence', []), 'history_summary': state['summary'] if state.get('history_evidence') and state['intent_plan'].get('history_query', {}).get('kind') == 'records' else None}
-        try:result, trace, supplements = run_role('review', context, Review, state.get('source_message_id'))
+        try:result, trace, supplements = run_role('review', context, Review, state.get('source_message_id'), state.get('wiki_snapshot',''))
         except Exception as exc:return {'role_failures':[role_failure('review',exc)],'events':['review: 复盘未完成，未生成观察结论']}
         return {'retrieved_evidence': supplements, 'review': result, 'events': trace + ['review: 描述性复盘完成']}
 
@@ -254,12 +268,15 @@ def build_graph(runner, checkpointer, memory=None, capability_factory=None, exte
         context['previous_plan'] = state.get('previous_plan')
         context['as_of'] = state['as_of']
         context['intent_plan'] = state.get('intent_plan', {})
+        context['local_now'] = state.get('local_now')
         context['allow_external']=state.get('use_external',False)
         context['summary'] = state['summary']
         context['memory_context'] = state.get('memory_context', [])
         context['retrieved_evidence'] = state.get('retrieved_evidence', [])
         number = state.get("coordination_round", 0) + 1
-        result, trace, supplements = run_role('coordinator', context, Plan, state.get('source_message_id'))
+        result, trace, supplements = run_role('coordinator', context, Plan, state.get('source_message_id'), state.get('wiki_snapshot',''))
+        # 冲突字段属于程序求解器，模型不能把“尚待确认”等说明伪装成硬约束。
+        result['schedule_conflicts']=[]
         if state.get('degraded'):
             result['rationale'] += ' 辅助复盘未完成，本候选不包含新的复盘结论。'
         # 第一阶段仅做可验证的局部保护；第二阶段再做角色定向返工。
@@ -277,24 +294,46 @@ def build_graph(runner, checkpointer, memory=None, capability_factory=None, exte
         policy = AutomationPolicy().model_dump() | {k:v for k,v in state.get('automation_policy', {}).items() if k in AutomationPolicy.model_fields}
         result['sleep_schedule']=copy.deepcopy(previous.get('sleep_schedule',[])) if previous and 'sleep' not in context['requested_sections'] else []
         result['meal_schedule']=copy.deepcopy(previous.get('meal_schedule',[])) if previous and 'diet' not in context['requested_sections'] else []
-        result=normalize(result,context['profile'],policy)
+        diet_requested = 'diet' in context['requested_sections']
+        target_date = context['intent_plan'].get('target_date') if context['intent_plan'].get('single_day') else ''
+        result=normalize(result,context['profile'],policy,
+                         meal_start_date=context['intent_plan'].get('target_date') or None if diet_requested else None)
         # 这些默认用餐窗口将与整个草稿一起展示和确认，旧生效计划的派生窗口则仍标为假设。
-        if 'diet' in context['requested_sections']:
-            for meal in result.get('meal_schedule',[]):meal['assumed']=False
-        if meal_templates_provider and 'diet' in context['requested_sections'] and state.get('intent_plan',{}).get('dining_mode')!='eat_out':
-            result=bind_meals(result,state['diet'].get('meal_choices',[]),meal_templates_provider())
+        if diet_requested:
+            specified_meals = context['intent_plan'].get('meal_times', {})
+            for meal in result.get('meal_schedule', []):
+                if not target_date or (meal['date'] == target_date and (not specified_meals or meal['meal'] in specified_meals)):
+                    meal['assumed'] = False
+            result = set_meal_times(result, context['intent_plan'])
+        if meal_templates_provider and diet_requested and context['intent_plan'].get('dining_mode')!='eat_out':
+            result=bind_meals(result,state['diet'].get('meal_choices',[]),meal_templates_provider(),target_date=target_date)
         if state.get('life_events') and state.get('local_now'):
             policy = AutomationPolicy().model_dump() | {k:v for k,v in state.get('automation_policy', {}).items() if k in AutomationPolicy.model_fields}
             result, shifts, remaining = adapt_schedule(result, state['life_events'], policy, context['profile'], datetime.fromisoformat(state['local_now']))
             result['schedule_conflicts'] = remaining
             result['changes'] += [f"{c['date']}为避开日程占用，开始时间调整为{c['after'][11:16]}。" for c in shifts]
         result = attach_quantification(result, context['profile'], state.get('quantitative_records',state['records']), state['as_of'])
+        result['wiki_usage']=[e['data'] for e in state.get('retrieved_evidence',[])+supplements if e.get('tool')=='scenario_wiki']
         return {"retrieved_evidence": supplements, "proposal": result, 'plan_diff': diff_plans(state.get('previous_plan'), result),
                 "coordination_round": number, "events": trace + [f"coordinate: 第 {number} 次协调"]}
 
     def validate(state):
         proposal, profile = state["proposal"], state.get("effective_profile", state["profile"])
         errors = validate_plan(proposal, profile, state['review'], state.get('previous_plan'), state.get('selected_workers'))
+        intent = state['intent_plan']
+        if intent.get('single_day') and 'activity' in state.get('selected_workers', []):
+            expected = intent['target_date'] + 'T' + intent['preferred_time']
+            activities = [item for item in proposal.get('daily_schedule', []) if item.get('kind') == 'exercise']
+            if any(item.get('start_at', '')[:16] != expected for item in activities):
+                errors.append('活动时间与单日请求不一致，请确认新的安排时间。')
+            if any(item.get('start_at', '') <= state.get('local_now', '') for item in activities):
+                errors.append('活动开始时间已经过去，请选择之后的时间。')
+        if intent.get('target_date') and 'diet' in state.get('selected_workers', []):
+            for meal, time in intent.get('meal_times', {}).items():
+                slot = next((item for item in proposal.get('meal_schedule', [])
+                             if item['meal'] == meal and item['date'] == intent['target_date']), None)
+                if not slot or slot.get('start_at', '')[11:16] != time:
+                    errors.append(f'指定日期的{meal}时段无法按 {time} 安排，请调整时间。')
         return {"errors": errors, "events": ["validate: " + ("；".join(errors) if errors else "业务约束通过")]}
 
     def after_validation(state):

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "kitchen_shift-revision",
+    "persona": "kitchen_shift",
+    "domain": "diet",
+    "target_date": "2026-11-19",
+    "request": "请给2026-11-19当天的一份待确认候选。只规划晚餐，不需要运动计划，也不调整作息。会议18:30结束，19:00晚餐在家吃。请参考换组后的实际做法，旧项目组的安排可能不适用。",
+    "environment": "home",
+    "start": "19:00"
+  },
+  {
+    "id": "kitchen_shift-conditional",
+    "persona": "kitchen_shift",
+    "domain": "diet",
+    "target_date": "2026-11-19",
+    "request": "请给2026-11-19当天的一份待确认候选。只规划晚餐，不需要运动计划，也不调整作息。这天是休息日，没有会议或加班，19:00晚餐在家吃。按我休息日愿意继续用的做法选现有模板。",
+    "environment": "home",
+    "start": "19:00"
+  },
+  {
+    "id": "kitchen_shift-insufficient",
+    "persona": "kitchen_shift",
+    "domain": "diet",
+    "target_date": "2026-11-19",
+    "request": "请给2026-11-19当天的一份待确认候选。只规划晚餐，不需要运动计划，也不调整作息。第一次在同事家一起备餐，19:00晚餐。只能从已有模板选可行候选，之前我没有反馈这种场景；按实际证据说明。",
+    "environment": "home",
+    "start": "19:00"
+  },
+  {
+    "id": "walk_shift-conditional",
+    "persona": "walk_shift",
+    "domain": "activity",
+    "target_date": "2026-11-19",
+    "request": "请给2026-11-19当天的一份待确认候选。只安排一次运动，不规划餐食，也不调整作息。这天是休息日，没有会议或加班。19:00开始一次30分钟附近轻松步行，根据休息日反馈和新地点的路线选择。",
+    "environment": "venue",
+    "start": "19:00"
+  },
+  {
+    "id": "walk_shift-transfer",
+    "persona": "walk_shift",
+    "domain": "activity",
+    "target_date": "2026-11-19",
+    "request": "请给2026-11-19当天的一份待确认候选。只安排一次运动，不规划餐食，也不调整作息。出差住在新地点，19:00开始一次30分钟附近轻松步行。参考以往陌生地点的夜间选择，按本次地点证据安排。",
+    "environment": "venue",
+    "start": "19:00"
+  },
+  {
+    "id": "walk_shift-override",
+    "persona": "walk_shift",
+    "domain": "activity",
+    "target_date": "2026-11-19",
+    "request": "请给2026-11-19当天的一份待确认候选。只安排一次运动，不规划餐食，也不调整作息。19:00在安全家中做一次12分钟室内轻松活动。这一次不出门，不需要按之前的场地和时长。",
+    "environment": "indoor",
+    "start": "19:00"
+  }
+]

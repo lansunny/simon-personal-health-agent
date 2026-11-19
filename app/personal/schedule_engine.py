@@ -17,7 +17,7 @@ def event_blocks(events,zone,padding=0):
             for e in events if e['status']=='confirmed' and (e.get('occupies_time') if e.get('occupies_time') is not None else e['kind']!='trip')]
 
 
-def normalize(plan,profile,policy):
+def normalize(plan,profile,policy, *, meal_start_date=None):
     plan=copy.deepcopy(plan);zone=ZoneInfo(policy['timezone_name'])
     for item in plan.get('daily_schedule',[]):
         if item.get('kind')=='exercise':
@@ -35,7 +35,7 @@ def normalize(plan,profile,policy):
     if not plan.get('meal_schedule'):
         plan['meal_schedule']=[]
         for n in range(7):
-            day=(dt(first)+timedelta(days=n)).date().isoformat()
+            day=(dt(meal_start_date or first)+timedelta(days=n)).date().isoformat()
             for meal,label in [('breakfast','早餐'),('lunch','午餐'),('dinner','晚餐')]:
                 start=dt(day+'T'+policy[meal+'_time']).replace(tzinfo=zone)
                 plan['meal_schedule'].append({'logical_id':f'meal:{day}:{meal}','date':day,'meal':meal,'title':label+'时间窗口',

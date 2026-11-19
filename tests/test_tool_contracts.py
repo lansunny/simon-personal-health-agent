@@ -143,8 +143,8 @@ class RolePolicyTests(unittest.TestCase):
         access = personal_access('activity')
         tools = access.bindings()
         self.assertEqual([t['id'] for t in tools['read_personal_tasks'].call({})], ['a1'])
-        for args in ({'kind': 'meal'}, {'task_id': 'm1'}):
-            self.assertEqual(tools['read_personal_tasks'].call(args)['status'], 'denied')
+        with self.assertRaises(ToolArgumentError):tools['read_personal_tasks'].call({'kind':'meal'})
+        self.assertEqual(tools['read_personal_tasks'].call({'task_id':'m1'})['status'],'denied')
         context = tools['read_working_context'].call({})
         self.assertEqual([t['id'] for t in context['tasks']], ['a1'])
         self.assertEqual(context['next_steps'], [{'task_id': 'a1'}])

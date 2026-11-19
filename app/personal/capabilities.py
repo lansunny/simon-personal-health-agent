@@ -80,4 +80,9 @@ class PersonalReadAccess:
             'load_skill':ToolBinding(SkillRead,load),
             'read_personal_tasks':ToolBinding(TaskQuery,tasks),
         }
+        own={'activity':'activity','diet':'meal','sleep':'sleep'}.get(self.role)
+        if own:
+            from pydantic import create_model
+            schema=create_model(self.role.title()+'TaskQuery',__base__=TaskQuery,kind=(Literal['',own],''))
+            bindings['read_personal_tasks']=ToolBinding(schema,tasks)
         return {name:binding for name,binding in bindings.items() if name in ROLE_TOOL_ALLOWLIST[self.role]}

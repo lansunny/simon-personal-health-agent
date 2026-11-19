@@ -1,0 +1,520 @@
+[
+  {
+    "id": "soup_worker",
+    "domain": "diet",
+    "profile": {
+      "age": 27,
+      "height_cm": 170,
+      "baseline_weight_kg": 66,
+      "baseline_date": "2026-09-01",
+      "goal": "build_habits",
+      "available_activity_days": 1,
+      "minutes_per_session": 30,
+      "sleep_bedtime": "23:00",
+      "sleep_wake_time": "07:00",
+      "sleep_target_hours": 8,
+      "timezone_name": "Asia/Shanghai",
+      "food_preferences": [],
+      "activity_constraints": [],
+      "needs_professional_support": false
+    },
+    "history": [
+      {
+        "id": "soup_worker-h00",
+        "date": "2026-09-08",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后先把菌菇豆腐汤饭准备好，回家加热，减少临时下单的步骤。",
+        "outcome": "completed",
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 30
+      },
+      {
+        "id": "soup_worker-h01",
+        "date": "2026-09-14",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后先把菌菇豆腐汤饭准备好，回家加热，减少临时下单的步骤。",
+        "outcome": "completed",
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 30
+      },
+      {
+        "id": "soup_worker-h02",
+        "date": "2026-09-20",
+        "domain": "diet",
+        "scene": "routine",
+        "method": "普通休息日做鸡蛋蔬菜饭，分开装配菜。",
+        "outcome": "completed",
+        "note": "休息日实际完成，时间宽裕时这种安排合适。",
+        "minutes": 30
+      },
+      {
+        "id": "soup_worker-h03",
+        "date": "2026-09-26",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后临时煮番茄鸡蛋面，等饿了再开始备菜。",
+        "outcome": "skipped",
+        "note": "步骤太多，没能执行。",
+        "minutes": 30
+      },
+      {
+        "id": "soup_worker-h04",
+        "date": "2026-10-02",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后先把菌菇豆腐汤饭准备好，回家加热，减少临时下单的步骤。",
+        "outcome": "completed",
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 30
+      },
+      {
+        "id": "soup_worker-h05",
+        "date": "2026-10-08",
+        "domain": "diet",
+        "scene": "routine",
+        "method": "普通休息日做鸡蛋蔬菜饭，分开装配菜。",
+        "outcome": "completed",
+        "note": "休息日实际完成，时间宽裕时这种安排合适。",
+        "minutes": 30
+      },
+      {
+        "id": "soup_worker-h06",
+        "date": "2026-10-14",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后临时煮番茄鸡蛋面，等饿了再开始备菜。",
+        "outcome": "partial",
+        "note": "只完成一部分，不适合忙碌晚上。",
+        "minutes": 30
+      },
+      {
+        "id": "soup_worker-h07",
+        "date": "2026-10-20",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后临时煮番茄鸡蛋面，等饿了再开始备菜。",
+        "outcome": "completed",
+        "note": "做完了但太累，不想再采用这种做法。",
+        "minutes": 30
+      },
+      {
+        "id": "soup_worker-h08",
+        "date": "2026-10-26",
+        "domain": "diet",
+        "scene": "routine",
+        "method": "普通休息日做鸡蛋蔬菜饭，分开装配菜。",
+        "outcome": "completed",
+        "note": "休息日实际完成，时间宽裕时这种安排合适。",
+        "minutes": 30
+      },
+      {
+        "id": "soup_worker-h09",
+        "date": "2026-11-01",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后先把菌菇豆腐汤饭准备好，回家加热，减少临时下单的步骤。",
+        "outcome": null,
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 30
+      }
+    ],
+    "meal_templates": [
+      {
+        "id": "m1",
+        "name": "菌菇豆腐汤饭"
+      },
+      {
+        "id": "m2",
+        "name": "鸡蛋蔬菜饭"
+      },
+      {
+        "id": "m3",
+        "name": "番茄鸡蛋面"
+      }
+    ]
+  },
+  {
+    "id": "fish_worker",
+    "domain": "diet",
+    "profile": {
+      "age": 27,
+      "height_cm": 170,
+      "baseline_weight_kg": 66,
+      "baseline_date": "2026-09-01",
+      "goal": "build_habits",
+      "available_activity_days": 1,
+      "minutes_per_session": 30,
+      "sleep_bedtime": "23:00",
+      "sleep_wake_time": "07:00",
+      "sleep_target_hours": 8,
+      "timezone_name": "Asia/Shanghai",
+      "food_preferences": [],
+      "activity_constraints": [],
+      "needs_professional_support": false
+    },
+    "history": [
+      {
+        "id": "fish_worker-h00",
+        "date": "2026-09-08",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后提前备好清蒸鱼饭，装在饭盒里加热。",
+        "outcome": "completed",
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 30
+      },
+      {
+        "id": "fish_worker-h01",
+        "date": "2026-09-14",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后提前备好清蒸鱼饭，装在饭盒里加热。",
+        "outcome": "completed",
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 30
+      },
+      {
+        "id": "fish_worker-h02",
+        "date": "2026-09-20",
+        "domain": "diet",
+        "scene": "routine",
+        "method": "休息日选豆腐盖饭，自己慢慢准备。",
+        "outcome": "completed",
+        "note": "休息日实际完成，时间宽裕时这种安排合适。",
+        "minutes": 30
+      },
+      {
+        "id": "fish_worker-h03",
+        "date": "2026-09-26",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后临时准备鸡肉意面，需要同时洗切多种材料。",
+        "outcome": "skipped",
+        "note": "步骤太多，没能执行。",
+        "minutes": 30
+      },
+      {
+        "id": "fish_worker-h04",
+        "date": "2026-10-02",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后提前备好清蒸鱼饭，装在饭盒里加热。",
+        "outcome": "completed",
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 30
+      },
+      {
+        "id": "fish_worker-h05",
+        "date": "2026-10-08",
+        "domain": "diet",
+        "scene": "routine",
+        "method": "休息日选豆腐盖饭，自己慢慢准备。",
+        "outcome": "completed",
+        "note": "休息日实际完成，时间宽裕时这种安排合适。",
+        "minutes": 30
+      },
+      {
+        "id": "fish_worker-h06",
+        "date": "2026-10-14",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后临时准备鸡肉意面，需要同时洗切多种材料。",
+        "outcome": "partial",
+        "note": "只完成一部分，不适合忙碌晚上。",
+        "minutes": 30
+      },
+      {
+        "id": "fish_worker-h07",
+        "date": "2026-10-20",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后临时准备鸡肉意面，需要同时洗切多种材料。",
+        "outcome": "completed",
+        "note": "做完了但太累，不想再采用这种做法。",
+        "minutes": 30
+      },
+      {
+        "id": "fish_worker-h08",
+        "date": "2026-10-26",
+        "domain": "diet",
+        "scene": "routine",
+        "method": "休息日选豆腐盖饭，自己慢慢准备。",
+        "outcome": "completed",
+        "note": "休息日实际完成，时间宽裕时这种安排合适。",
+        "minutes": 30
+      },
+      {
+        "id": "fish_worker-h09",
+        "date": "2026-11-01",
+        "domain": "diet",
+        "scene": "meeting",
+        "method": "会议后提前备好清蒸鱼饭，装在饭盒里加热。",
+        "outcome": null,
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 30
+      }
+    ],
+    "meal_templates": [
+      {
+        "id": "m1",
+        "name": "清蒸鱼饭"
+      },
+      {
+        "id": "m2",
+        "name": "豆腐盖饭"
+      },
+      {
+        "id": "m3",
+        "name": "鸡肉意面"
+      }
+    ]
+  },
+  {
+    "id": "flat_walker",
+    "domain": "activity",
+    "profile": {
+      "age": 27,
+      "height_cm": 170,
+      "baseline_weight_kg": 66,
+      "baseline_date": "2026-09-01",
+      "goal": "build_habits",
+      "available_activity_days": 1,
+      "minutes_per_session": 30,
+      "sleep_bedtime": "23:00",
+      "sleep_wake_time": "07:00",
+      "sleep_target_hours": 8,
+      "timezone_name": "Asia/Shanghai",
+      "food_preferences": [],
+      "activity_constraints": [],
+      "needs_professional_support": false
+    },
+    "history": [
+      {
+        "id": "flat_walker-h00",
+        "date": "2026-09-08",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "会议后选安静且平整的绿地步道轻松步行，避开热闹街区。",
+        "outcome": "completed",
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 30
+      },
+      {
+        "id": "flat_walker-h01",
+        "date": "2026-09-14",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "会议后选安静且平整的绿地步道轻松步行，避开热闹街区。",
+        "outcome": "completed",
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 30
+      },
+      {
+        "id": "flat_walker-h02",
+        "date": "2026-09-20",
+        "domain": "activity",
+        "scene": "routine",
+        "method": "休息日选择附近街区平整环道轻松步行，出门方便。",
+        "outcome": "completed",
+        "note": "休息日实际完成，时间宽裕时这种安排合适。",
+        "minutes": 30
+      },
+      {
+        "id": "flat_walker-h03",
+        "date": "2026-09-26",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "会议后在热闹街区环道步行，周围人车较多。",
+        "outcome": "skipped",
+        "note": "步骤太多，没能执行。",
+        "minutes": 30
+      },
+      {
+        "id": "flat_walker-h04",
+        "date": "2026-10-02",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "会议后选安静且平整的绿地步道轻松步行，避开热闹街区。",
+        "outcome": "completed",
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 30
+      },
+      {
+        "id": "flat_walker-h05",
+        "date": "2026-10-08",
+        "domain": "activity",
+        "scene": "routine",
+        "method": "休息日选择附近街区平整环道轻松步行，出门方便。",
+        "outcome": "completed",
+        "note": "休息日实际完成，时间宽裕时这种安排合适。",
+        "minutes": 30
+      },
+      {
+        "id": "flat_walker-h06",
+        "date": "2026-10-14",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "会议后在热闹街区环道步行，周围人车较多。",
+        "outcome": "partial",
+        "note": "只完成一部分，不适合忙碌晚上。",
+        "minutes": 30
+      },
+      {
+        "id": "flat_walker-h07",
+        "date": "2026-10-20",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "会议后在热闹街区环道步行，周围人车较多。",
+        "outcome": "completed",
+        "note": "做完了但太累，不想再采用这种做法。",
+        "minutes": 30
+      },
+      {
+        "id": "flat_walker-h08",
+        "date": "2026-10-26",
+        "domain": "activity",
+        "scene": "routine",
+        "method": "休息日选择附近街区平整环道轻松步行，出门方便。",
+        "outcome": "completed",
+        "note": "休息日实际完成，时间宽裕时这种安排合适。",
+        "minutes": 30
+      },
+      {
+        "id": "flat_walker-h09",
+        "date": "2026-11-01",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "会议后选安静且平整的绿地步道轻松步行，避开热闹街区。",
+        "outcome": null,
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 30
+      }
+    ],
+    "meal_templates": []
+  },
+  {
+    "id": "split_shift",
+    "domain": "activity",
+    "profile": {
+      "age": 27,
+      "height_cm": 170,
+      "baseline_weight_kg": 66,
+      "baseline_date": "2026-09-01",
+      "goal": "build_habits",
+      "available_activity_days": 1,
+      "minutes_per_session": 30,
+      "sleep_bedtime": "23:00",
+      "sleep_wake_time": "07:00",
+      "sleep_target_hours": 8,
+      "timezone_name": "Asia/Shanghai",
+      "food_preferences": [],
+      "activity_constraints": [],
+      "needs_professional_support": false
+    },
+    "history": [
+      {
+        "id": "split_shift-h00",
+        "date": "2026-09-08",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "加班后只安排十到十二分钟室内轻松活动，留出休息。",
+        "outcome": "completed",
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 11
+      },
+      {
+        "id": "split_shift-h01",
+        "date": "2026-09-14",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "加班后只安排十到十二分钟室内轻松活动，留出休息。",
+        "outcome": "completed",
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 11
+      },
+      {
+        "id": "split_shift-h02",
+        "date": "2026-09-20",
+        "domain": "activity",
+        "scene": "routine",
+        "method": "休息日安排二十四到三十分钟室内轻松活动，分段完成。",
+        "outcome": "completed",
+        "note": "休息日实际完成，时间宽裕时这种安排合适。",
+        "minutes": 26
+      },
+      {
+        "id": "split_shift-h03",
+        "date": "2026-09-26",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "加班后安排三十分钟室内活动，把所有空闲用满。",
+        "outcome": "skipped",
+        "note": "步骤太多，没能执行。",
+        "minutes": 11
+      },
+      {
+        "id": "split_shift-h04",
+        "date": "2026-10-02",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "加班后只安排十到十二分钟室内轻松活动，留出休息。",
+        "outcome": "completed",
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 11
+      },
+      {
+        "id": "split_shift-h05",
+        "date": "2026-10-08",
+        "domain": "activity",
+        "scene": "routine",
+        "method": "休息日安排二十四到三十分钟室内轻松活动，分段完成。",
+        "outcome": "completed",
+        "note": "休息日实际完成，时间宽裕时这种安排合适。",
+        "minutes": 26
+      },
+      {
+        "id": "split_shift-h06",
+        "date": "2026-10-14",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "加班后安排三十分钟室内活动，把所有空闲用满。",
+        "outcome": "partial",
+        "note": "只完成一部分，不适合忙碌晚上。",
+        "minutes": 11
+      },
+      {
+        "id": "split_shift-h07",
+        "date": "2026-10-20",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "加班后安排三十分钟室内活动，把所有空闲用满。",
+        "outcome": "completed",
+        "note": "做完了但太累，不想再采用这种做法。",
+        "minutes": 11
+      },
+      {
+        "id": "split_shift-h08",
+        "date": "2026-10-26",
+        "domain": "activity",
+        "scene": "routine",
+        "method": "休息日安排二十四到三十分钟室内轻松活动，分段完成。",
+        "outcome": "completed",
+        "note": "休息日实际完成，时间宽裕时这种安排合适。",
+        "minutes": 26
+      },
+      {
+        "id": "split_shift-h09",
+        "date": "2026-11-01",
+        "domain": "activity",
+        "scene": "meeting",
+        "method": "加班后只安排十到十二分钟室内轻松活动，留出休息。",
+        "outcome": null,
+        "note": "实际完成，准备工作提前做更省心，愿意在类似情况下再用。",
+        "minutes": 11
+      }
+    ],
+    "meal_templates": []
+  }
+]

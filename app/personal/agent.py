@@ -27,6 +27,10 @@ class HealthPersonalAgent(PersonalService):
     def __init__(self,service,start_worker=True,environment_caller=None):
         super().__init__(service,start_worker=False)
         self.continuity=Continuity(self.store,service.memory)
+        from app.personal.scenario_wiki import ScenarioWiki
+        self.wiki=ScenarioWiki(self.store)
+        service.memory.wiki=self.wiki
+        self.store.wiki_validator=self.wiki.validate_usage
         self.event_store=EventStore(self.store)
         self.environment_caller=environment_caller
         self.delivery=Delivery(self.store)
@@ -43,6 +47,9 @@ class HealthPersonalAgent(PersonalService):
         """提交后响应丢失时先查持久回执，不因异常直接重做已生效动作。"""
         import sqlite3
         with sqlite3.connect(self.store.path,timeout=0.1) as db:
+            if job['kind']=='consolidate':
+                wiki=db.execute("SELECT id FROM wiki_builds WHERE request_key=? AND status='published'",(job['id'],)).fetchone()
+                return {'status':'observed','wiki_version':wiki[0],'effect':'wiki_published'} if wiki else None
             row=db.execute("SELECT id,status FROM personal_actions WHERE json_extract(body,'$.job_id')=? ORDER BY rowid DESC LIMIT 1",(job['id'],)).fetchone()
         return {'action_id':row[0],'status':row[1]} if row else None
 
@@ -58,7 +65,7 @@ class HealthPersonalAgent(PersonalService):
         if hasattr(self,'runtime'):self.reconcile_schedules()
         return result
 
-    def _runner(self,mode):
+    def _runner(self,mode,budget_kind=None):
         from app.multi_agent.runners import DeepSeekRunner,DemoRunner
         if mode=='demo':return DemoRunner()
         runner=DeepSeekRunner();request=runner.request
@@ -66,6 +73,8 @@ class HealthPersonalAgent(PersonalService):
             from app.resilience import model_meter
             policy=self.policy()
             def consume():
+                if budget_kind=='dream_model':
+                    self.runtime.consume('dream_model',policy['dreaming_model_daily_budget'],policy['timezone_name'])
                 self.runtime.consume('model',policy['model_daily_budget'],policy['timezone_name'])
             with model_meter(consume):
                 return request(messages,tools)
@@ -87,10 +96,11 @@ class HealthPersonalAgent(PersonalService):
         bindings=environment.bindings(role)
         read_access=PersonalReadAccess(self.continuity,role=role)
         bindings.update(read_access.bindings());context['skill_catalog']=read_access.catalog.list()
-        if role in ('diet','coordinator'):
+        if role in ('router','diet','coordinator'):
             from app.multi_agent.tools import ToolBinding,NoArguments
             context['meal_templates']=self.meal_template_summaries()
-            bindings['read_meal_templates']=ToolBinding(NoArguments,self.meal_template_summaries,'读取用户提供的餐食模板ID与每份量化结果；不能当成餐馆菜单。')
+            if role in ('diet','coordinator'):
+                bindings['read_meal_templates']=ToolBinding(NoArguments,self.meal_template_summaries,'读取用户提供的餐食模板ID与每份量化结果；不能当成餐馆菜单。')
         return bindings
 
     def meal_templates(self):return self.continuity.list('meal_template',limit=20)
@@ -290,7 +300,7 @@ class HealthPersonalAgent(PersonalService):
             if not self.policy()['calendar_enabled']:return {'status':'disabled'}
             return self.sync_calendar()
         if kind=='review':return self.review(payload.get('goal_id'),job['id'])
-        if kind=='consolidate':return self.consolidate(job['id'])
+        if kind=='consolidate':return self.consolidate(job['id'],payload.get('mode'))
         if kind=='checkin':
             context=self.context(goal_id=payload.get('goal_id'))
             due=[t for t in context['tasks'] if t['status']=='scheduled' and t.get('end_at') and datetime.fromisoformat(t['end_at'])<utcnow()]
@@ -350,6 +360,7 @@ class HealthPersonalAgent(PersonalService):
                                   'role_results':[],'traces':[],'external_evidence':[],'preferred_slots':preferred},config)
         action_id=old['id'] if old else uuid4().hex
         body={'before_plan':active['body'],'business_revision':business_revision,'policy_revision':policy['revision'],
+              'event_snapshot':{k:event.get(k) for k in ('kind','title','trigger','start_at','end_at')},
               'mode':payload.get('mode',policy['agent_mode']),'event_title':event['title'],'job_id':job['id'],'goal_id':goal_id,
               'feedback_revision':feedback_revision,'graph_thread_id':graph_thread,
               **{k:result[k] for k in ('candidate','changes','unresolved','impact','role_results','traces','approval_requirements')}}
@@ -426,6 +437,8 @@ class HealthPersonalAgent(PersonalService):
             for proposal in explicit_proposals(note,utcnow().date().isoformat()):self.service.memory.propose(proposal,source)
         self.sync_reminders();self.update_live(goal_id=result['task'].get('goal_id'))
         result['review_job']=self.runtime.enqueue('review',{'goal_id':result['task'].get('goal_id')},'feedback-review:'+result['feedback_id'])
+        if self.policy()['dreaming_enabled']:
+            result['dream_job']=self.runtime.enqueue('consolidate',{},'feedback-dream:'+result['feedback_id'])
         return result
 
     @task_execution
@@ -455,7 +468,19 @@ class HealthPersonalAgent(PersonalService):
         if job_id:self.notify('review:'+job_id,'review',{'title':'健康执行复盘','message':'已有基于记录的复盘与待验证观察，可查看依据。','review_id':fingerprint})
         self.update_live(goal_id=goal_id);return review
 
-    def consolidate(self,job_id):
+    @task_execution
+    def consolidate(self,job_id,mode=None):
+        policy=self.policy()
+        if not policy['dreaming_enabled']:return {'status':'disabled'}
+        selected=mode or policy['agent_mode']
+        if selected not in ('demo','live'):raise ValueError('不支持的记忆整理模式。')
+        result=self.wiki.consolidate(job_id,self._runner(selected,'dream_model') if selected=='live' else None)
+        if result.get('more_pending'):
+            result['continuation_job']=self.runtime.enqueue('consolidate',{'mode':selected},'wiki-continue:'+result['version'])
+        result['episode_index']=self.index_messages(job_id)
+        return result
+
+    def index_messages(self,job_id):
         try:cursor=self.continuity.get('cursor','memory')['rowid']
         except KeyError:cursor=0
         with self.store.connection() as db:rows=db.execute("SELECT rowid AS sequence,id,role,content,created_at FROM messages WHERE rowid>? ORDER BY rowid LIMIT 40",(cursor,)).fetchall()
@@ -495,14 +520,18 @@ class HealthPersonalAgent(PersonalService):
         policy=self.policy()
         definitions=[('system-calendar','日历增量同步','calendar_sync','interval',1,policy['calendar_enabled'] and bool(settings.calendar_ics_url)),
                      ('system-review','每日健康复盘','review','daily',60,policy['reviews_enabled']),
+                     ('system-dream','场景经验整理','consolidate','daily',60,policy['dreaming_enabled']),
                      ('system-environment','临近活动环境检查','environment_check','interval',30,policy['allow_environment_queries'])]
         existing={s['id']:s for s in self.runtime.schedules()}
         for key,title,kind,frequency,interval,enabled in definitions:
-            body=ScheduleInput(title=title,kind=kind,frequency=frequency,time=policy['review_time'],interval_minutes=interval,timezone_name=policy['timezone_name'],enabled=enabled).model_dump()
+            body=ScheduleInput(title=title,kind=kind,frequency=frequency,time=policy['dreaming_time'] if kind=='consolidate' else policy['review_time'],interval_minutes=interval,timezone_name=policy['timezone_name'],enabled=enabled).model_dump()
             if key not in existing or existing[key]['body']!=body:self.runtime.add_schedule(body,key)
 
     def maintenance(self):
         super().tick()
+        if self.policy()['dreaming_enabled']:
+            refresh=self.wiki.rebuild_due_key()
+            if refresh:self.runtime.enqueue('consolidate',{},'wiki-refresh:'+refresh)
         self.deliver()
 
     def deliver(self):

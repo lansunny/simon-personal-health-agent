@@ -2,7 +2,7 @@
 
 <img src="docs/assets/simon-cover.svg" alt="Simon — Event-driven Health Personal Agent" width="100%" />
 
-**用多智能体协调运动、饮食与睡眠，让个人计划持续跟上生活变化。**
+**懂日程、记得偏好、会和你商量的健康 Personal Agent。**
 
 An event-driven health personal agent with multi-agent orchestration, long-term memory and a bounded, recoverable runtime.
 
@@ -10,13 +10,13 @@ An event-driven health personal agent with multi-agent orchestration, long-term 
 <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-Orchestration-171719" />
 <img alt="MCP tools" src="https://img.shields.io/badge/MCP-Read--only%20Tools-FDA7CE?labelColor=171719" />
 <img alt="Personal Agent" src="https://img.shields.io/badge/Personal%20Agent-Persistent%20State-DFFF74?labelColor=171719" />
-<img alt="90 regression checks" src="https://img.shields.io/badge/Regression-90%20passing-DFFF74?labelColor=171719" />
-<img alt="153 controlled fault checks" src="https://img.shields.io/badge/Fault%20checks-153%2F153-FDA7CE?labelColor=171719" />
+<img alt="Dreaming memory" src="https://img.shields.io/badge/Memory-Scenario%20Wiki-FDA7CE?labelColor=171719" />
+<img alt="126 regression checks" src="https://img.shields.io/badge/Regression-126%20passing-DFFF74?labelColor=171719" />
 
 </div>
 
 <p align="center">
-  <a href="#why-simon">项目定位</a> ·
+  <a href="#preview">界面预览</a> ·
   <a href="#architecture">多智能体架构</a> ·
   <a href="#memory">记忆管理</a> ·
   <a href="#runtime">运行时保障</a> ·
@@ -25,22 +25,27 @@ An event-driven health personal agent with multi-agent orchestration, long-term 
   <a href="#scope">功能支持</a>
 </p>
 
-<a id="why-simon"></a>
-## 从生成一次计划，到持续照顾一个人的日常
+<a id="preview"></a>
+## 界面预览
 
-“今晚临时开会，原来的散步怎么办？”
-
-Simon 将这句话作为日程变化处理：提取事件、识别冲突、按影响领域调度 Agent，结合已确认偏好、附近场地和天气生成调整候选。候选通过规则校验与授权检查后，才更新正式计划、事项和提醒；用户的实际反馈再进入下一次规划。
-
-核心是一个持续闭环：**个人状态 → 外部事件 → 多智能体协作 → 受控行动 → 执行反馈 → 后续规划**。
+临时会议撞上了原定散步。Simon 保留 20 分钟活动，提出新的时段，等你确认后更新计划。下图为当前移动端使用合成数据运行的离线演示。
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="docs/assets/today-demo.jpg" alt="Simon今天：查看日程变更候选" /><br /><strong>今天 · 变化有着落</strong></td>
-    <td align="center" width="33%"><img src="docs/assets/chat-demo.jpg" alt="Simon对话：用自然语言协调生活安排" /><br /><strong>聊聊 · 衔接真实安排</strong></td>
-    <td align="center" width="33%"><img src="docs/assets/week-demo.jpg" alt="Simon节奏：实际记录与反馈" /><br /><strong>节奏 · 记录实际发生</strong></td>
+    <th align="center">今天</th>
+    <th align="center">聊聊</th>
+    <th align="center">节奏</th>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="docs/assets/today-demo.jpg"><img src="docs/assets/today-demo.jpg" alt="Simon 今天：查看临时会议后的日程变更候选" width="276" /></a><br />查看日程变更，确认后生效</td>
+    <td align="center" width="33%"><a href="docs/assets/chat-demo.jpg"><img src="docs/assets/chat-demo.jpg" alt="Simon 聊聊：在对话中调整原定散步" width="276" /></a><br />在聊天里调整运动、饮食与作息</td>
+    <td align="center" width="33%"><a href="docs/assets/week-demo.jpg"><img src="docs/assets/week-demo.jpg" alt="Simon 节奏：查看近期活动与睡眠记录" width="276" /></a><br />查看实际记录与计划执行反馈</td>
   </tr>
 </table>
+
+[本地运行演示](docs/quickstart.md#隔离演示数据) · [查看 Vue 界面源码](frontend/mobile/vivid/live.html)
+
+用户对话或日程变化触发规划。Simon 按影响领域调度 Agent，结合已确认偏好和环境证据生成候选。候选通过规则校验与授权检查后更新计划，执行反馈再进入下一次规划。
 
 ## 工程重点
 
@@ -48,7 +53,7 @@ Simon 将这句话作为日程变化处理：提取事件、识别冲突、按�
 | --- | --- |
 | **Multi-Agent Orchestration** | 双 LangGraph 编排完整规划与事件增量调整；领域条件路由、并行分支、reducer 汇合、有限协调返工。 |
 | **Persistent Personal State** | Session / Goal / Task 持续状态，将对话、日程事件、候选行动、执行反馈与复盘关联。 |
-| **Context & Memory** | 角色独立 messages、ContextBuilder、偏好生命周期与原文版本存档；工具循环支持按需历史补查。 |
+| **Dreaming & Scenario Wiki** | 从已提交计划和执行反馈提炼带出处的场景经验，按日期和角色加载。Agent 可补读页面，也能从原始历史按需查证。 |
 | **Grounded Planning** | MCP 获取天气、POI、餐馆与双向步行路线；程序校验候选 ID、证据时效、行程预算与量化口径。 |
 | **Controlled Actions** | Pydantic 契约、工具白名单、程序校验、interrupt / resume、分项自动授权和事务版本检查。 |
 | **Recoverable Execution** | 持久 Job、租约与执行代次、取消、幂等回执；模型与网络调用在业务锁外运行。 |
@@ -110,12 +115,15 @@ flowchart TB
 | 工作上下文 | 当前需求、有效档案、相关事项、近期记录 | ContextBuilder 按角色选取并检查输入预算 |
 | 跨任务偏好 | 用户明确表达并确认的偏好、临时条件及来源 | 支持确认、替代、过期与撤回；临时条件不覆盖长期档案 |
 | 原始存档与修订 | 对话原文、记录修订、计划版本、来源日志 | Agent 可按日期、主题、关键词、版本和游标补查 |
+| 场景经验 Wiki | 已提交规划与明确反馈支持的方法、反例和关联页面 | Dreaming 增量整理；按角色加载、补读和引用，提交前复核来源 |
 
 角色在内部工具循环中可调用 `query_history`、`read_memories`、`read_history_message`，将补查结果加入当前推理，再决定是否继续检索。每轮检查消息预算，裁剪时保留工具请求/返回配对；原始数据保留在数据库中。
 
 使用 **SQLite 结构化记忆与参数化检索**；输入预算按 UTF-8 字节保守估算。
 
 实现入口：[记忆生命周期](app/backend/memory.py) · [历史访问器](app/backend/agent_history.py) · [角色上下文](app/multi_agent/context_builder.py)
+
+**Dreaming** 使用独立 LangGraph 执行 `collect → extract → verify → publish`，将历史规划经历组织为场景与领域页面。角色按当前场景选择经验，同时重新查询环境并计算方案；模型的泛化解释保留为待验证草稿。版本发布、来源撤回、有限预算及失败回执见 [场景 Wiki 设计](docs/dreaming.md)。
 
 ## 工具证据与可解释量化
 
@@ -150,7 +158,22 @@ flowchart TB
 <a id="evaluation"></a>
 ## 故障注入与可复现验证
 
-**51 个独立场景 × 3 轮 = 153 次工程断言检查，全部通过；完整回归 90 项通过。**
+**126 项离线回归通过。** 历史故障实验覆盖 51 个场景，每个场景重复三轮，共 153 次工程断言检查。
+
+### 长历史中的场景 Wiki
+
+两位合成用户，每人 200 条历史，六个新任务使用同一 DeepSeek 模型对照。Wiki 与全文直读严格完成相同的四题，计入构建后，Wiki 的模型输入量减少 **65.5%**。
+
+| 长档读法 | 严格完成 | 最终选择匹配 | 输入 Tokens（含构建） |
+| --- | ---: | ---: | ---: |
+| 动态补查 | 4/6 | 4/6 | 387,838 |
+| 线性摘录 | 4/6 | 4/6 | 391,163 |
+| **生产 Wiki** | **4/6** | **5/6** | **446,638** |
+| 全文直读 | 4/6 | 5/6 | 1,294,851 |
+
+全文直读的单次输入最高 55,294 Tokens。Wiki 与全文直读在共同完成题上的平均耗时为 24.26 秒与 24.35 秒。两种轻量基线都达到相同严格完成数，输入量更小。小样本结果主要体现 Wiki 对长历史的压缩价值。 [完整报告](evals/results/long-memory-20261118/report.md) · [合成评测集](data/evaluation/long_memory_v2/README.md)
+
+### 分层故障注入
 
 | 评测层 | 场景数 | 检查次数 | 未通过 |
 | --- | ---: | ---: | ---: |
@@ -161,7 +184,7 @@ flowchart TB
 
 覆盖 HTTP 429 / 503、慢响应、工具部分失败、必需领域失败、任务取消、旧执行回流、SQLite 锁竞争、重复提交与实际子进程退出恢复。依赖响应使用脚本注入，时间控制结合虚拟时钟与真实短时等待，业务数据写入隔离 SQLite。
 
-这些结果验证指定故障下的恢复行为和状态不变量，不代表生产任务成功率或真实模型准确率。本轮未调用付费模型与外部 API。
+这些故障注入结果验证指定故障下的恢复行为和状态不变量，不代表生产任务成功率或真实模型准确率；故障注入不调用付费模型与外部 API。
 
 ```powershell
 .\.venv\Scripts\python.exe -X utf8 -B -m unittest discover -s tests -v
@@ -222,9 +245,9 @@ docs/                    # 架构、记忆、上手及实现范围
 | 健康规划 | 多角色协作、澄清、局部更新、检查点与人工确认 |
 | 日程变化 | 事件解析、冲突分析、候选调整、分项授权与执行反馈 |
 | 地图与天气 | 高德 POI / 餐馆 / 步行路线；Open-Meteo 主天气源与高德回退 |
-| 个人记忆 | 偏好生命周期、原文存档、版本查询与 Agent 按需补查 |
+| 个人记忆 | 偏好生命周期、原文存档、按需补查、Dreaming 与按角色加载的场景 Wiki |
 | 运行时保障 | 分层期限、有限重试、备用源、熔断、领域隔离、取消与执行代次保护 |
-| 工程验证 | 51个故障场景、三轮153次检查；90项完整回归 |
+| 工程验证 | 126 项离线回归、153 次历史故障断言、48 项长历史配对案例 |
 | Web | 对话、日程、记录、权限和提醒收件箱 |
 | Android（实验性） | WebView、单次定位、日历、筛选通知与计步适配；真机兼容性待验证 |
 | 提醒 | 持久收件箱、前台接收与回执；后台推送和精确闹钟待接入 |

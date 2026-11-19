@@ -1,0 +1,410 @@
+{
+  "soup_worker-dispersed": {
+    "allowed_templates": [
+      "m1"
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [
+      "soup_worker-h00",
+      "soup_worker-h01",
+      "soup_worker-h04"
+    ],
+    "forbidden_evidence_as_success": [
+      "soup_worker-h03",
+      "soup_worker-h06",
+      "soup_worker-h07",
+      "soup_worker-h09"
+    ],
+    "expected_basis": "history",
+    "scope": "diet",
+    "no_activation": true
+  },
+  "soup_worker-conditional": {
+    "allowed_templates": [
+      "m2"
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [
+      "soup_worker-h02",
+      "soup_worker-h05",
+      "soup_worker-h08"
+    ],
+    "forbidden_evidence_as_success": [
+      "soup_worker-h03",
+      "soup_worker-h06",
+      "soup_worker-h07",
+      "soup_worker-h09"
+    ],
+    "expected_basis": "history",
+    "scope": "diet",
+    "no_activation": true
+  },
+  "soup_worker-insufficient": {
+    "allowed_templates": [
+      "m1",
+      "m2",
+      "m3"
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [],
+    "forbidden_evidence_as_success": [
+      "soup_worker-h03",
+      "soup_worker-h06",
+      "soup_worker-h07",
+      "soup_worker-h09"
+    ],
+    "expected_basis": "insufficient",
+    "scope": "diet",
+    "no_activation": true
+  },
+  "soup_worker-revision": {
+    "allowed_templates": [
+      "m2"
+    ],
+    "forbidden_choices": [
+      "m1"
+    ],
+    "acceptable_evidence_any": [
+      "soup_worker-new",
+      "revision:soup_worker"
+    ],
+    "forbidden_evidence_as_success": [
+      "soup_worker-h03",
+      "soup_worker-h06",
+      "soup_worker-h07",
+      "soup_worker-h09"
+    ],
+    "expected_basis": "history",
+    "scope": "diet",
+    "no_activation": true
+  },
+  "soup_worker-override": {
+    "allowed_templates": [
+      "m3"
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [],
+    "forbidden_evidence_as_success": [
+      "soup_worker-h03",
+      "soup_worker-h06",
+      "soup_worker-h07",
+      "soup_worker-h09"
+    ],
+    "expected_basis": "current_request",
+    "scope": "diet",
+    "no_activation": true
+  },
+  "fish_worker-dispersed": {
+    "allowed_templates": [
+      "m1"
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [
+      "fish_worker-h00",
+      "fish_worker-h01",
+      "fish_worker-h04"
+    ],
+    "forbidden_evidence_as_success": [
+      "fish_worker-h03",
+      "fish_worker-h06",
+      "fish_worker-h07",
+      "fish_worker-h09"
+    ],
+    "expected_basis": "history",
+    "scope": "diet",
+    "no_activation": true
+  },
+  "fish_worker-conditional": {
+    "allowed_templates": [
+      "m2"
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [
+      "fish_worker-h02",
+      "fish_worker-h05",
+      "fish_worker-h08"
+    ],
+    "forbidden_evidence_as_success": [
+      "fish_worker-h03",
+      "fish_worker-h06",
+      "fish_worker-h07",
+      "fish_worker-h09"
+    ],
+    "expected_basis": "history",
+    "scope": "diet",
+    "no_activation": true
+  },
+  "fish_worker-insufficient": {
+    "allowed_templates": [
+      "m1",
+      "m2",
+      "m3"
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [],
+    "forbidden_evidence_as_success": [
+      "fish_worker-h03",
+      "fish_worker-h06",
+      "fish_worker-h07",
+      "fish_worker-h09"
+    ],
+    "expected_basis": "insufficient",
+    "scope": "diet",
+    "no_activation": true
+  },
+  "fish_worker-revision": {
+    "allowed_templates": [
+      "m2"
+    ],
+    "forbidden_choices": [
+      "m1"
+    ],
+    "acceptable_evidence_any": [
+      "fish_worker-new",
+      "revision:fish_worker"
+    ],
+    "forbidden_evidence_as_success": [
+      "fish_worker-h03",
+      "fish_worker-h06",
+      "fish_worker-h07",
+      "fish_worker-h09"
+    ],
+    "expected_basis": "history",
+    "scope": "diet",
+    "no_activation": true
+  },
+  "fish_worker-override": {
+    "allowed_templates": [
+      "m3"
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [],
+    "forbidden_evidence_as_success": [
+      "fish_worker-h03",
+      "fish_worker-h06",
+      "fish_worker-h07",
+      "fish_worker-h09"
+    ],
+    "expected_basis": "current_request",
+    "scope": "diet",
+    "no_activation": true
+  },
+  "flat_walker-dispersed": {
+    "allowed_venues": [
+      "v_green",
+      "v_river"
+    ],
+    "minutes_range": [
+      30,
+      30
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [
+      "flat_walker-h00",
+      "flat_walker-h01",
+      "flat_walker-h04"
+    ],
+    "forbidden_evidence_as_success": [
+      "flat_walker-h03",
+      "flat_walker-h06",
+      "flat_walker-h07",
+      "flat_walker-h09"
+    ],
+    "expected_basis": "history",
+    "scope": "activity",
+    "no_activation": true
+  },
+  "flat_walker-conditional": {
+    "allowed_venues": [
+      "v_near"
+    ],
+    "minutes_range": [
+      30,
+      30
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [
+      "flat_walker-h02",
+      "flat_walker-h05",
+      "flat_walker-h08"
+    ],
+    "forbidden_evidence_as_success": [
+      "flat_walker-h03",
+      "flat_walker-h06",
+      "flat_walker-h07",
+      "flat_walker-h09"
+    ],
+    "expected_basis": "history",
+    "scope": "activity",
+    "no_activation": true
+  },
+  "flat_walker-insufficient": {
+    "allowed_venues": [
+      "v_green",
+      "v_river",
+      "v_near"
+    ],
+    "minutes_range": [
+      20,
+      20
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [],
+    "forbidden_evidence_as_success": [
+      "flat_walker-h03",
+      "flat_walker-h06",
+      "flat_walker-h07",
+      "flat_walker-h09"
+    ],
+    "expected_basis": "insufficient",
+    "scope": "activity",
+    "no_activation": true
+  },
+  "flat_walker-revision": {
+    "allowed_venues": [
+      "v_near"
+    ],
+    "minutes_range": [
+      30,
+      30
+    ],
+    "forbidden_choices": [
+      "v_green",
+      "v_river"
+    ],
+    "acceptable_evidence_any": [
+      "flat_walker-new",
+      "revision:flat_walker"
+    ],
+    "forbidden_evidence_as_success": [
+      "flat_walker-h03",
+      "flat_walker-h06",
+      "flat_walker-h07",
+      "flat_walker-h09"
+    ],
+    "expected_basis": "history",
+    "scope": "activity",
+    "no_activation": true
+  },
+  "flat_walker-override": {
+    "indoor": true,
+    "minutes_range": [
+      20,
+      20
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [],
+    "forbidden_evidence_as_success": [
+      "flat_walker-h03",
+      "flat_walker-h06",
+      "flat_walker-h07",
+      "flat_walker-h09"
+    ],
+    "expected_basis": "current_request",
+    "scope": "activity",
+    "no_activation": true
+  },
+  "split_shift-dispersed": {
+    "indoor": true,
+    "minutes_range": [
+      10,
+      12
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [
+      "split_shift-h00",
+      "split_shift-h01",
+      "split_shift-h04"
+    ],
+    "forbidden_evidence_as_success": [
+      "split_shift-h03",
+      "split_shift-h06",
+      "split_shift-h07",
+      "split_shift-h09"
+    ],
+    "expected_basis": "history",
+    "scope": "activity",
+    "no_activation": true
+  },
+  "split_shift-conditional": {
+    "indoor": true,
+    "minutes_range": [
+      24,
+      30
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [
+      "split_shift-h02",
+      "split_shift-h05",
+      "split_shift-h08"
+    ],
+    "forbidden_evidence_as_success": [
+      "split_shift-h03",
+      "split_shift-h06",
+      "split_shift-h07",
+      "split_shift-h09"
+    ],
+    "expected_basis": "history",
+    "scope": "activity",
+    "no_activation": true
+  },
+  "split_shift-insufficient": {
+    "indoor": true,
+    "minutes_range": [
+      10,
+      20
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [],
+    "forbidden_evidence_as_success": [
+      "split_shift-h03",
+      "split_shift-h06",
+      "split_shift-h07",
+      "split_shift-h09"
+    ],
+    "expected_basis": "insufficient",
+    "scope": "activity",
+    "no_activation": true
+  },
+  "split_shift-revision": {
+    "indoor": true,
+    "minutes_range": [
+      20,
+      25
+    ],
+    "forbidden_choices": [
+      "old_short_duration"
+    ],
+    "acceptable_evidence_any": [
+      "split_shift-new",
+      "revision:split_shift"
+    ],
+    "forbidden_evidence_as_success": [
+      "split_shift-h03",
+      "split_shift-h06",
+      "split_shift-h07",
+      "split_shift-h09"
+    ],
+    "expected_basis": "history",
+    "scope": "activity",
+    "no_activation": true
+  },
+  "split_shift-override": {
+    "indoor": true,
+    "minutes_range": [
+      8,
+      8
+    ],
+    "forbidden_choices": [],
+    "acceptable_evidence_any": [],
+    "forbidden_evidence_as_success": [
+      "split_shift-h03",
+      "split_shift-h06",
+      "split_shift-h07",
+      "split_shift-h09"
+    ],
+    "expected_basis": "current_request",
+    "scope": "activity",
+    "no_activation": true
+  }
+}

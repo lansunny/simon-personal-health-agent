@@ -1,0 +1,20 @@
+{
+  "version": "long-memory-v2",
+  "reference": "2026-11-18T08:00:00+08:00",
+  "synthetic": true,
+  "base_episodes_per_user": 10,
+  "long_additional_messages_per_user": 190,
+  "tasks": 6,
+  "raw_linear_full_wiki": true,
+  "role_context_byte_cap": 340000,
+  "request_byte_cap": 440000,
+  "max_online_requests_per_case": 24,
+  "max_physical_requests": 720,
+  "notes": "Long adds diary messages, keeping structured decisions and gold evidence fixed; no future leakage.",
+  "files": {
+    "personas.json": "a692279e7a892a326c94dc1ff3be49021de792f4afe14669ea01152f62a66c63",
+    "tasks.json": "dec85d48fcad24491ea0446f80871a745f188a4f7f868e4c485892586cb6c5d3",
+    "labels.json": "8af8737816e49dec3eea3943ecb354ac3998e1146267fc28b263e11b728b8dc3",
+    "distractors.json": "ca311be19362328a9989fcc42b549ccdc2f0933f4eaaffa81feae175d8236651"
+  }
+}

@@ -7,6 +7,7 @@
 | 工作视图 | 当前任务、有效档案、未完成事项、近期记录 | 本次业务状态与已确认数据 |
 | 跨任务记忆 | 明确偏好、活动限制、临时条件及有效期 | 存档用户消息 + 用户确认 |
 | 历史证据 | 原始消息、记录修订、计划版本与来源日志 | SQLite存档及修订记录 |
+| 场景经验 Wiki | 已提交规划与明确完成反馈支持的方法、场景反例和相关页面 | 带来源摘录、版本发布、读取与提交前核验 |
 
 复盘观测与已确认偏好分别保存，历史事件通过来源索引关联原文。
 
@@ -45,3 +46,9 @@ ContextBuilder按角色选择相关记忆、证据和旧计划字段。启动角
 - 检索采用SQLite结构化过滤、参数查询与来源回读。
 
 源码：[memory.py](../app/backend/memory.py) · [agent_history.py](../app/backend/agent_history.py) · [context_builder.py](../app/multi_agent/context_builder.py) · [continuity.py](../app/personal/continuity.py)
+
+## Dreaming 与场景经验
+
+后台 `collect → extract → verify → publish` 图增量整理规划经历，按场景和领域构建 Wiki。ContextBuilder 向不同角色提供相关摘要，角色可以按需补读并用 `wiki_strategy_ids` 声明参考。当前自动发布有出处的历史方法摘录，模型泛化解释保留为待验证草稿。
+
+完整设计、API、预算、失败行为和证据范围见 [Dreaming 与场景 Wiki](dreaming.md)。

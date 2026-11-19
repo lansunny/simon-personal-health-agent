@@ -139,8 +139,9 @@ class Controller:
         except ExecutionStopped as exc:
             if exc.layer not in ('dependency','attempt') or exc.code!='DEADLINE_EXCEEDED':
                 raise
-            error = DependencyFailure('DEPENDENCY_TIMEOUT', dependency=dependency,
-                                      retryable=True,count_for_circuit=True)
+            started=permit_box.get('attempt_started',False)
+            error = DependencyFailure('DEPENDENCY_TIMEOUT' if started else 'BULKHEAD_FULL', dependency=dependency,
+                                      retryable=started,count_for_circuit=started)
             self.store.failure(dependency,error,self.clock(),permit_box.get('permit'))
             raise error from None
 
@@ -152,6 +153,7 @@ class Controller:
             last = None
             for number in range(attempts):
                 check()
+                permit_box['attempt_started']=False
                 try:
                     with scope('attempt', min(settings.model_attempt_timeout_seconds if dependency.startswith('model:')
                                              else settings.external_attempt_timeout_seconds, remaining())):
@@ -159,9 +161,11 @@ class Controller:
                             check()
                             if meter:meter()
                             check()
+                            permit_box['attempt_started']=True
                             emit('dependency.attempt', dependency=dependency, attempt=number+1)
                             return function()
-                        value = bounded_call(dependency,perform) if isolate else perform()
+                        queue={'wait_seconds':settings.model_queue_wait_seconds,'max_waiters':settings.model_queue_max_waiters} if dependency.startswith('model:') else {}
+                        value = bounded_call(dependency,perform,**queue) if isolate else perform()
                         check()
                     self.store.success(dependency,permit,self.clock())
                     emit('dependency.success', dependency=dependency, attempts=number+1)
@@ -170,8 +174,9 @@ class Controller:
                     # 父任务/节点到期或取消不能被依赖重试、备用源或熔断吞掉。
                     if exc.layer != 'attempt':
                         raise
-                    last = DependencyFailure('DEPENDENCY_TIMEOUT', dependency=dependency,
-                                             retryable=True, count_for_circuit=True)
+                    started=permit_box.get('attempt_started',False)
+                    last = DependencyFailure('DEPENDENCY_TIMEOUT' if started else 'BULKHEAD_FULL', dependency=dependency,
+                                             retryable=started, count_for_circuit=started)
                 except Exception as exc:
                     from app.errors import BudgetExceeded
                     if isinstance(exc, BudgetExceeded):

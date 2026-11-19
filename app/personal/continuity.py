@@ -5,6 +5,8 @@ from datetime import datetime, timedelta, timezone
 from uuid import uuid4
 from app.multi_agent.quantification import nutrition_total
 
+KINDS_DOMAIN = {'activity':'activity','meal':'diet','sleep':'sleep'}
+
 
 def stamp():
     return datetime.now(timezone.utc).isoformat()
@@ -144,7 +146,8 @@ class Continuity:
             if linked_goal:
                 domain={'meal':'diet','activity':'activity','sleep':'sleep'}[item['kind']]
                 if domain not in self.get('goal',linked_goal)['domains']:linked_goal=None
-            new={**old,**item,'goal_id':linked_goal or old.get('goal_id'),'origin':'plan','plan_version':plan['version']}
+            new={**old,**item,'goal_id':linked_goal or old.get('goal_id'),'origin':'plan','plan_version':plan['version'],
+                 'wiki_usage':[u for u in body.get('wiki_usage',[]) if u.get('role') in (KINDS_DOMAIN.get(item['kind']), 'coordinator')]}
             if all(old.get(k)==v for k,v in new.items() if k not in ('revision','updated_at','status')):continue
             self.put('task',object_id,new,'waiting_confirmation' if item.get('assumed') else 'scheduled')
         for old in self.list('task',limit=10000):
@@ -159,15 +162,23 @@ class Continuity:
         with self.store.connection() as db:
             existing=db.execute('SELECT * FROM personal_journal WHERE dedupe_key=?',(key,)).fetchone()
             if existing:
-                if json.loads(existing['body'])!={'task_id':task_id,**body}:raise ValueError('反馈幂等标识已用于不同内容。')
+                previous={k:v for k,v in json.loads(existing['body']).items() if k not in ('task_snapshot','source_message_id')}
+                if previous!={'task_id':task_id,**body}:raise ValueError('反馈幂等标识已用于不同内容。')
                 return {'feedback_id':existing['id'],'duplicate':True,'task':self.get('task',task_id)}
         source=self.memory.message('user',body.get('note') or f"事项{task_id}反馈：{body['outcome']}",dedupe_key=key+':source')
         # 该来源与反馈事务分别持久，但幂等键确保反馈不会被重复计入。
-        payload={'task_id':task_id,**body}
+        payload={'task_id':task_id,**body,'task_snapshot':{k:task.get(k) for k in
+                 ('plan_version','logical_id','kind','start_at','end_at','quantities','wiki_usage')},'source_message_id':source}
         with self.store.connection() as db:
             db.execute('BEGIN IMMEDIATE')
-            feedback_id=self.append('feedback',task_id,payload,key,db)
+            replay=db.execute('SELECT * FROM personal_journal WHERE dedupe_key=?',(key,)).fetchone()
+            if replay:
+                public={k:v for k,v in json.loads(replay['body']).items() if k not in ('task_snapshot','source_message_id')}
+                if public!={'task_id':task_id,**body}:raise ValueError('反馈幂等标识已用于不同内容。')
+                return {'feedback_id':replay['id'],'duplicate':True,'task':self.get('task',task_id)}
             row=db.execute("SELECT revision FROM personal_objects WHERE kind='task' AND id=?",(task_id,)).fetchone()
+            if row['revision']!=task['revision']:raise ValueError('事项已变化，请重新读取后提交反馈。')
+            feedback_id=self.append('feedback',task_id,payload,key,db)
             from zoneinfo import ZoneInfo
             actual=datetime.fromisoformat(body['recorded_at']) if body.get('recorded_at') else datetime.now(timezone.utc)
             if actual>datetime.now(timezone.utc)+timedelta(minutes=5):raise ValueError('不能记录未来的执行反馈。')

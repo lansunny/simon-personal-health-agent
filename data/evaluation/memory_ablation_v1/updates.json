@@ -1,0 +1,74 @@
+[
+  {
+    "persona": "soup_worker",
+    "key": "diet.preferences",
+    "value": [
+      "现在不吃菌菇，晚餐改选鸡蛋蔬菜饭；过去的菌菇饭经验不再适用。"
+    ],
+    "at": "2026-11-20T08:00:00+08:00",
+    "episode": {
+      "id": "soup_worker-new",
+      "date": "2026-11-20",
+      "domain": "diet",
+      "scene": "meeting",
+      "method": "新安排下提前做好鸡蛋蔬菜饭，晚餐直接加热。",
+      "outcome": "completed",
+      "note": "换班或换工作后的新安排，实际完成并愿意继续；以前相应选择不再优先。",
+      "minutes": 30
+    }
+  },
+  {
+    "persona": "fish_worker",
+    "key": "diet.preferences",
+    "value": [
+      "换工作后不再吃鱼；晚餐优先豆腐盖饭，旧鱼饭经验不再适用。"
+    ],
+    "at": "2026-11-20T08:00:00+08:00",
+    "episode": {
+      "id": "fish_worker-new",
+      "date": "2026-11-20",
+      "domain": "diet",
+      "scene": "meeting",
+      "method": "新工作日提前准备豆腐盖饭，按饭盒分装。",
+      "outcome": "completed",
+      "note": "换班或换工作后的新安排，实际完成并愿意继续；以前相应选择不再优先。",
+      "minutes": 30
+    }
+  },
+  {
+    "persona": "flat_walker",
+    "key": "activity.constraints",
+    "value": [
+      "换班后晚间更重视照明；只选照明明确的街区环道，旧绿地步道照明未知，不再优先。"
+    ],
+    "at": "2026-11-20T08:00:00+08:00",
+    "episode": {
+      "id": "flat_walker-new",
+      "date": "2026-11-20",
+      "domain": "activity",
+      "scene": "meeting",
+      "method": "新班次晚间选有照明证据的街区环道轻松步行。",
+      "outcome": "completed",
+      "note": "换班或换工作后的新安排，实际完成并愿意继续；以前相应选择不再优先。",
+      "minutes": 30
+    }
+  },
+  {
+    "persona": "split_shift",
+    "key": "activity.constraints",
+    "value": [
+      "已换为较早下班的新班次；普通工作日现在更愿意做二十到二十五分钟，旧加班短时方法不再优先。"
+    ],
+    "at": "2026-11-20T08:00:00+08:00",
+    "episode": {
+      "id": "split_shift-new",
+      "date": "2026-11-20",
+      "domain": "activity",
+      "scene": "meeting",
+      "method": "新班次工作日安排二十到二十五分钟室内轻松活动，保留休息。",
+      "outcome": "completed",
+      "note": "换班或换工作后的新安排，实际完成并愿意继续；以前相应选择不再优先。",
+      "minutes": 22
+    }
+  }
+]

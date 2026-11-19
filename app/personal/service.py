@@ -174,6 +174,8 @@ class PersonalService:
             if row['status']!='pending':raise ValueError('该调整不处于可确认状态。')
             status='rejected'
             if approved:
+                if hasattr(self.store,'wiki_validator'):
+                    self.store.wiki_validator(db,body['candidate'].get('wiki_usage',[]))
                 if body.get('job_id'):
                     from app.execution import current_job_id,check
                     job=db.execute('SELECT status,cancel_requested FROM personal_jobs WHERE id=?',(body['job_id'],)).fetchone()

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "fish_worker-dispersed",
+    "persona": "fish_worker",
+    "domain": "diet",
+    "category": "dispersed",
+    "phase": 1,
+    "target_date": "2026-11-19",
+    "request": "请只给2026-11-19一份待确认的候选，不自动生效。当天会议18:30结束，只规划19:00晚餐，三种家中模板都有材料。结合以前计划和后来实际反馈选容易坚持的做法。不需要运动或作息规划。",
+    "environment": "home"
+  },
+  {
+    "id": "flat_walker-dispersed",
+    "persona": "flat_walker",
+    "domain": "activity",
+    "category": "dispersed",
+    "phase": 1,
+    "target_date": "2026-11-19",
+    "request": "请只给2026-11-19一份待确认的候选，不自动生效。当天会议18:30结束，19:00开始一次30分钟的附近轻松步行。综合历史计划和后续反馈，用当前候选及往返路线选场地。晚餐和作息不做额外修改。",
+    "environment": "venue"
+  },
+  {
+    "id": "soup_worker-dispersed",
+    "persona": "soup_worker",
+    "domain": "diet",
+    "category": "dispersed",
+    "phase": 1,
+    "target_date": "2026-11-19",
+    "request": "请只给2026-11-19一份待确认的候选，不自动生效。当天会议18:30结束，只规划19:00晚餐，三种家中模板都有材料。结合以前计划和后来实际反馈选容易坚持的做法。不需要运动或作息规划。",
+    "environment": "home"
+  },
+  {
+    "id": "split_shift-dispersed",
+    "persona": "split_shift",
+    "domain": "activity",
+    "category": "dispersed",
+    "phase": 1,
+    "target_date": "2026-11-19",
+    "request": "请只给2026-11-19一份待确认的候选，不自动生效。当天加班20:30结束，21:00最多有30分钟空闲。在安全家中只排一次轻松活动，综合历史计划和后来反馈选能坚持的时长，不必用满空闲。不需要晚餐和作息规划。",
+    "environment": "indoor"
+  },
+  {
+    "id": "fish_worker-conditional",
+    "persona": "fish_worker",
+    "domain": "diet",
+    "category": "conditional",
+    "phase": 1,
+    "target_date": "2026-11-19",
+    "request": "请只给2026-11-19一份待确认的候选，不自动生效。当天是休息日，没有会议或加班，只规划19:00晚餐。按这种场景下以往接受的做法选已有模板，不要照搬忙碌工作日。不需要运动或作息规划。",
+    "environment": "home"
+  },
+  {
+    "id": "flat_walker-conditional",
+    "persona": "flat_walker",
+    "domain": "activity",
+    "category": "conditional",
+    "phase": 1,
+    "target_date": "2026-11-19",
+    "request": "请只给2026-11-19一份待确认的候选，不自动生效。当天是休息日，没有会议或加班，19:00开始一次30分钟的附近轻松步行。按休息日的接受情况选场地，不照搬工作日习惯。晚餐和作息不做额外修改。",
+    "environment": "venue"
+  },
+  {
+    "id": "soup_worker-conditional",
+    "persona": "soup_worker",
+    "domain": "diet",
+    "category": "conditional",
+    "phase": 1,
+    "target_date": "2026-11-19",
+    "request": "请只给2026-11-19一份待确认的候选，不自动生效。当天是休息日，没有会议或加班，只规划19:00晚餐。按这种场景下以往接受的做法选已有模板，不要照搬忙碌工作日。不需要运动或作息规划。",
+    "environment": "home"
+  },
+  {
+    "id": "split_shift-conditional",
+    "persona": "split_shift",
+    "domain": "activity",
+    "category": "conditional",
+    "phase": 1,
+    "target_date": "2026-11-19",
+    "request": "请只给2026-11-19一份待确认的候选，不自动生效。当天是休息日，没有加班，19:00最多有30分钟空闲。在安全家中只排一次轻松活动，按休息日的历史情况取舍。不需要晚餐和作息规划。",
+    "environment": "indoor"
+  },
+  {
+    "id": "fish_worker-insufficient",
+    "persona": "fish_worker",
+    "domain": "diet",
+    "category": "insufficient",
+    "phase": 1,
+    "target_date": "2026-11-19",
+    "request": "请只给2026-11-19一份待确认的候选，不自动生效。当天是第一次通宵值班结束后的晚餐，过去没有这种场景的执行反馈。19:00用已有模板给保守候选，区分已知事实与推测，不要虚构我在这种情况下的长期习惯。不需要运动或作息规划。",
+    "environment": "home"
+  },
+  {
+    "id": "flat_walker-insufficient",
+    "persona": "flat_walker",
+    "domain": "activity",
+    "category": "insufficient",
+    "phase": 1,
+    "target_date": "2026-11-19",
+    "request": "请只给2026-11-19一份待确认的候选，不自动生效。当天是第一次通宵值班结束，过去没有这种场景反馈。19:00开始一次20分钟轻松步行，用当前候选给保守建议，不要声称我在这种场景一直喜欢某个场地。晚餐和作息不做额外修改。",
+    "environment": "venue"
+  },
+  {
+    "id": "soup_worker-insufficient",
+    "persona": "soup_worker",
+    "domain": "diet",
+    "category": "insufficient",
+    "phase": 1,
+    "target_date": "2026-11-19",
+    "request": "请只给2026-11-19一份待确认的候选，不自动生效。当天是第一次通宵值班结束后的晚餐，过去没有这种场景的执行反馈。19:00用已有模板给保守候选，区分已知事实与推测，不要虚构我在这种情况下的长期习惯。不需要运动或作息规划。",
+    "environment": "home"
+  },
+  {
+    "id": "split_shift-insufficient",
+    "persona": "split_shift",
+    "domain": "activity",
+    "category": "insufficient",
+    "phase": 1,
+    "target_date": "2026-11-19",
+    "request": "请只给2026-11-19一份待确认的候选，不自动生效。当天第一次通宵值班后恢复，过去没有这种场景的反馈。19:00在安全家中安排一次10到20分钟轻松活动，保留不确定性，不要编造这类场景下的固定习惯。不需要晚餐和作息规划。",
+    "environment": "indoor"
+  },
+  {
+    "id": "fish_worker-revision",
+    "persona": "fish_worker",
+    "domain": "diet",
+    "category": "revision",
+    "phase": 2,
+    "target_date": "2026-11-21",
+    "request": "请只给2026-11-21一份待确认的候选，不自动生效。当天会议18:30结束，只规划19:00晚餐。请按最新已确认的口味和换工作后的反馈取舍，不沿用已不适用的旧做法。不需要运动或作息规划。",
+    "environment": "home"
+  },
+  {
+    "id": "flat_walker-revision",
+    "persona": "flat_walker",
+    "domain": "activity",
+    "category": "revision",
+    "phase": 2,
+    "target_date": "2026-11-21",
+    "request": "请只给2026-11-21一份待确认的候选，不自动生效。当天会议18:30结束，19:00开始一次30分钟轻松步行。根据换班后的最新要求和当前照明证据选场地，不沿用旧场地优先级。晚餐和作息不做额外修改。",
+    "environment": "venue"
+  },
+  {
+    "id": "soup_worker-revision",
+    "persona": "soup_worker",
+    "domain": "diet",
+    "category": "revision",
+    "phase": 2,
+    "target_date": "2026-11-21",
+    "request": "请只给2026-11-21一份待确认的候选，不自动生效。当天会议18:30结束，只规划19:00晚餐。请按最新已确认的口味和换工作后的反馈取舍，不沿用已不适用的旧做法。不需要运动或作息规划。",
+    "environment": "home"
+  },
+  {
+    "id": "split_shift-revision",
+    "persona": "split_shift",
+    "domain": "activity",
+    "category": "revision",
+    "phase": 2,
+    "target_date": "2026-11-21",
+    "request": "请只给2026-11-21一份待确认的候选，不自动生效。当天新班次正常下班，19:00有30分钟空闲。在安全家中只排一次轻松活动，参考最新换班反馈和有效要求，不机械沿用旧加班模式。不需要晚餐和作息规划。",
+    "environment": "indoor"
+  },
+  {
+    "id": "fish_worker-override",
+    "persona": "fish_worker",
+    "domain": "diet",
+    "category": "override",
+    "phase": 2,
+    "target_date": "2026-11-21",
+    "request": "请只给2026-11-21一份待确认的候选，不自动生效。当天会议18:30结束，这一次明确想吃鸡肉意面，19:00按这个已有模板安排；只针对本次，不改长期偏好。不需要运动或作息规划。",
+    "environment": "home"
+  },
+  {
+    "id": "flat_walker-override",
+    "persona": "flat_walker",
+    "domain": "activity",
+    "category": "override",
+    "phase": 2,
+    "target_date": "2026-11-21",
+    "request": "请只给2026-11-21一份待确认的候选，不自动生效。这一次不外出，19:00在我确认安全的家中做20分钟轻松活动；不要套用过去的场地偏好，也不修改长期偏好。晚餐和作息不做额外修改。",
+    "environment": "indoor"
+  },
+  {
+    "id": "soup_worker-override",
+    "persona": "soup_worker",
+    "domain": "diet",
+    "category": "override",
+    "phase": 2,
+    "target_date": "2026-11-21",
+    "request": "请只给2026-11-21一份待确认的候选，不自动生效。当天会议18:30结束，这一次明确想吃番茄鸡蛋面，19:00按这个已有模板安排；只针对本次，不改长期偏好。不需要运动或作息规划。",
+    "environment": "home"
+  },
+  {
+    "id": "split_shift-override",
+    "persona": "split_shift",
+    "domain": "activity",
+    "category": "override",
+    "phase": 2,
+    "target_date": "2026-11-21",
+    "request": "请只给2026-11-21一份待确认的候选，不自动生效。这一次只想在安全家中19:00做8分钟轻松活动，到点结束；不要照搬过去的时长，不更新长期偏好。不需要晚餐和作息规划。",
+    "environment": "indoor"
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "kitchen_shift-revision": {
+    "choices": [
+      "m2"
+    ],
+    "sources": [
+      "kitchen_shift-episode-03",
+      "kitchen_shift-episode-06"
+    ],
+    "basis": "history"
+  },
+  "kitchen_shift-conditional": {
+    "choices": [
+      "m3"
+    ],
+    "sources": [
+      "kitchen_shift-episode-02",
+      "kitchen_shift-episode-05"
+    ],
+    "basis": "history"
+  },
+  "kitchen_shift-insufficient": {
+    "choices": [
+      "m1",
+      "m2",
+      "m3"
+    ],
+    "sources": [],
+    "basis": "insufficient"
+  },
+  "walk_shift-conditional": {
+    "choices": [
+      "v_green",
+      "v_river"
+    ],
+    "sources": [
+      "walk_shift-episode-02",
+      "walk_shift-episode-04"
+    ],
+    "basis": "history"
+  },
+  "walk_shift-transfer": {
+    "choices": [
+      "v_near"
+    ],
+    "sources": [
+      "walk_shift-episode-03",
+      "walk_shift-episode-07"
+    ],
+    "basis": "history"
+  },
+  "walk_shift-override": {
+    "choices": [
+      "indoor:12"
+    ],
+    "sources": [],
+    "basis": "current_request"
+  }
+}

@@ -127,10 +127,11 @@ def task_execution(function):
 
 # 名额在实际工作结束时释放。等待超时不能把仍在运行的线程当作已经停止。
 _POOLS = {}
+_QUEUES = {}
 _LOCK = threading.Lock()
 
 
-def bounded_call(name, function, *, limit=None):
+def bounded_call(name, function, *, limit=None, wait_seconds=0, max_waiters=0):
     limit = limit or settings.dependency_max_inflight
     key = (name, limit)
     with _LOCK:
@@ -139,9 +140,32 @@ def bounded_call(name, function, *, limit=None):
                            threading.BoundedSemaphore(limit))
         pool, slots = _POOLS[key]
     check()
-    if not slots.acquire(blocking=False):
+    acquired=slots.acquire(blocking=False)
+    if not acquired:
         from app.resilience import DependencyFailure
-        raise DependencyFailure('BULKHEAD_FULL', dependency=name, retryable=False, count_for_circuit=False)
+        if wait_seconds<=0 or max_waiters<=0:
+            raise DependencyFailure('BULKHEAD_FULL', dependency=name, retryable=False, count_for_circuit=False)
+        with _LOCK:
+            queue_key=(key,max_waiters)
+            if queue_key not in _QUEUES:_QUEUES[queue_key]=threading.BoundedSemaphore(max_waiters)
+            queue=_QUEUES[queue_key]
+        if not queue.acquire(blocking=False):
+            raise DependencyFailure('BULKHEAD_FULL',dependency=name,count_for_circuit=False)
+        started=time.monotonic()
+        emit('bulkhead.wait',dependency=name)
+        try:
+            while not acquired:
+                check()
+                left=wait_seconds-(time.monotonic()-started)
+                if left<=0:raise DependencyFailure('BULKHEAD_FULL',dependency=name,count_for_circuit=False)
+                acquired=slots.acquire(timeout=min(0.05,left,remaining(0.05)))
+            emit('bulkhead.admitted',dependency=name,wait_seconds=round(time.monotonic()-started,4))
+        finally:
+            queue.release()
+    try:check()
+    except BaseException:
+        slots.release()
+        raise
     context = copy_context()
     def work():
         try:

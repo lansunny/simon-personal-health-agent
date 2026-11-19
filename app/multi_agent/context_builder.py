@@ -42,6 +42,11 @@ class ContextBuilder:
 
     def build(self, role, context):
         data = copy.deepcopy(context)
+        if role in ('activity','diet','sleep') and data.get('scenario_wiki'):
+            wiki=data['scenario_wiki']
+            wiki['pages']=[p for p in wiki.get('pages',[]) if p.get('page_id','').endswith('.'+role)]
+            wiki['catalog']=[p for p in wiki.get('catalog',[]) if p.get('page_id','').endswith('.'+role)]
+            data['wiki_allowed_strategy_ids']=[s['strategy_id'] for p in wiki['pages'] for s in p.get('strategies',[])]
         memories = data.pop('memory_context', [])
         topics = {'diet': {'diet'}, 'activity': {'activity'}, 'sleep': {'sleep'}}.get(role)
         data['relevant_memories'] = [m for m in memories if not topics or m.get('topic') in topics]
@@ -62,6 +67,11 @@ class ContextBuilder:
         original = estimate_units(data)
         dropped = []
         # 只减少可选项，保留当前请求、有效档案、意图和协调所需草稿。
+        # 经验为可选排序资料，优先让出预算；当前任务硬约束仍完整保留。
+        if estimate_units(data)>self.budget and data.get('scenario_wiki'):
+            data['scenario_wiki']={k:v for k,v in data['scenario_wiki'].items() if k!='pages'}
+            data['scenario_wiki']['pages']=[]
+            data['wiki_allowed_strategy_ids']=[]
         for key in ('dialogue', 'records', 'external_evidence', 'retrieved_evidence', 'relevant_memories'):
             values = data.get(key)
             if not isinstance(values, list):

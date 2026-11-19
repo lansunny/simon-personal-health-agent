@@ -133,6 +133,33 @@ def normalize_intent(plan, state):
     plan = IntentPlan.model_validate(plan).model_dump()
     plan['sections'] = list(dict.fromkeys(plan['sections']))
     plan['external_tools'] = list(dict.fromkeys(plan['external_tools']))
+    # 明确排除的是规划领域；不能把“不需要运动计划”变成新增运动分支的活动约束。
+    message=state.get('user_message','')
+    latest = next((row['content'] for row in reversed(state.get('dialogue', [])) if row['role'] == 'user'), message)
+    dates = list(dict.fromkeys(re.findall(r'(?<!\d)\d{4}-\d{2}-\d{2}(?!\d)', latest)))
+    if len(dates) == 1:
+        plan['target_date'] = dates[0]
+    elif not dates and (relative := re.search(r'今天|今晚|明天|明晚|后天', latest)):
+        as_of = state.get('as_of') or date.today().isoformat()
+        offset = {'今天': 0, '今晚': 0, '明天': 1, '明晚': 1, '后天': 2}[relative.group()]
+        plan['target_date'] = (date.fromisoformat(as_of) + timedelta(days=offset)).isoformat()
+    if plan['target_date'] and len(dates) <= 1 and not re.search(r'每周|未来\s*[二两三四五六七2-7]\s*天|一周|下周', latest):
+        plan['single_day'] = bool(plan['single_day'] or re.search(r'只|当天|今晚|明晚|那天|一次', latest))
+    else:
+        plan['single_day'] = False
+    clock = r'(?<!\d)([01]\d|2[0-3])[:：]([0-5]\d)(?!\d)'
+    stated_times = {f'{hour}:{minute}' for hour, minute in re.findall(clock, latest)}
+    plan['meal_times'] = {meal: value for meal, value in plan['meal_times'].items() if value in stated_times}
+    for meal, label in {'breakfast': '早餐', 'lunch': '午餐', 'dinner': '晚餐'}.items():
+        match = re.search(label + r'\s*(?:放在|定在|安排在|改到|在|为|从)?\s*' + clock, latest)
+        match = match or re.search(clock + r'\s*(?:开始|吃|用|的)?\s*' + label, latest)
+        if match:
+            plan['meal_times'][meal] = ':'.join(match.groups())
+    activity_excluded=bool(re.search(r'(?:不需要|不用|不必)(?:安排|制定|规划)?(?:运动|活动)(?:计划|安排)|只(?:规划|安排)(?:晚餐|早餐|午餐|饮食)',message))
+    if activity_excluded:
+        plan['sections']=[s for s in plan['sections'] if s!='activity']
+        for key in ('available_activity_days','minutes_per_session','activity_constraints'):plan['temporary'][key]=None
+        plan['external_tools']=[t for t in plan['external_tools'] if t!='venues']
     if not plan['city']:
         plan['city'] = state.get('task_city', '') or (state.get('location') or {}).get('city','')
     if not plan['start_place']:
@@ -144,9 +171,11 @@ def normalize_intent(plan, state):
         plan['activity_type'] = preferences['activity.type']
     if plan['target_date']:
         try:
-            date.fromisoformat(plan['target_date'])
+            target = date.fromisoformat(plan['target_date'])
+            if plan['intent'] in ('plan', 'adjust') and target < date.fromisoformat(state.get('as_of') or date.today().isoformat()):
+                plan.update(intent='clarify', question='这个日期已经过去了，请告诉我希望安排在哪一天。')
         except ValueError:
-            plan.update(intent='clarify', question='请给出明确的查询日期，例如 2026-10-03。')
+            plan.update(intent='clarify', target_date='', single_day=False, question='请给出有效的日期，例如 2026-11-19。')
     if any(tool in plan['external_tools'] for tool in ('weather', 'venues')) and not plan['city'] and not state.get('location'):
         plan.update(intent='clarify', question='查询天气或场地需要地点。请在城市框填写城市，或回复“我在杭州”。')
     if plan.get('dining_mode') == 'eat_out' and plan['intent'] in ('plan', 'adjust') and 'diet' not in plan['sections']:

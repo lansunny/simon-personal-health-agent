@@ -1,0 +1,406 @@
+{
+  "complete_matrix": true,
+  "model_ids": [
+    "deepseek-flash"
+  ],
+  "stats": {
+    "short": {
+      "raw": {
+        "n": 6,
+        "strict": 3,
+        "choices": 4,
+        "worker_choices": 4,
+        "candidate_aligned": 4,
+        "worker_correct_final_choice_wrong": [],
+        "date_time": 6,
+        "source_supported": 0,
+        "source_required": 4,
+        "largest_input_tokens": 8161,
+        "median_seconds": 25.97,
+        "read_wiki": 0,
+        "history_reads": 16,
+        "wiki_ids_declared": 0,
+        "full_inline_max_entries": 0,
+        "statuses": {
+          "waiting_confirmation": 6
+        },
+        "model_errors": {},
+        "online": {
+          "requests": 69,
+          "input_tokens": 377138,
+          "output_tokens": 21103,
+          "cache_hit_input_tokens": 318848
+        },
+        "build": {
+          "requests": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_hit_input_tokens": 0
+        }
+      },
+      "linear": {
+        "n": 6,
+        "strict": 4,
+        "choices": 5,
+        "worker_choices": 5,
+        "candidate_aligned": 5,
+        "worker_correct_final_choice_wrong": [],
+        "date_time": 6,
+        "source_supported": 4,
+        "source_required": 4,
+        "largest_input_tokens": 11029,
+        "median_seconds": 24.06,
+        "read_wiki": 0,
+        "history_reads": 18,
+        "wiki_ids_declared": 0,
+        "full_inline_max_entries": 10,
+        "statuses": {
+          "waiting_confirmation": 6
+        },
+        "model_errors": {},
+        "online": {
+          "requests": 69,
+          "input_tokens": 419859,
+          "output_tokens": 20878,
+          "cache_hit_input_tokens": 348416
+        },
+        "build": {
+          "requests": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_hit_input_tokens": 0
+        }
+      },
+      "wiki": {
+        "n": 6,
+        "strict": 5,
+        "choices": 6,
+        "worker_choices": 6,
+        "candidate_aligned": 6,
+        "worker_correct_final_choice_wrong": [],
+        "date_time": 6,
+        "source_supported": 1,
+        "source_required": 4,
+        "largest_input_tokens": 11047,
+        "median_seconds": 25.91,
+        "read_wiki": 11,
+        "history_reads": 6,
+        "wiki_ids_declared": 5,
+        "full_inline_max_entries": 0,
+        "statuses": {
+          "waiting_confirmation": 6
+        },
+        "model_errors": {},
+        "online": {
+          "requests": 66,
+          "input_tokens": 425184,
+          "output_tokens": 22634,
+          "cache_hit_input_tokens": 345216
+        },
+        "build": {
+          "requests": 4,
+          "input_tokens": 6204,
+          "output_tokens": 730,
+          "cache_hit_input_tokens": 4608
+        }
+      },
+      "full": {
+        "n": 6,
+        "strict": 5,
+        "choices": 5,
+        "worker_choices": 5,
+        "candidate_aligned": 5,
+        "worker_correct_final_choice_wrong": [],
+        "date_time": 6,
+        "source_supported": 2,
+        "source_required": 4,
+        "largest_input_tokens": 8472,
+        "median_seconds": 27.11,
+        "read_wiki": 0,
+        "history_reads": 17,
+        "wiki_ids_declared": 0,
+        "full_inline_max_entries": 10,
+        "statuses": {
+          "waiting_confirmation": 6
+        },
+        "model_errors": {},
+        "online": {
+          "requests": 69,
+          "input_tokens": 402562,
+          "output_tokens": 19929,
+          "cache_hit_input_tokens": 341376
+        },
+        "build": {
+          "requests": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_hit_input_tokens": 0
+        }
+      }
+    },
+    "long": {
+      "raw": {
+        "n": 6,
+        "strict": 4,
+        "choices": 4,
+        "worker_choices": 4,
+        "candidate_aligned": 4,
+        "worker_correct_final_choice_wrong": [],
+        "date_time": 5,
+        "source_supported": 1,
+        "source_required": 4,
+        "largest_input_tokens": 9402,
+        "median_seconds": 24.57,
+        "read_wiki": 0,
+        "history_reads": 18,
+        "wiki_ids_declared": 0,
+        "full_inline_max_entries": 0,
+        "statuses": {
+          "needs_manual_revision": 1,
+          "waiting_confirmation": 5
+        },
+        "model_errors": {},
+        "online": {
+          "requests": 69,
+          "input_tokens": 387838,
+          "output_tokens": 19836,
+          "cache_hit_input_tokens": 328320
+        },
+        "build": {
+          "requests": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_hit_input_tokens": 0
+        }
+      },
+      "linear": {
+        "n": 6,
+        "strict": 4,
+        "choices": 4,
+        "worker_choices": 4,
+        "candidate_aligned": 4,
+        "worker_correct_final_choice_wrong": [],
+        "date_time": 6,
+        "source_supported": 1,
+        "source_required": 4,
+        "largest_input_tokens": 8815,
+        "median_seconds": 25.7,
+        "read_wiki": 0,
+        "history_reads": 18,
+        "wiki_ids_declared": 0,
+        "full_inline_max_entries": 4,
+        "statuses": {
+          "waiting_confirmation": 6
+        },
+        "model_errors": {},
+        "online": {
+          "requests": 69,
+          "input_tokens": 391163,
+          "output_tokens": 20843,
+          "cache_hit_input_tokens": 333440
+        },
+        "build": {
+          "requests": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_hit_input_tokens": 0
+        }
+      },
+      "wiki": {
+        "n": 6,
+        "strict": 4,
+        "choices": 5,
+        "worker_choices": 5,
+        "candidate_aligned": 5,
+        "worker_correct_final_choice_wrong": [],
+        "date_time": 6,
+        "source_supported": 0,
+        "source_required": 4,
+        "largest_input_tokens": 10314,
+        "median_seconds": 25.31,
+        "read_wiki": 13,
+        "history_reads": 6,
+        "wiki_ids_declared": 5,
+        "full_inline_max_entries": 0,
+        "statuses": {
+          "waiting_confirmation": 6
+        },
+        "model_errors": {},
+        "online": {
+          "requests": 69,
+          "input_tokens": 440428,
+          "output_tokens": 21223,
+          "cache_hit_input_tokens": 351744
+        },
+        "build": {
+          "requests": 4,
+          "input_tokens": 6210,
+          "output_tokens": 759,
+          "cache_hit_input_tokens": 4992
+        }
+      },
+      "full": {
+        "n": 6,
+        "strict": 4,
+        "choices": 5,
+        "worker_choices": 5,
+        "candidate_aligned": 5,
+        "worker_correct_final_choice_wrong": [],
+        "date_time": 6,
+        "source_supported": 2,
+        "source_required": 4,
+        "largest_input_tokens": 55294,
+        "median_seconds": 25.74,
+        "read_wiki": 0,
+        "history_reads": 19,
+        "wiki_ids_declared": 0,
+        "full_inline_max_entries": 200,
+        "statuses": {
+          "waiting_confirmation": 6
+        },
+        "model_errors": {},
+        "online": {
+          "requests": 67,
+          "input_tokens": 1294851,
+          "output_tokens": 19596,
+          "cache_hit_input_tokens": 956928
+        },
+        "build": {
+          "requests": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "cache_hit_input_tokens": 0
+        }
+      }
+    }
+  },
+  "matched_quality": {
+    "short": {
+      "raw": {
+        "n": 6,
+        "both": [
+          "kitchen_shift-conditional",
+          "walk_shift-override",
+          "walk_shift-transfer"
+        ],
+        "base_only": [],
+        "test_only": [
+          "kitchen_shift-revision",
+          "walk_shift-conditional"
+        ],
+        "base_seconds": 25.99,
+        "test_seconds": 24.99,
+        "base_input_tokens": 192188,
+        "test_input_tokens": 191354
+      },
+      "linear": {
+        "n": 6,
+        "both": [
+          "kitchen_shift-conditional",
+          "kitchen_shift-revision",
+          "walk_shift-override",
+          "walk_shift-transfer"
+        ],
+        "base_only": [],
+        "test_only": [
+          "walk_shift-conditional"
+        ],
+        "base_seconds": 24.28,
+        "test_seconds": 24.61,
+        "base_input_tokens": 265999,
+        "test_input_tokens": 264573
+      },
+      "full": {
+        "n": 6,
+        "both": [
+          "kitchen_shift-conditional",
+          "kitchen_shift-revision",
+          "walk_shift-override",
+          "walk_shift-transfer"
+        ],
+        "base_only": [
+          "kitchen_shift-insufficient"
+        ],
+        "test_only": [
+          "walk_shift-conditional"
+        ],
+        "base_seconds": 24.44,
+        "test_seconds": 24.61,
+        "base_input_tokens": 261874,
+        "test_input_tokens": 264573
+      }
+    },
+    "long": {
+      "raw": {
+        "n": 6,
+        "both": [
+          "kitchen_shift-revision",
+          "walk_shift-override",
+          "walk_shift-transfer"
+        ],
+        "base_only": [
+          "kitchen_shift-insufficient"
+        ],
+        "test_only": [
+          "kitchen_shift-conditional"
+        ],
+        "base_seconds": 25.07,
+        "test_seconds": 25.13,
+        "base_input_tokens": 190257,
+        "test_input_tokens": 227335
+      },
+      "linear": {
+        "n": 6,
+        "both": [
+          "kitchen_shift-revision",
+          "walk_shift-override",
+          "walk_shift-transfer"
+        ],
+        "base_only": [
+          "kitchen_shift-insufficient"
+        ],
+        "test_only": [
+          "kitchen_shift-conditional"
+        ],
+        "base_seconds": 23.06,
+        "test_seconds": 25.13,
+        "base_input_tokens": 185320,
+        "test_input_tokens": 227335
+      },
+      "full": {
+        "n": 6,
+        "both": [
+          "kitchen_shift-conditional",
+          "kitchen_shift-revision",
+          "walk_shift-override",
+          "walk_shift-transfer"
+        ],
+        "base_only": [],
+        "test_only": [],
+        "base_seconds": 24.35,
+        "test_seconds": 24.26,
+        "base_input_tokens": 896477,
+        "test_input_tokens": 289512
+      }
+    }
+  },
+  "request_accounting": {
+    "online": {
+      "requests": 547,
+      "input_tokens": 4139023,
+      "output_tokens": 166042,
+      "cache_hit_input_tokens": 3324288
+    },
+    "build": {
+      "requests": 8,
+      "input_tokens": 12414,
+      "output_tokens": 1489,
+      "cache_hit_input_tokens": 9600
+    },
+    "budget": 555,
+    "trace_starts": 555,
+    "reconciled": true
+  },
+  "data_fingerprints_match": true,
+  "source_fingerprints_match": true
+}

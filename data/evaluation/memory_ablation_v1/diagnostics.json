@@ -1,0 +1,14 @@
+[
+  {
+    "task_id": "soup_worker-dispersed",
+    "masked_pages": [
+      "meeting.diet"
+    ]
+  },
+  {
+    "task_id": "flat_walker-dispersed",
+    "masked_pages": [
+      "meeting.activity"
+    ]
+  }
+]

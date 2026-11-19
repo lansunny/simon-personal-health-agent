@@ -19,7 +19,7 @@ def make_schedule(plan, state):
         requested = datetime.fromisoformat(intent['target_date']).date()
         if requested >= now.date():
             start = start.replace(year=requested.year, month=requested.month, day=requested.day)
-    if start <= now:
+    if start <= now and not intent.get('single_day'):
         start += timedelta(days=1)
     evidence = state.get('external_evidence', [])
     outing = next((e.get('data') for e in evidence if e['tool'] == 'outing' and e.get('data')), {})
@@ -28,11 +28,21 @@ def make_schedule(plan, state):
     forecasts += [row for e in evidence if e.get('tool')=='weather' and e.get('status')=='ok' for row in (e.get('data') or {}).get('forecast',[])]
     weather_by_date = {r['time']: r for r in forecasts}
     candidates = {c['id']: c for c in outing.get('candidates', []) if c.get('id')}
-    choices = {c['weekday']: c for c in state.get('activity', {}).get('venue_choices', [])}
+    choices_by_date, choices_by_weekday = {}, {}
+    target = intent.get('target_date') if intent.get('single_day') else ''
+    for choice in state.get('activity', {}).get('venue_choices', []):
+        choice_date = choice.get('date') or target
+        if choice_date:
+            choices_by_date.setdefault(choice_date, choice)
+        elif choice.get('weekday') is not None:
+            choices_by_weekday.setdefault(choice['weekday'], choice)
     origin = intent.get('start_place') or ('本次授权定位点' if state.get('location') else '待确认的出发点')
     days, budget = plan['activity_days'], plan['minutes_per_session']
     selected = {math.floor(i * 7 / days) for i in range(days)} if days else set()
-    if intent.get('available_weekdays'):
+    if target:
+        selected = {0} if days else set()
+        plan['activity_days'] = len(selected)
+    elif intent.get('available_weekdays'):
         available_dates = [i for i in range(7) if (start + timedelta(days=i)).weekday() in intent['available_weekdays']]
         selected = set(available_dates[:days])
         plan['activity_days'] = len(selected)
@@ -46,7 +56,7 @@ def make_schedule(plan, state):
         weather_assessment=assess_forecast(forecast)
         bad_weather=weather_assessment['status']=='avoid_outdoor'
         unknown_weather=weather_assessment['status']=='unknown'
-        choice = choices.get(when.weekday(), {})
+        choice = choices_by_date.get(when.date().isoformat()) or choices_by_weekday.get(when.weekday(), {})
         candidate = candidates.get(choice.get('candidate_id'), {})
         route = candidate.get('route', {})
         back_route = candidate.get('return_route', {})

@@ -1,0 +1,15 @@
+{
+  "formal_seed_issue": "Reused v1 entry importer mapped non-meeting contexts to routine in archived plan run messages.",
+  "formal_seed_trip_histories": {
+    "walk_shift-episode-03": "休息日常健康安排",
+    "walk_shift-episode-07": "休息日常健康安排",
+    "walk_shift-episode-09": "休息日常健康安排"
+  },
+  "offline_repaired_run_context": "出差旅行后的健康安排",
+  "offline_repaired_visible_pages": [
+    "trip.activity",
+    "routine.activity"
+  ],
+  "real_model_requests": 0,
+  "formal_matrix_modified": false
+}

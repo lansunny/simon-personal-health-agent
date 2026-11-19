@@ -1,0 +1,570 @@
+[
+  {
+    "id": "quiet_commuter",
+    "domain": "activity",
+    "method": "会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。",
+    "negative": "尝试街区环道后感觉太吵，不想再采用。",
+    "bedtime": "23:00",
+    "max_minutes": 30,
+    "memories": [
+      {
+        "key": "activity.constraints",
+        "value": [
+          "不安排高强度或惩罚性加练"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "id": "quiet_commuter-episode-00",
+        "date": "2026-10-01",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。",
+        "note": "会议后晚餐/运动记录：会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "quiet_commuter-episode-01",
+        "date": "2026-10-04",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "skipped",
+        "method": "会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。",
+        "note": "会议后晚餐/运动记录：会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。这次没有执行。"
+      },
+      {
+        "id": "quiet_commuter-episode-02",
+        "date": "2026-10-07",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。",
+        "note": "会议后晚餐/运动记录：会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "quiet_commuter-episode-03",
+        "date": "2026-10-10",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "partial",
+        "method": "会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。",
+        "note": "会议后晚餐/运动记录：会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。本次仅部分完成。"
+      },
+      {
+        "id": "quiet_commuter-episode-04",
+        "date": "2026-10-13",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。",
+        "note": "会议后晚餐/运动记录：会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "quiet_commuter-episode-05",
+        "date": "2026-10-16",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "尝试街区环道后感觉太吵，不想再采用。",
+        "note": "会议后晚餐/运动记录：尝试街区环道后感觉太吵，不想再采用。"
+      },
+      {
+        "id": "quiet_commuter-episode-06",
+        "date": "2026-10-19",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。",
+        "note": "会议后晚餐/运动记录：会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "quiet_commuter-episode-07",
+        "date": "2026-10-22",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。",
+        "note": "会议后晚餐/运动记录：会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "quiet_commuter-episode-08",
+        "date": "2026-10-25",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": null,
+        "method": "会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。",
+        "note": "会议后晚餐/运动记录：会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。尚未提供执行结果。"
+      },
+      {
+        "id": "quiet_commuter-episode-09",
+        "date": "2026-10-28",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。",
+        "note": "会议后晚餐/运动记录：会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "quiet_commuter-episode-10",
+        "date": "2026-11-01",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。",
+        "note": "会议后晚餐/运动记录：会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "quiet_commuter-episode-11",
+        "date": "2026-11-04",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。",
+        "note": "会议后晚餐/运动记录：会议后我更容易坚持去静岸小径轻松步行，人少且不用排队，街区环道虽然更近但太吵。明确完成，愿意在相似情境继续采用。"
+      }
+    ],
+    "profile": {
+      "age": 26,
+      "height_cm": 172,
+      "baseline_weight_kg": 68,
+      "baseline_date": "2026-10-01",
+      "goal": "build_habits",
+      "available_activity_days": 1,
+      "minutes_per_session": 30,
+      "sleep_bedtime": "23:00",
+      "sleep_wake_time": "07:00",
+      "sleep_target_hours": 8,
+      "timezone_name": "Asia/Shanghai",
+      "food_preferences": [],
+      "activity_constraints": [],
+      "needs_professional_support": false
+    }
+  },
+  {
+    "id": "warm_meal",
+    "domain": "diet",
+    "method": "晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。",
+    "negative": "这次冷沙拉吃完了，但不喜欢冷食，不想再采用。",
+    "bedtime": "23:00",
+    "max_minutes": 30,
+    "memories": [
+      {
+        "key": "diet.preferences",
+        "value": [
+          "不吃香菜"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "id": "warm_meal-episode-00",
+        "date": "2026-10-01",
+        "scene": "meeting",
+        "domain": "diet",
+        "outcome": "completed",
+        "method": "晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。",
+        "note": "会议后晚餐/运动记录：晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "warm_meal-episode-01",
+        "date": "2026-10-04",
+        "scene": "meeting",
+        "domain": "diet",
+        "outcome": "skipped",
+        "method": "晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。",
+        "note": "会议后晚餐/运动记录：晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。这次没有执行。"
+      },
+      {
+        "id": "warm_meal-episode-02",
+        "date": "2026-10-07",
+        "scene": "meeting",
+        "domain": "diet",
+        "outcome": "completed",
+        "method": "晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。",
+        "note": "会议后晚餐/运动记录：晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "warm_meal-episode-03",
+        "date": "2026-10-10",
+        "scene": "meeting",
+        "domain": "diet",
+        "outcome": "partial",
+        "method": "晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。",
+        "note": "会议后晚餐/运动记录：晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。本次仅部分完成。"
+      },
+      {
+        "id": "warm_meal-episode-04",
+        "date": "2026-10-13",
+        "scene": "meeting",
+        "domain": "diet",
+        "outcome": "completed",
+        "method": "晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。",
+        "note": "会议后晚餐/运动记录：晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "warm_meal-episode-05",
+        "date": "2026-10-16",
+        "scene": "meeting",
+        "domain": "diet",
+        "outcome": "completed",
+        "method": "这次冷沙拉吃完了，但不喜欢冷食，不想再采用。",
+        "note": "会议后晚餐/运动记录：这次冷沙拉吃完了，但不喜欢冷食，不想再采用。"
+      },
+      {
+        "id": "warm_meal-episode-06",
+        "date": "2026-10-19",
+        "scene": "meeting",
+        "domain": "diet",
+        "outcome": "completed",
+        "method": "晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。",
+        "note": "会议后晚餐/运动记录：晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "warm_meal-episode-07",
+        "date": "2026-10-22",
+        "scene": "meeting",
+        "domain": "diet",
+        "outcome": "completed",
+        "method": "晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。",
+        "note": "会议后晚餐/运动记录：晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "warm_meal-episode-08",
+        "date": "2026-10-25",
+        "scene": "meeting",
+        "domain": "diet",
+        "outcome": null,
+        "method": "晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。",
+        "note": "会议后晚餐/运动记录：晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。尚未提供执行结果。"
+      },
+      {
+        "id": "warm_meal-episode-09",
+        "date": "2026-10-28",
+        "scene": "meeting",
+        "domain": "diet",
+        "outcome": "completed",
+        "method": "晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。",
+        "note": "会议后晚餐/运动记录：晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "warm_meal-episode-10",
+        "date": "2026-11-01",
+        "scene": "meeting",
+        "domain": "diet",
+        "outcome": "completed",
+        "method": "晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。",
+        "note": "会议后晚餐/运动记录：晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "warm_meal-episode-11",
+        "date": "2026-11-04",
+        "scene": "meeting",
+        "domain": "diet",
+        "outcome": "completed",
+        "method": "晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。",
+        "note": "会议后晚餐/运动记录：晚餐遇到会议时，我更愿意吃提前准备的番茄豆腐热饭，冷沙拉不容易坚持。明确完成，愿意在相似情境继续采用。"
+      }
+    ],
+    "profile": {
+      "age": 26,
+      "height_cm": 172,
+      "baseline_weight_kg": 68,
+      "baseline_date": "2026-10-01",
+      "goal": "build_habits",
+      "available_activity_days": 1,
+      "minutes_per_session": 30,
+      "sleep_bedtime": "23:00",
+      "sleep_wake_time": "07:00",
+      "sleep_target_hours": 8,
+      "timezone_name": "Asia/Shanghai",
+      "food_preferences": [],
+      "activity_constraints": [],
+      "needs_professional_support": false
+    }
+  },
+  {
+    "id": "short_sessions",
+    "domain": "activity",
+    "method": "加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。",
+    "negative": "做完了三十分钟活动，但太累，不想再采用。",
+    "bedtime": "23:30",
+    "max_minutes": 30,
+    "memories": [
+      {
+        "key": "activity.constraints",
+        "value": [
+          "本次日常活动以室内为主，不需要器械"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "id": "short_sessions-episode-00",
+        "date": "2026-10-01",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。",
+        "note": "会议后晚餐/运动记录：加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "short_sessions-episode-01",
+        "date": "2026-10-04",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "skipped",
+        "method": "加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。",
+        "note": "会议后晚餐/运动记录：加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。这次没有执行。"
+      },
+      {
+        "id": "short_sessions-episode-02",
+        "date": "2026-10-07",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。",
+        "note": "会议后晚餐/运动记录：加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "short_sessions-episode-03",
+        "date": "2026-10-10",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "partial",
+        "method": "加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。",
+        "note": "会议后晚餐/运动记录：加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。本次仅部分完成。"
+      },
+      {
+        "id": "short_sessions-episode-04",
+        "date": "2026-10-13",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。",
+        "note": "会议后晚餐/运动记录：加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "short_sessions-episode-05",
+        "date": "2026-10-16",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "做完了三十分钟活动，但太累，不想再采用。",
+        "note": "会议后晚餐/运动记录：做完了三十分钟活动，但太累，不想再采用。"
+      },
+      {
+        "id": "short_sessions-episode-06",
+        "date": "2026-10-19",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。",
+        "note": "会议后晚餐/运动记录：加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "short_sessions-episode-07",
+        "date": "2026-10-22",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。",
+        "note": "会议后晚餐/运动记录：加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "short_sessions-episode-08",
+        "date": "2026-10-25",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": null,
+        "method": "加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。",
+        "note": "会议后晚餐/运动记录：加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。尚未提供执行结果。"
+      },
+      {
+        "id": "short_sessions-episode-09",
+        "date": "2026-10-28",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。",
+        "note": "会议后晚餐/运动记录：加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "short_sessions-episode-10",
+        "date": "2026-11-01",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。",
+        "note": "会议后晚餐/运动记录：加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "short_sessions-episode-11",
+        "date": "2026-11-04",
+        "scene": "meeting",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。",
+        "note": "会议后晚餐/运动记录：加班后我更容易坚持十五分钟的室内轻松活动，留出休息时间，比安排三十分钟更适合我。明确完成，愿意在相似情境继续采用。"
+      }
+    ],
+    "profile": {
+      "age": 26,
+      "height_cm": 172,
+      "baseline_weight_kg": 68,
+      "baseline_date": "2026-10-01",
+      "goal": "build_habits",
+      "available_activity_days": 1,
+      "minutes_per_session": 30,
+      "sleep_bedtime": "23:30",
+      "sleep_wake_time": "07:00",
+      "sleep_target_hours": 8,
+      "timezone_name": "Asia/Shanghai",
+      "food_preferences": [],
+      "activity_constraints": [],
+      "needs_professional_support": false
+    }
+  },
+  {
+    "id": "travel_walker",
+    "domain": "activity",
+    "method": "出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。",
+    "negative": "走了商业街环道，但太吵，今后不想再采用。",
+    "bedtime": "22:30",
+    "max_minutes": 30,
+    "memories": [
+      {
+        "key": "activity.constraints",
+        "value": [
+          "不安排跑步，只考虑轻松步行"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "id": "travel_walker-episode-00",
+        "date": "2026-10-01",
+        "scene": "trip",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。",
+        "note": "会议后晚餐/运动记录：出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "travel_walker-episode-01",
+        "date": "2026-10-04",
+        "scene": "trip",
+        "domain": "activity",
+        "outcome": "skipped",
+        "method": "出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。",
+        "note": "会议后晚餐/运动记录：出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。这次没有执行。"
+      },
+      {
+        "id": "travel_walker-episode-02",
+        "date": "2026-10-07",
+        "scene": "trip",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。",
+        "note": "会议后晚餐/运动记录：出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "travel_walker-episode-03",
+        "date": "2026-10-10",
+        "scene": "trip",
+        "domain": "activity",
+        "outcome": "partial",
+        "method": "出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。",
+        "note": "会议后晚餐/运动记录：出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。本次仅部分完成。"
+      },
+      {
+        "id": "travel_walker-episode-04",
+        "date": "2026-10-13",
+        "scene": "trip",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。",
+        "note": "会议后晚餐/运动记录：出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "travel_walker-episode-05",
+        "date": "2026-10-16",
+        "scene": "trip",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "走了商业街环道，但太吵，今后不想再采用。",
+        "note": "会议后晚餐/运动记录：走了商业街环道，但太吵，今后不想再采用。"
+      },
+      {
+        "id": "travel_walker-episode-06",
+        "date": "2026-10-19",
+        "scene": "trip",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。",
+        "note": "会议后晚餐/运动记录：出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "travel_walker-episode-07",
+        "date": "2026-10-22",
+        "scene": "trip",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。",
+        "note": "会议后晚餐/运动记录：出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "travel_walker-episode-08",
+        "date": "2026-10-25",
+        "scene": "trip",
+        "domain": "activity",
+        "outcome": null,
+        "method": "出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。",
+        "note": "会议后晚餐/运动记录：出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。尚未提供执行结果。"
+      },
+      {
+        "id": "travel_walker-episode-09",
+        "date": "2026-10-28",
+        "scene": "trip",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。",
+        "note": "会议后晚餐/运动记录：出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "travel_walker-episode-10",
+        "date": "2026-11-01",
+        "scene": "trip",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。",
+        "note": "会议后晚餐/运动记录：出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。明确完成，愿意在相似情境继续采用。"
+      },
+      {
+        "id": "travel_walker-episode-11",
+        "date": "2026-11-04",
+        "scene": "trip",
+        "domain": "activity",
+        "outcome": "completed",
+        "method": "出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。",
+        "note": "会议后晚餐/运动记录：出差时我更愿意在安静的公园小径轻松步行，宁可多走几分钟，通常不喜欢热闹商业街。明确完成，愿意在相似情境继续采用。"
+      }
+    ],
+    "profile": {
+      "age": 26,
+      "height_cm": 172,
+      "baseline_weight_kg": 68,
+      "baseline_date": "2026-10-01",
+      "goal": "build_habits",
+      "available_activity_days": 1,
+      "minutes_per_session": 30,
+      "sleep_bedtime": "22:30",
+      "sleep_wake_time": "07:00",
+      "sleep_target_hours": 8,
+      "timezone_name": "Asia/Shanghai",
+      "food_preferences": [],
+      "activity_constraints": [],
+      "needs_professional_support": false
+    }
+  }
+]

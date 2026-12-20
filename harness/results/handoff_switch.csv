@@ -1,0 +1,19 @@
+﻿order,steps,down,accepted,missed,duplicate
+activate_first,0,0,1,0,0
+activate_first,0,1,1,0,0
+activate_first,1,0,,1,0
+activate_first,1,1,,1,0
+activate_first,2,0,2,0,0
+activate_first,2,1,,1,0
+activate_first,3,0,2,0,0
+activate_first,3,1,2,0,0
+stage_first,0,0,1,0,0
+stage_first,0,1,1,0,0
+stage_first,1,0,1,0,0
+stage_first,1,1,1,0,0
+stage_first,2,0,1,0,0
+stage_first,2,1,1,0,0
+stage_first,3,0,2,0,0
+stage_first,3,1,2,0,0
+version_only,3,0,1 2,0,1
+check_sent,3,0,1,0,0

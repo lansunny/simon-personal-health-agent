@@ -1,0 +1,17 @@
+﻿fault,run,ack_lead_ms,primary_pid,standby_pid,owner,restart_ms,offset_ms,missed
+standby,1,882,18576,15760,B,,6,0
+standby,2,888,5276,15760,B,,6,0
+standby,3,888,40980,15760,B,,13,0
+standby,4,889,32432,15760,B,,11,0
+restart,1,887,29312,45264,A,208.37,5,0
+restart,2,887,18484,41256,B,219.52,16,0
+restart,3,887,43520,24336,A,210.07,5,0
+restart,4,889,40764,19700,A,219.95,6,0
+restart_late,1,886,47660,38984,A,205.71,311,0
+restart_late,2,888,20612,46812,A,211.76,328,0
+restart_late,3,889,45124,27560,A,202.11,310,0
+restart_late,4,888,45204,5760,A,208.32,318,0
+receiver_lock,1,887,29904,10772,B,,167,0
+receiver_lock,2,889,29904,10772,B,,166,0
+receiver_lock,3,887,29904,10772,A,,159,0
+receiver_lock,4,889,29904,10772,A,,158,0

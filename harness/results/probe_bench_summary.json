@@ -1,0 +1,461 @@
+{
+  "all_public": 1000,
+  "groups": {
+    "all": {
+      "by_method": {
+        "cover": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 424,
+          "total_probes_to_cert": 1219,
+          "verified_hits": {
+            "1": 311,
+            "2": 392,
+            "3": 424,
+            "5": 452
+          }
+        },
+        "first": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 410,
+          "total_probes_to_cert": 1430,
+          "verified_hits": {
+            "1": 302,
+            "2": 375,
+            "3": 410,
+            "5": 445
+          }
+        },
+        "prior": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 419,
+          "total_probes_to_cert": 1289,
+          "verified_hits": {
+            "1": 311,
+            "2": 389,
+            "3": 419,
+            "5": 449
+          }
+        },
+        "raw_cover": {
+          "first_legal_wrong_objective": 72,
+          "legal_hits3": 430,
+          "total_probes_to_cert": 2063,
+          "verified_hits": {
+            "1": 272,
+            "2": 342,
+            "3": 370,
+            "5": 400
+          }
+        },
+        "spaced": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 411,
+          "total_probes_to_cert": 1325,
+          "verified_hits": {
+            "1": 302,
+            "2": 381,
+            "3": 411,
+            "5": 439
+          }
+        }
+      },
+      "cover_vs_first": {
+        "ci95_pp": [
+          0.0,
+          5.88
+        ],
+        "gain": 34,
+        "loss": 20,
+        "pp": 2.84
+      },
+      "cover_vs_prior": {
+        "ci95_pp": [
+          -0.61,
+          2.64
+        ],
+        "gain": 11,
+        "loss": 6,
+        "pp": 1.01
+      },
+      "n": 493,
+      "sources": 493
+    },
+    "any_slot": {
+      "by_method": {
+        "cover": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 346,
+          "total_probes_to_cert": 964,
+          "verified_hits": {
+            "1": 258,
+            "2": 322,
+            "3": 346,
+            "5": 365
+          }
+        },
+        "first": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 332,
+          "total_probes_to_cert": 1175,
+          "verified_hits": {
+            "1": 249,
+            "2": 305,
+            "3": 332,
+            "5": 358
+          }
+        },
+        "prior": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 341,
+          "total_probes_to_cert": 1034,
+          "verified_hits": {
+            "1": 258,
+            "2": 319,
+            "3": 341,
+            "5": 362
+          }
+        },
+        "raw_cover": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 346,
+          "total_probes_to_cert": 964,
+          "verified_hits": {
+            "1": 258,
+            "2": 322,
+            "3": 346,
+            "5": 365
+          }
+        },
+        "spaced": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 333,
+          "total_probes_to_cert": 1070,
+          "verified_hits": {
+            "1": 249,
+            "2": 311,
+            "3": 333,
+            "5": 352
+          }
+        }
+      },
+      "cover_vs_first": {
+        "ci95_pp": [
+          0.0,
+          7.05
+        ],
+        "gain": 34,
+        "loss": 20,
+        "pp": 3.53
+      },
+      "cover_vs_prior": {
+        "ci95_pp": [
+          -0.76,
+          3.27
+        ],
+        "gain": 11,
+        "loss": 6,
+        "pp": 1.26
+      },
+      "n": 397,
+      "sources": 397
+    },
+    "any_width2": {
+      "by_method": {
+        "cover": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 80,
+          "total_probes_to_cert": 368,
+          "verified_hits": {
+            "1": 55,
+            "2": 72,
+            "3": 80,
+            "5": 88
+          }
+        },
+        "first": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 72,
+          "total_probes_to_cert": 469,
+          "verified_hits": {
+            "1": 54,
+            "2": 62,
+            "3": 72,
+            "5": 82
+          }
+        },
+        "prior": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 78,
+          "total_probes_to_cert": 389,
+          "verified_hits": {
+            "1": 55,
+            "2": 70,
+            "3": 78,
+            "5": 87
+          }
+        },
+        "raw_cover": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 80,
+          "total_probes_to_cert": 368,
+          "verified_hits": {
+            "1": 55,
+            "2": 72,
+            "3": 80,
+            "5": 88
+          }
+        },
+        "spaced": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 74,
+          "total_probes_to_cert": 371,
+          "verified_hits": {
+            "1": 54,
+            "2": 68,
+            "3": 74,
+            "5": 83
+          }
+        }
+      },
+      "cover_vs_first": {
+        "ci95_pp": [
+          -0.96,
+          17.31
+        ],
+        "gain": 16,
+        "loss": 8,
+        "pp": 7.69
+      },
+      "cover_vs_prior": {
+        "ci95_pp": [
+          -2.88,
+          7.69
+        ],
+        "gain": 5,
+        "loss": 3,
+        "pp": 1.92
+      },
+      "n": 104,
+      "sources": 104
+    },
+    "any_with_options": {
+      "by_method": {
+        "cover": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 176,
+          "total_probes_to_cert": 794,
+          "verified_hits": {
+            "1": 88,
+            "2": 152,
+            "3": 176,
+            "5": 195
+          }
+        },
+        "first": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 162,
+          "total_probes_to_cert": 1005,
+          "verified_hits": {
+            "1": 79,
+            "2": 135,
+            "3": 162,
+            "5": 188
+          }
+        },
+        "prior": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 171,
+          "total_probes_to_cert": 864,
+          "verified_hits": {
+            "1": 88,
+            "2": 149,
+            "3": 171,
+            "5": 192
+          }
+        },
+        "raw_cover": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 176,
+          "total_probes_to_cert": 794,
+          "verified_hits": {
+            "1": 88,
+            "2": 152,
+            "3": 176,
+            "5": 195
+          }
+        },
+        "spaced": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 163,
+          "total_probes_to_cert": 900,
+          "verified_hits": {
+            "1": 79,
+            "2": 141,
+            "3": 163,
+            "5": 182
+          }
+        }
+      },
+      "cover_vs_first": {
+        "ci95_pp": [
+          0.0,
+          12.33
+        ],
+        "gain": 34,
+        "loss": 20,
+        "pp": 6.17
+      },
+      "cover_vs_prior": {
+        "ci95_pp": [
+          -1.32,
+          5.73
+        ],
+        "gain": 11,
+        "loss": 6,
+        "pp": 2.2
+      },
+      "n": 227,
+      "sources": 227
+    },
+    "earliest": {
+      "by_method": {
+        "cover": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 78,
+          "total_probes_to_cert": 255,
+          "verified_hits": {
+            "1": 53,
+            "2": 70,
+            "3": 78,
+            "5": 87
+          }
+        },
+        "first": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 78,
+          "total_probes_to_cert": 255,
+          "verified_hits": {
+            "1": 53,
+            "2": 70,
+            "3": 78,
+            "5": 87
+          }
+        },
+        "prior": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 78,
+          "total_probes_to_cert": 255,
+          "verified_hits": {
+            "1": 53,
+            "2": 70,
+            "3": 78,
+            "5": 87
+          }
+        },
+        "raw_cover": {
+          "first_legal_wrong_objective": 72,
+          "legal_hits3": 84,
+          "total_probes_to_cert": 1099,
+          "verified_hits": {
+            "1": 14,
+            "2": 20,
+            "3": 24,
+            "5": 35
+          }
+        },
+        "spaced": {
+          "first_legal_wrong_objective": 0,
+          "legal_hits3": 78,
+          "total_probes_to_cert": 255,
+          "verified_hits": {
+            "1": 53,
+            "2": 70,
+            "3": 78,
+            "5": 87
+          }
+        }
+      },
+      "cover_vs_first": {
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "gain": 0,
+        "loss": 0,
+        "pp": 0.0
+      },
+      "cover_vs_prior": {
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "gain": 0,
+        "loss": 0,
+        "pp": 0.0
+      },
+      "n": 96,
+      "sources": 96
+    }
+  },
+  "revision_stress": {
+    "cases": 272,
+    "methods": {
+      "first": {
+        "eventual_queries": 1010,
+        "verified_by_1": 141,
+        "verified_by_2": 187,
+        "verified_by_3": 211
+      },
+      "ignore_prior": {
+        "eventual_queries": 885,
+        "verified_by_1": 146,
+        "verified_by_2": 199,
+        "verified_by_3": 219
+      },
+      "retry_cover": {
+        "eventual_queries": 817,
+        "verified_by_1": 141,
+        "verified_by_2": 197,
+        "verified_by_3": 219
+      },
+      "retry_first": {
+        "eventual_queries": 964,
+        "verified_by_1": 141,
+        "verified_by_2": 195,
+        "verified_by_3": 215
+      },
+      "retry_prior": {
+        "eventual_queries": 871,
+        "verified_by_1": 141,
+        "verified_by_2": 197,
+        "verified_by_3": 219
+      }
+    },
+    "reconfirm_plus_cover_vs_reconfirm_plus_prior": {
+      "ci95_pp": [
+        -2.57,
+        2.57
+      ],
+      "gain": 6,
+      "loss": 6,
+      "pp": 0.0
+    },
+    "reconfirm_plus_prior_vs_ignore_old_receipt": {
+      "ci95_pp": [
+        -2.57,
+        2.94
+      ],
+      "gain": 8,
+      "loss": 8,
+      "pp": 0.0
+    },
+    "unverified_reuse_correct_by_chance": 141,
+    "unverified_reuse_fresh_certificates": 0,
+    "unverified_reuse_wrong": 131
+  },
+  "test_n": 493,
+  "tiny_world_cases_checked": 155,
+  "train_n": 507,
+  "train_sources": 507,
+  "version": 3
+}

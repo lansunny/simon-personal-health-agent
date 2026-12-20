@@ -1,0 +1,83 @@
+{
+  "audit": {
+    "base": {
+      "config_observations": 240,
+      "sends_checked": 1200,
+      "excluded_sends_with_witness": 718,
+      "feasible": 148,
+      "immediate_safe": 122,
+      "blind_now_unsafe": 118,
+      "safe_only_after_wait": 26,
+      "manual_disagree": 0,
+      "certificate_disagree": 0,
+      "false_original_certainty": 0,
+      "avoidable_unknown": 0,
+      "unknown": 204,
+      "forced_abstentions": 92,
+      "empty_read_extra_feasible": 46
+    },
+    "shift": {
+      "config_observations": 1080,
+      "sends_checked": 8424,
+      "excluded_sends_with_witness": 7619,
+      "feasible": 324,
+      "immediate_safe": 296,
+      "blind_now_unsafe": 784,
+      "safe_only_after_wait": 28,
+      "manual_disagree": 0,
+      "certificate_disagree": 0,
+      "false_original_certainty": 0,
+      "avoidable_unknown": 0,
+      "unknown": 900,
+      "forced_abstentions": 756,
+      "empty_read_extra_feasible": 202
+    }
+  },
+  "outside_contract": {
+    "retention too optimistic": {
+      "send": 2,
+      "original": 8,
+      "delay": 0,
+      "effects": [
+        2,
+        8
+      ]
+    },
+    "original admission delayed": {
+      "send": 1,
+      "original": 6,
+      "delay": 0,
+      "effects": [
+        1,
+        6
+      ]
+    },
+    "retry admission delayed": {
+      "send": 4,
+      "original": 0,
+      "delay": 1,
+      "effects": [
+        0,
+        5
+      ]
+    },
+    "inclusive assumed at a strict boundary": {
+      "send": 2,
+      "original": 8,
+      "delay": 0,
+      "effects": [
+        2,
+        8
+      ]
+    },
+    "expired history mislabeled complete": {
+      "send": 7,
+      "original": 0,
+      "delay": 0,
+      "effects": [
+        0,
+        7
+      ]
+    }
+  }
+}

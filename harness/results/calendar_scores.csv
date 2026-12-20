@@ -1,0 +1,1601 @@
+﻿key,method,value,source,issue,correct,days
+calendar_scheduling_example_0,solver_all,"Monday, 14:30 - 15:30",solver,,1,1
+calendar_scheduling_example_1,solver_all,"Monday, 09:30 - 10:00",solver,,0,1
+calendar_scheduling_example_2,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_3,solver_all,"Monday, 09:30 - 10:30",solver,,1,1
+calendar_scheduling_example_4,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_4,raw,"Monday, 14:00 - 14:30",initial,Existing event on Monday from 14:00 to 14:30 conflicts.,0,1
+calendar_scheduling_example_4,generic,"Monday, 10:00 - 10:30",retry,,1,1
+calendar_scheduling_example_4,conflict,"Monday, 10:00 - 10:30",retry,,1,1
+calendar_scheduling_example_4,verify_repair,"Monday, 10:00 - 10:30",solver,Existing event on Monday from 14:00 to 14:30 conflicts.,1,1
+calendar_scheduling_example_4,full,"Monday, 10:00 - 10:30",retry,Existing event on Monday from 14:00 to 14:30 conflicts.,1,1
+calendar_scheduling_example_4,solver_sample,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_5,solver_all,"Monday, 10:00 - 10:30",solver,,0,1
+calendar_scheduling_example_6,solver_all,"Monday, 14:30 - 15:30",solver,,1,1
+calendar_scheduling_example_7,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_8,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_9,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_10,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_11,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_12,solver_all,"Monday, 13:00 - 14:00",solver,,1,1
+calendar_scheduling_example_12,raw,"Monday, 13:00 - 14:00",initial,,1,1
+calendar_scheduling_example_12,generic,"Monday, 13:00 - 14:00",initial,,1,1
+calendar_scheduling_example_12,conflict,"Monday, 13:00 - 14:00",initial,,1,1
+calendar_scheduling_example_12,verify_repair,"Monday, 13:00 - 14:00",initial,,1,1
+calendar_scheduling_example_12,full,"Monday, 13:00 - 14:00",initial,,1,1
+calendar_scheduling_example_12,solver_sample,"Monday, 13:00 - 14:00",solver,,1,1
+calendar_scheduling_example_13,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_14,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_15,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_16,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_17,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_18,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_19,solver_all,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_20,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_21,solver_all,"Monday, 09:00 - 10:00",solver,,1,1
+calendar_scheduling_example_22,solver_all,"Monday, 10:30 - 11:30",solver,,1,1
+calendar_scheduling_example_23,solver_all,"Monday, 10:30 - 11:30",solver,,1,1
+calendar_scheduling_example_24,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_25,solver_all,"Monday, 13:30 - 14:30",solver,,1,1
+calendar_scheduling_example_26,solver_all,"Monday, 15:30 - 16:30",solver,,1,1
+calendar_scheduling_example_27,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_28,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_29,solver_all,"Monday, 12:00 - 13:00",solver,,1,1
+calendar_scheduling_example_30,solver_all,"Monday, 11:30 - 12:00",solver,,0,1
+calendar_scheduling_example_31,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_32,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_32,raw,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_32,generic,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_32,conflict,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_32,verify_repair,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_32,full,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_32,solver_sample,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_33,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_33,raw,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_33,generic,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_33,conflict,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_33,verify_repair,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_33,full,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_33,solver_sample,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_34,solver_all,"Monday, 09:00 - 10:00",solver,,1,1
+calendar_scheduling_example_35,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_36,solver_all,"Monday, 10:30 - 11:30",solver,,1,1
+calendar_scheduling_example_36,raw,"Monday, 11:00 - 12:00",initial,,0,1
+calendar_scheduling_example_36,generic,"Monday, 11:00 - 12:00",initial,,0,1
+calendar_scheduling_example_36,conflict,"Monday, 11:00 - 12:00",initial,,0,1
+calendar_scheduling_example_36,verify_repair,"Monday, 11:00 - 12:00",initial,,0,1
+calendar_scheduling_example_36,full,"Monday, 11:00 - 12:00",initial,,0,1
+calendar_scheduling_example_36,solver_sample,"Monday, 10:30 - 11:30",solver,,1,1
+calendar_scheduling_example_37,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_38,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_39,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_40,solver_all,"Monday, 14:00 - 15:00",solver,,1,1
+calendar_scheduling_example_40,raw,"Monday, 14:00 - 15:00",initial,,1,1
+calendar_scheduling_example_40,generic,"Monday, 14:00 - 15:00",initial,,1,1
+calendar_scheduling_example_40,conflict,"Monday, 14:00 - 15:00",initial,,1,1
+calendar_scheduling_example_40,verify_repair,"Monday, 14:00 - 15:00",initial,,1,1
+calendar_scheduling_example_40,full,"Monday, 14:00 - 15:00",initial,,1,1
+calendar_scheduling_example_40,solver_sample,"Monday, 14:00 - 15:00",solver,,1,1
+calendar_scheduling_example_41,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_42,solver_all,"Monday, 14:00 - 15:00",solver,,1,1
+calendar_scheduling_example_43,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_44,solver_all,"Monday, 09:00 - 09:30",solver,,0,1
+calendar_scheduling_example_45,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_46,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_47,solver_all,"Monday, 13:00 - 14:00",solver,,1,1
+calendar_scheduling_example_48,solver_all,"Monday, 14:30 - 15:30",solver,,1,1
+calendar_scheduling_example_49,solver_all,"Monday, 10:30 - 11:00",solver,,0,1
+calendar_scheduling_example_50,solver_all,"Monday, 13:30 - 14:30",solver,,1,1
+calendar_scheduling_example_51,solver_all,"Monday, 14:30 - 15:30",solver,,1,1
+calendar_scheduling_example_52,solver_all,"Monday, 14:30 - 15:30",solver,,1,1
+calendar_scheduling_example_53,solver_all,"Monday, 15:30 - 16:30",solver,,1,1
+calendar_scheduling_example_53,raw,"Monday, 11:00 - 12:00",initial,Existing event on Monday from 11:30 to 12:00 conflicts.,0,1
+calendar_scheduling_example_53,generic,"Monday, 12:00 - 13:00",retry,Existing event on Monday from 12:30 to 13:00 conflicts.,0,1
+calendar_scheduling_example_53,conflict,"Monday, 12:00 - 13:00",retry,Existing event on Monday from 12:30 to 13:00 conflicts.,0,1
+calendar_scheduling_example_53,verify_repair,"Monday, 15:30 - 16:30",solver,Existing event on Monday from 11:30 to 12:00 conflicts.,1,1
+calendar_scheduling_example_53,full,"Monday, 15:30 - 16:30",solver,Existing event on Monday from 11:30 to 12:00 conflicts.,1,1
+calendar_scheduling_example_53,solver_sample,"Monday, 15:30 - 16:30",solver,,1,1
+calendar_scheduling_example_54,solver_all,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_54,raw,"Monday, 13:30 - 14:30",initial,Existing event on Monday from 14:00 to 14:30 conflicts.,0,1
+calendar_scheduling_example_54,generic,"Monday, 10:00 - 11:00",retry,Existing event on Monday from 10:30 to 11:00 conflicts.,0,1
+calendar_scheduling_example_54,conflict,"Monday, 10:00 - 11:00",retry,Existing event on Monday from 10:30 to 11:00 conflicts.,0,1
+calendar_scheduling_example_54,verify_repair,"Monday, 11:30 - 12:30",solver,Existing event on Monday from 14:00 to 14:30 conflicts.,1,1
+calendar_scheduling_example_54,full,"Monday, 11:30 - 12:30",solver,Existing event on Monday from 14:00 to 14:30 conflicts.,1,1
+calendar_scheduling_example_54,solver_sample,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_55,solver_all,"Monday, 10:30 - 11:30",solver,,1,1
+calendar_scheduling_example_56,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_57,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_58,solver_all,"Monday, 14:00 - 15:00",solver,,1,1
+calendar_scheduling_example_59,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_60,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_61,solver_all,"Monday, 13:30 - 14:30",solver,,1,1
+calendar_scheduling_example_62,solver_all,"Monday, 13:00 - 14:00",solver,,1,1
+calendar_scheduling_example_63,solver_all,"Monday, 16:00 - 17:00",solver,,1,1
+calendar_scheduling_example_64,solver_all,"Monday, 14:30 - 15:30",solver,,1,1
+calendar_scheduling_example_65,solver_all,"Monday, 10:00 - 10:30",solver,,0,1
+calendar_scheduling_example_66,solver_all,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_67,solver_all,"Monday, 10:30 - 11:00",solver,,0,1
+calendar_scheduling_example_68,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_69,solver_all,"Monday, 10:00 - 11:00",solver,,1,1
+calendar_scheduling_example_70,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_70,raw,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_70,generic,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_70,conflict,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_70,verify_repair,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_70,full,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_70,solver_sample,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_71,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_72,solver_all,"Monday, 13:30 - 14:30",solver,,1,1
+calendar_scheduling_example_73,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_74,solver_all,"Monday, 09:00 - 10:00",solver,,0,1
+calendar_scheduling_example_75,solver_all,"Monday, 13:00 - 14:00",solver,,1,1
+calendar_scheduling_example_76,solver_all,"Monday, 13:00 - 14:00",solver,,1,1
+calendar_scheduling_example_77,solver_all,"Monday, 09:00 - 09:30",solver,,0,1
+calendar_scheduling_example_78,solver_all,"Monday, 12:30 - 13:30",solver,,1,1
+calendar_scheduling_example_79,solver_all,"Monday, 09:00 - 10:00",solver,,1,1
+calendar_scheduling_example_80,solver_all,"Monday, 09:00 - 09:30",solver,,0,1
+calendar_scheduling_example_81,solver_all,"Monday, 12:00 - 13:00",solver,,1,1
+calendar_scheduling_example_82,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_82,raw,"Monday, 12:00 - 12:30",initial,,1,1
+calendar_scheduling_example_82,generic,"Monday, 12:00 - 12:30",initial,,1,1
+calendar_scheduling_example_82,conflict,"Monday, 12:00 - 12:30",initial,,1,1
+calendar_scheduling_example_82,verify_repair,"Monday, 12:00 - 12:30",initial,,1,1
+calendar_scheduling_example_82,full,"Monday, 12:00 - 12:30",initial,,1,1
+calendar_scheduling_example_82,solver_sample,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_83,solver_all,"Monday, 10:00 - 11:00",solver,,1,1
+calendar_scheduling_example_84,solver_all,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_84,raw,"Monday, 11:30 - 12:30",initial,,1,1
+calendar_scheduling_example_84,generic,"Monday, 11:30 - 12:30",initial,,1,1
+calendar_scheduling_example_84,conflict,"Monday, 11:30 - 12:30",initial,,1,1
+calendar_scheduling_example_84,verify_repair,"Monday, 11:30 - 12:30",initial,,1,1
+calendar_scheduling_example_84,full,"Monday, 11:30 - 12:30",initial,,1,1
+calendar_scheduling_example_84,solver_sample,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_85,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_85,raw,"Monday, 11:00 - 11:30",initial,,1,1
+calendar_scheduling_example_85,generic,"Monday, 11:00 - 11:30",initial,,1,1
+calendar_scheduling_example_85,conflict,"Monday, 11:00 - 11:30",initial,,1,1
+calendar_scheduling_example_85,verify_repair,"Monday, 11:00 - 11:30",initial,,1,1
+calendar_scheduling_example_85,full,"Monday, 11:00 - 11:30",initial,,1,1
+calendar_scheduling_example_85,solver_sample,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_86,solver_all,"Monday, 10:30 - 11:30",solver,,1,1
+calendar_scheduling_example_87,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_88,solver_all,"Monday, 10:30 - 11:30",solver,,1,1
+calendar_scheduling_example_89,solver_all,"Monday, 15:00 - 16:00",solver,,1,1
+calendar_scheduling_example_90,solver_all,"Monday, 12:30 - 13:00",solver,,0,1
+calendar_scheduling_example_91,solver_all,"Monday, 13:00 - 14:00",solver,,1,1
+calendar_scheduling_example_92,solver_all,"Monday, 10:30 - 11:30",solver,,1,1
+calendar_scheduling_example_93,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_94,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_95,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_96,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_97,solver_all,"Monday, 16:00 - 17:00",solver,,1,1
+calendar_scheduling_example_98,solver_all,"Monday, 10:30 - 11:00",solver,,0,1
+calendar_scheduling_example_99,solver_all,"Monday, 15:00 - 16:00",solver,,1,1
+calendar_scheduling_example_100,solver_all,"Monday, 11:00 - 12:00",solver,,1,1
+calendar_scheduling_example_101,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_102,solver_all,"Monday, 11:00 - 12:00",solver,,1,1
+calendar_scheduling_example_102,raw,"Monday, 15:30 - 16:30",initial,Existing event on Monday from 16:00 to 16:30 conflicts.,0,1
+calendar_scheduling_example_102,generic,"Monday, 11:00 - 12:00",retry,,1,1
+calendar_scheduling_example_102,conflict,"Monday, 15:00 - 16:00",retry,Existing event on Monday from 12:30 to 15:30 conflicts.,0,1
+calendar_scheduling_example_102,verify_repair,"Monday, 11:00 - 12:00",solver,Existing event on Monday from 16:00 to 16:30 conflicts.,1,1
+calendar_scheduling_example_102,full,"Monday, 11:00 - 12:00",solver,Existing event on Monday from 16:00 to 16:30 conflicts.,1,1
+calendar_scheduling_example_102,solver_sample,"Monday, 11:00 - 12:00",solver,,1,1
+calendar_scheduling_example_103,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_104,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_105,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_106,solver_all,"Monday, 10:00 - 11:00",solver,,1,1
+calendar_scheduling_example_107,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_108,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_109,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_109,raw,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_109,generic,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_109,conflict,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_109,verify_repair,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_109,full,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_109,solver_sample,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_110,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_111,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_112,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_113,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_114,solver_all,"Monday, 12:00 - 13:00",solver,,1,1
+calendar_scheduling_example_115,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_115,raw,"Monday, 14:00 - 14:30",initial,Existing event on Monday from 14:00 to 16:00 conflicts.,0,1
+calendar_scheduling_example_115,generic,"Monday, 13:30 - 14:00",retry,Preference exclusion on Monday from 09:00 to 14:00 conflicts.,0,1
+calendar_scheduling_example_115,conflict,"Monday, 16:00 - 16:30",retry,,1,1
+calendar_scheduling_example_115,verify_repair,"Monday, 16:00 - 16:30",solver,Existing event on Monday from 14:00 to 16:00 conflicts.,1,1
+calendar_scheduling_example_115,full,"Monday, 16:00 - 16:30",retry,Existing event on Monday from 14:00 to 16:00 conflicts.,1,1
+calendar_scheduling_example_115,solver_sample,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_116,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_117,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_118,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_119,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_120,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_121,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_122,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_123,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_124,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_125,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_126,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_127,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_128,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_129,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_130,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_131,solver_all,"Monday, 15:30 - 16:30",solver,,1,1
+calendar_scheduling_example_132,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_133,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_134,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_135,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_136,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_137,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_138,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_139,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_140,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_141,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_142,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_143,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_144,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_145,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_146,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_147,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_148,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_149,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_150,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_151,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_152,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_153,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_154,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_155,solver_all,"Monday, 13:30 - 14:30",solver,,1,1
+calendar_scheduling_example_156,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_157,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_158,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_159,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_160,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_161,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_162,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_163,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_164,solver_all,"Monday, 11:00 - 11:30",solver,,0,1
+calendar_scheduling_example_165,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_166,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_167,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_168,solver_all,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_169,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_170,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_171,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_172,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_173,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_174,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_175,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_176,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_177,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_178,solver_all,"Monday, 12:00 - 13:00",solver,,1,1
+calendar_scheduling_example_179,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_180,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_180,raw,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_180,generic,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_180,conflict,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_180,verify_repair,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_180,full,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_180,solver_sample,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_181,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_182,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_183,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_184,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_185,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_186,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_187,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_188,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_189,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_189,raw,"Monday, 14:00 - 14:30",initial,,1,1
+calendar_scheduling_example_189,generic,"Monday, 14:00 - 14:30",initial,,1,1
+calendar_scheduling_example_189,conflict,"Monday, 14:00 - 14:30",initial,,1,1
+calendar_scheduling_example_189,verify_repair,"Monday, 14:00 - 14:30",initial,,1,1
+calendar_scheduling_example_189,full,"Monday, 14:00 - 14:30",initial,,1,1
+calendar_scheduling_example_189,solver_sample,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_190,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_191,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_192,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_193,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_194,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_195,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_195,raw,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_195,generic,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_195,conflict,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_195,verify_repair,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_195,full,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_195,solver_sample,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_196,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_197,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_198,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_199,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_200,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_201,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_202,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_203,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_204,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_205,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_206,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_206,raw,"Monday, 15:30 - 16:00",initial,,1,1
+calendar_scheduling_example_206,generic,"Monday, 15:30 - 16:00",initial,,1,1
+calendar_scheduling_example_206,conflict,"Monday, 15:30 - 16:00",initial,,1,1
+calendar_scheduling_example_206,verify_repair,"Monday, 15:30 - 16:00",initial,,1,1
+calendar_scheduling_example_206,full,"Monday, 15:30 - 16:00",initial,,1,1
+calendar_scheduling_example_206,solver_sample,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_207,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_208,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_209,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_210,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_211,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_212,solver_all,"Monday, 09:30 - 10:00",solver,,0,1
+calendar_scheduling_example_213,solver_all,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_214,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_215,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_216,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_217,solver_all,"Monday, 09:00 - 09:30",solver,,0,1
+calendar_scheduling_example_218,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_219,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_220,solver_all,"Monday, 12:30 - 13:00",solver,,0,1
+calendar_scheduling_example_221,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_222,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_223,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_224,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_225,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_226,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_227,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_228,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_229,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_230,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_231,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_232,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_233,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_234,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_235,solver_all,"Monday, 09:00 - 10:00",solver,,1,1
+calendar_scheduling_example_236,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_237,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_238,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_239,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_240,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_241,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_241,raw,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_241,generic,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_241,conflict,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_241,verify_repair,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_241,full,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_241,solver_sample,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_242,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_243,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_244,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_244,raw,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_244,generic,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_244,conflict,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_244,verify_repair,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_244,full,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_244,solver_sample,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_245,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_246,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_247,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_247,raw,"Monday, 12:30 - 13:00",initial,Existing event on Monday from 12:30 to 13:00 conflicts.,0,1
+calendar_scheduling_example_247,generic,"Monday, 14:00 - 14:30",retry,,1,1
+calendar_scheduling_example_247,conflict,"Monday, 14:00 - 14:30",retry,,1,1
+calendar_scheduling_example_247,verify_repair,"Monday, 14:00 - 14:30",solver,Existing event on Monday from 12:30 to 13:00 conflicts.,1,1
+calendar_scheduling_example_247,full,"Monday, 14:00 - 14:30",retry,Existing event on Monday from 12:30 to 13:00 conflicts.,1,1
+calendar_scheduling_example_247,solver_sample,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_248,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_248,raw,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_248,generic,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_248,conflict,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_248,verify_repair,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_248,full,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_248,solver_sample,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_249,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_250,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_251,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_252,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_253,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_254,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_255,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_256,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_256,raw,"Monday, 15:30 - 16:00",initial,Existing event on Monday from 15:00 to 17:00 conflicts.,0,1
+calendar_scheduling_example_256,generic,"Monday, 11:30 - 12:00",retry,Existing event on Monday from 09:00 to 12:00 conflicts.,0,1
+calendar_scheduling_example_256,conflict,"Monday, 11:30 - 12:00",retry,Existing event on Monday from 09:00 to 12:00 conflicts.,0,1
+calendar_scheduling_example_256,verify_repair,"Monday, 12:00 - 12:30",solver,Existing event on Monday from 15:00 to 17:00 conflicts.,1,1
+calendar_scheduling_example_256,full,"Monday, 12:00 - 12:30",solver,Existing event on Monday from 15:00 to 17:00 conflicts.,1,1
+calendar_scheduling_example_256,solver_sample,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_257,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_258,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_259,solver_all,"Monday, 11:30 - 12:00",solver,,0,1
+calendar_scheduling_example_260,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_261,solver_all,"Monday, 10:00 - 11:00",solver,,1,1
+calendar_scheduling_example_262,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_263,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_264,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_264,raw,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_264,generic,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_264,conflict,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_264,verify_repair,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_264,full,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_264,solver_sample,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_265,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_266,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_267,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_268,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_269,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_270,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_271,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_272,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_273,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_274,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_275,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_276,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_277,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_278,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_278,raw,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_278,generic,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_278,conflict,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_278,verify_repair,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_278,full,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_278,solver_sample,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_279,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_280,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_281,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_282,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_283,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_284,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_285,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_286,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_287,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_288,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_289,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_290,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_291,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_292,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_293,solver_all,"Monday, 09:00 - 09:30",solver,,0,1
+calendar_scheduling_example_294,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_294,raw,"Monday, 13:30 - 14:00",initial,Existing event on Monday from 12:00 to 14:00 conflicts.,0,1
+calendar_scheduling_example_294,generic,"Monday, 09:30 - 10:00",retry,,1,1
+calendar_scheduling_example_294,conflict,"Monday, 09:30 - 10:00",retry,,1,1
+calendar_scheduling_example_294,verify_repair,"Monday, 09:30 - 10:00",solver,Existing event on Monday from 12:00 to 14:00 conflicts.,1,1
+calendar_scheduling_example_294,full,"Monday, 09:30 - 10:00",retry,Existing event on Monday from 12:00 to 14:00 conflicts.,1,1
+calendar_scheduling_example_294,solver_sample,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_295,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_296,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_297,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_298,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_299,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_300,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_301,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_302,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_303,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_304,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_305,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_306,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_306,raw,"Monday, 12:30 - 13:00",initial,,1,1
+calendar_scheduling_example_306,generic,"Monday, 12:30 - 13:00",initial,,1,1
+calendar_scheduling_example_306,conflict,"Monday, 12:30 - 13:00",initial,,1,1
+calendar_scheduling_example_306,verify_repair,"Monday, 12:30 - 13:00",initial,,1,1
+calendar_scheduling_example_306,full,"Monday, 12:30 - 13:00",initial,,1,1
+calendar_scheduling_example_306,solver_sample,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_307,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_308,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_309,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_310,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_311,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_312,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_313,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_314,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_315,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_316,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_317,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_318,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_319,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_320,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_321,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_322,solver_all,"Monday, 10:30 - 11:30",solver,,1,1
+calendar_scheduling_example_323,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_324,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_325,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_326,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_327,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_328,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_329,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_330,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_330,raw,"Monday, 13:00 - 13:30",initial,,1,1
+calendar_scheduling_example_330,generic,"Monday, 13:00 - 13:30",initial,,1,1
+calendar_scheduling_example_330,conflict,"Monday, 13:00 - 13:30",initial,,1,1
+calendar_scheduling_example_330,verify_repair,"Monday, 13:00 - 13:30",initial,,1,1
+calendar_scheduling_example_330,full,"Monday, 13:00 - 13:30",initial,,1,1
+calendar_scheduling_example_330,solver_sample,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_331,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_332,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_333,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_334,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_335,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_336,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_337,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_337,raw,"Monday, 14:30 - 15:00",initial,Existing event on Monday from 14:00 to 15:00 conflicts.,0,1
+calendar_scheduling_example_337,generic,"Monday, 09:30 - 10:00",retry,,1,1
+calendar_scheduling_example_337,conflict,"Monday, 09:30 - 10:00",retry,,1,1
+calendar_scheduling_example_337,verify_repair,"Monday, 09:30 - 10:00",solver,Existing event on Monday from 14:00 to 15:00 conflicts.,1,1
+calendar_scheduling_example_337,full,"Monday, 09:30 - 10:00",retry,Existing event on Monday from 14:00 to 15:00 conflicts.,1,1
+calendar_scheduling_example_337,solver_sample,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_338,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_339,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_339,raw,"Monday, 10:00 - 10:30",initial,Existing event on Monday from 09:30 to 10:30 conflicts.,0,1
+calendar_scheduling_example_339,generic,"Monday, 16:30 - 17:00",retry,Existing event on Monday from 16:30 to 17:00 conflicts.,0,1
+calendar_scheduling_example_339,conflict,"Monday, 10:30 - 11:00",retry,Existing event on Monday from 10:30 to 11:00 conflicts.,0,1
+calendar_scheduling_example_339,verify_repair,"Monday, 11:00 - 11:30",solver,Existing event on Monday from 09:30 to 10:30 conflicts.,1,1
+calendar_scheduling_example_339,full,"Monday, 11:00 - 11:30",solver,Existing event on Monday from 09:30 to 10:30 conflicts.,1,1
+calendar_scheduling_example_339,solver_sample,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_340,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_341,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_342,solver_all,"Monday, 13:00 - 14:00",solver,,1,1
+calendar_scheduling_example_343,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_344,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_345,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_346,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_347,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_348,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_349,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_350,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_351,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_352,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_353,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_354,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_354,raw,"Monday, 10:30 - 11:00",initial,Existing event on Monday from 10:30 to 13:00 conflicts.,0,1
+calendar_scheduling_example_354,generic,"Monday, 14:30 - 15:00",retry,Existing event on Monday from 11:00 to 15:30 conflicts.,0,1
+calendar_scheduling_example_354,conflict,"Monday, 13:30 - 14:00",retry,Existing event on Monday from 11:00 to 15:30 conflicts.,0,1
+calendar_scheduling_example_354,verify_repair,"Monday, 16:30 - 17:00",solver,Existing event on Monday from 10:30 to 13:00 conflicts.,1,1
+calendar_scheduling_example_354,full,"Monday, 16:30 - 17:00",solver,Existing event on Monday from 10:30 to 13:00 conflicts.,1,1
+calendar_scheduling_example_354,solver_sample,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_355,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_356,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_357,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_358,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_359,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_360,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_361,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_362,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_363,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_364,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_365,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_366,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_367,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_368,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_369,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_370,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_371,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_372,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_373,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_374,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_375,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_376,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_377,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_377,raw,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_377,generic,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_377,conflict,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_377,verify_repair,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_377,full,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_377,solver_sample,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_378,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_379,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_380,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_381,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_381,raw,"Monday, 14:00 - 14:30",initial,,1,1
+calendar_scheduling_example_381,generic,"Monday, 14:00 - 14:30",initial,,1,1
+calendar_scheduling_example_381,conflict,"Monday, 14:00 - 14:30",initial,,1,1
+calendar_scheduling_example_381,verify_repair,"Monday, 14:00 - 14:30",initial,,1,1
+calendar_scheduling_example_381,full,"Monday, 14:00 - 14:30",initial,,1,1
+calendar_scheduling_example_381,solver_sample,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_382,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_383,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_384,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_385,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_385,raw,"Monday, 15:00 - 15:30",initial,,1,1
+calendar_scheduling_example_385,generic,"Monday, 15:00 - 15:30",initial,,1,1
+calendar_scheduling_example_385,conflict,"Monday, 15:00 - 15:30",initial,,1,1
+calendar_scheduling_example_385,verify_repair,"Monday, 15:00 - 15:30",initial,,1,1
+calendar_scheduling_example_385,full,"Monday, 15:00 - 15:30",initial,,1,1
+calendar_scheduling_example_385,solver_sample,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_386,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_387,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_388,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_389,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_390,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_391,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_392,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_393,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_394,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_395,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_396,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_397,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_398,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_399,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_399,raw,"Monday, 16:30 - 17:00",initial,,1,1
+calendar_scheduling_example_399,generic,"Monday, 16:30 - 17:00",initial,,1,1
+calendar_scheduling_example_399,conflict,"Monday, 16:30 - 17:00",initial,,1,1
+calendar_scheduling_example_399,verify_repair,"Monday, 16:30 - 17:00",initial,,1,1
+calendar_scheduling_example_399,full,"Monday, 16:30 - 17:00",initial,,1,1
+calendar_scheduling_example_399,solver_sample,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_400,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_400,raw,"Monday, 11:00 - 11:30",initial,,1,1
+calendar_scheduling_example_400,generic,"Monday, 11:00 - 11:30",initial,,1,1
+calendar_scheduling_example_400,conflict,"Monday, 11:00 - 11:30",initial,,1,1
+calendar_scheduling_example_400,verify_repair,"Monday, 11:00 - 11:30",initial,,1,1
+calendar_scheduling_example_400,full,"Monday, 11:00 - 11:30",initial,,1,1
+calendar_scheduling_example_400,solver_sample,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_401,solver_all,"Monday, 10:30 - 11:00",solver,,0,1
+calendar_scheduling_example_402,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_402,raw,"Monday, 14:30 - 15:00",initial,,1,1
+calendar_scheduling_example_402,generic,"Monday, 14:30 - 15:00",initial,,1,1
+calendar_scheduling_example_402,conflict,"Monday, 14:30 - 15:00",initial,,1,1
+calendar_scheduling_example_402,verify_repair,"Monday, 14:30 - 15:00",initial,,1,1
+calendar_scheduling_example_402,full,"Monday, 14:30 - 15:00",initial,,1,1
+calendar_scheduling_example_402,solver_sample,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_403,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_404,solver_all,"Monday, 13:00 - 14:00",solver,,1,1
+calendar_scheduling_example_405,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_406,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_407,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_408,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_409,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_410,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_411,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_411,raw,"Monday, 14:30 - 15:00",initial,Existing event on Monday from 14:30 to 15:30 conflicts.,0,1
+calendar_scheduling_example_411,generic,"Monday, 13:30 - 14:00",retry,Existing event on Monday from 09:00 to 14:00 conflicts.,0,1
+calendar_scheduling_example_411,conflict,"Monday, 13:30 - 14:00",retry,Existing event on Monday from 09:00 to 14:00 conflicts.,0,1
+calendar_scheduling_example_411,verify_repair,"Monday, 15:30 - 16:00",solver,Existing event on Monday from 14:30 to 15:30 conflicts.,1,1
+calendar_scheduling_example_411,full,"Monday, 15:30 - 16:00",solver,Existing event on Monday from 14:30 to 15:30 conflicts.,1,1
+calendar_scheduling_example_411,solver_sample,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_412,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_413,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_413,raw,"Monday, 13:00 - 13:30",initial,Existing event on Monday from 11:30 to 13:30 conflicts.,0,1
+calendar_scheduling_example_413,generic,"Monday, 13:30 - 14:00",retry,Existing event on Monday from 12:30 to 16:30 conflicts.,0,1
+calendar_scheduling_example_413,conflict,"Monday, 13:30 - 14:00",retry,Existing event on Monday from 12:30 to 16:30 conflicts.,0,1
+calendar_scheduling_example_413,verify_repair,"Monday, 16:30 - 17:00",solver,Existing event on Monday from 11:30 to 13:30 conflicts.,1,1
+calendar_scheduling_example_413,full,"Monday, 16:30 - 17:00",solver,Existing event on Monday from 11:30 to 13:30 conflicts.,1,1
+calendar_scheduling_example_413,solver_sample,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_414,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_414,raw,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_414,generic,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_414,conflict,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_414,verify_repair,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_414,full,"Monday, 13:30 - 14:00",initial,,1,1
+calendar_scheduling_example_414,solver_sample,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_415,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_416,solver_all,"Monday, 09:00 - 09:30",solver,,0,1
+calendar_scheduling_example_417,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_418,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_419,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_420,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_421,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_422,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_423,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_424,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_425,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_426,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_427,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_428,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_429,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_430,solver_all,"Monday, 12:30 - 13:30",solver,,1,1
+calendar_scheduling_example_431,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_432,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_433,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_434,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_435,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_436,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_437,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_437,raw,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_437,generic,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_437,conflict,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_437,verify_repair,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_437,full,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_437,solver_sample,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_438,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_439,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_440,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_441,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_442,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_443,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_444,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_445,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_446,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_447,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_448,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_449,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_450,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_451,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_452,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_453,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_454,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_455,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_456,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_457,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_458,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_459,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_460,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_460,raw,"Monday, 15:30 - 16:00",initial,,1,1
+calendar_scheduling_example_460,generic,"Monday, 15:30 - 16:00",initial,,1,1
+calendar_scheduling_example_460,conflict,"Monday, 15:30 - 16:00",initial,,1,1
+calendar_scheduling_example_460,verify_repair,"Monday, 15:30 - 16:00",initial,,1,1
+calendar_scheduling_example_460,full,"Monday, 15:30 - 16:00",initial,,1,1
+calendar_scheduling_example_460,solver_sample,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_461,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_461,raw,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_461,generic,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_461,conflict,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_461,verify_repair,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_461,full,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_461,solver_sample,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_462,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_463,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_464,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_465,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_466,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_467,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_468,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_469,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_470,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_471,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_472,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_473,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_474,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_475,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_476,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_477,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_478,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_479,solver_all,"Monday, 09:30 - 10:30",solver,,1,1
+calendar_scheduling_example_480,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_480,raw,"Monday, 14:30 - 15:00",initial,,1,1
+calendar_scheduling_example_480,generic,"Monday, 14:30 - 15:00",initial,,1,1
+calendar_scheduling_example_480,conflict,"Monday, 14:30 - 15:00",initial,,1,1
+calendar_scheduling_example_480,verify_repair,"Monday, 14:30 - 15:00",initial,,1,1
+calendar_scheduling_example_480,full,"Monday, 14:30 - 15:00",initial,,1,1
+calendar_scheduling_example_480,solver_sample,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_481,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_482,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_483,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_484,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_485,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_486,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_487,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_488,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_489,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_490,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_491,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_492,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_493,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_494,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_495,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_496,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_497,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_498,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_499,solver_all,"Monday, 14:00 - 14:30",solver,,1,1
+calendar_scheduling_example_500,solver_all,"Monday, 14:30 - 15:00",solver,,1,1
+calendar_scheduling_example_501,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_502,solver_all,"Monday, 09:00 - 09:30",solver,,0,1
+calendar_scheduling_example_503,solver_all,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_503,raw,"Monday, 10:30 - 11:30",initial,Existing event on Monday from 11:00 to 11:30 conflicts.,0,1
+calendar_scheduling_example_503,generic,"Monday, 14:30 - 15:30",retry,Existing event on Monday from 15:00 to 16:00 conflicts.,0,1
+calendar_scheduling_example_503,conflict,"Monday, 12:00 - 13:00",retry,,0,1
+calendar_scheduling_example_503,verify_repair,"Monday, 11:30 - 12:30",solver,Existing event on Monday from 11:00 to 11:30 conflicts.,1,1
+calendar_scheduling_example_503,full,"Monday, 12:00 - 13:00",retry,Existing event on Monday from 11:00 to 11:30 conflicts.,0,1
+calendar_scheduling_example_503,solver_sample,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_504,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_504,raw,"Monday, 11:30 - 12:00",initial,Existing event on Monday from 11:30 to 12:30 conflicts.,0,1
+calendar_scheduling_example_504,generic,"Monday, 12:30 - 13:00",retry,,1,1
+calendar_scheduling_example_504,conflict,"Monday, 15:00 - 15:30",retry,Existing event on Monday from 15:00 to 17:00 conflicts.,0,1
+calendar_scheduling_example_504,verify_repair,"Monday, 12:30 - 13:00",solver,Existing event on Monday from 11:30 to 12:30 conflicts.,1,1
+calendar_scheduling_example_504,full,"Monday, 12:30 - 13:00",solver,Existing event on Monday from 11:30 to 12:30 conflicts.,1,1
+calendar_scheduling_example_504,solver_sample,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_505,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_506,solver_all,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_507,solver_all,"Monday, 09:00 - 09:30",solver,,0,1
+calendar_scheduling_example_507,raw,"Monday, 09:00 - 09:30",initial,,0,1
+calendar_scheduling_example_507,generic,"Monday, 09:00 - 09:30",initial,,0,1
+calendar_scheduling_example_507,conflict,"Monday, 09:00 - 09:30",initial,,0,1
+calendar_scheduling_example_507,verify_repair,"Monday, 09:00 - 09:30",initial,,0,1
+calendar_scheduling_example_507,full,"Monday, 09:00 - 09:30",initial,,0,1
+calendar_scheduling_example_507,solver_sample,"Monday, 09:00 - 09:30",solver,,0,1
+calendar_scheduling_example_508,solver_all,"Monday, 12:30 - 13:30",solver,,1,1
+calendar_scheduling_example_509,solver_all,"Monday, 09:30 - 10:30",solver,,1,1
+calendar_scheduling_example_510,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_511,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_512,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_513,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_514,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_514,raw,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_514,generic,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_514,conflict,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_514,verify_repair,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_514,full,"Monday, 10:30 - 11:00",initial,,1,1
+calendar_scheduling_example_514,solver_sample,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_515,solver_all,"Monday, 16:00 - 17:00",solver,,1,1
+calendar_scheduling_example_516,solver_all,"Monday, 14:30 - 15:30",solver,,1,1
+calendar_scheduling_example_517,solver_all,"Monday, 16:00 - 17:00",solver,,1,1
+calendar_scheduling_example_517,raw,"Monday, 16:00 - 17:00",initial,,1,1
+calendar_scheduling_example_517,generic,"Monday, 16:00 - 17:00",initial,,1,1
+calendar_scheduling_example_517,conflict,"Monday, 16:00 - 17:00",initial,,1,1
+calendar_scheduling_example_517,verify_repair,"Monday, 16:00 - 17:00",initial,,1,1
+calendar_scheduling_example_517,full,"Monday, 16:00 - 17:00",initial,,1,1
+calendar_scheduling_example_517,solver_sample,"Monday, 16:00 - 17:00",solver,,1,1
+calendar_scheduling_example_518,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_519,solver_all,"Monday, 14:00 - 15:00",solver,,1,1
+calendar_scheduling_example_520,solver_all,"Monday, 12:00 - 13:00",solver,,1,1
+calendar_scheduling_example_521,solver_all,"Monday, 09:00 - 09:30",solver,,0,1
+calendar_scheduling_example_522,solver_all,"Monday, 16:00 - 16:30",solver,,1,1
+calendar_scheduling_example_523,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_524,solver_all,"Monday, 11:00 - 12:00",solver,,1,1
+calendar_scheduling_example_524,raw,"Monday, 11:00 - 12:00",initial,,1,1
+calendar_scheduling_example_524,generic,"Monday, 11:00 - 12:00",initial,,1,1
+calendar_scheduling_example_524,conflict,"Monday, 11:00 - 12:00",initial,,1,1
+calendar_scheduling_example_524,verify_repair,"Monday, 11:00 - 12:00",initial,,1,1
+calendar_scheduling_example_524,full,"Monday, 11:00 - 12:00",initial,,1,1
+calendar_scheduling_example_524,solver_sample,"Monday, 11:00 - 12:00",solver,,1,1
+calendar_scheduling_example_525,solver_all,"Monday, 09:00 - 09:30",solver,,0,1
+calendar_scheduling_example_526,solver_all,"Monday, 10:00 - 10:30",solver,,0,1
+calendar_scheduling_example_527,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_528,solver_all,"Monday, 11:30 - 12:00",solver,,0,1
+calendar_scheduling_example_529,solver_all,"Monday, 10:00 - 10:30",solver,,0,1
+calendar_scheduling_example_530,solver_all,"Monday, 10:00 - 11:00",solver,,1,1
+calendar_scheduling_example_531,solver_all,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_532,solver_all,"Monday, 09:00 - 09:30",solver,,0,1
+calendar_scheduling_example_533,solver_all,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_534,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_535,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_536,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_537,solver_all,"Monday, 09:30 - 10:30",solver,,1,1
+calendar_scheduling_example_538,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_538,raw,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_538,generic,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_538,conflict,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_538,verify_repair,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_538,full,"Monday, 11:30 - 12:00",initial,,1,1
+calendar_scheduling_example_538,solver_sample,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_539,solver_all,"Monday, 12:00 - 12:30",solver,,1,1
+calendar_scheduling_example_540,solver_all,"Monday, 14:00 - 15:00",solver,,1,1
+calendar_scheduling_example_541,solver_all,"Monday, 16:00 - 17:00",solver,,1,1
+calendar_scheduling_example_542,solver_all,"Monday, 14:00 - 15:00",solver,,1,1
+calendar_scheduling_example_543,solver_all,"Monday, 13:30 - 14:30",solver,,1,1
+calendar_scheduling_example_544,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_544,raw,"Monday, 10:00 - 10:30",initial,,1,1
+calendar_scheduling_example_544,generic,"Monday, 10:00 - 10:30",initial,,1,1
+calendar_scheduling_example_544,conflict,"Monday, 10:00 - 10:30",initial,,1,1
+calendar_scheduling_example_544,verify_repair,"Monday, 10:00 - 10:30",initial,,1,1
+calendar_scheduling_example_544,full,"Monday, 10:00 - 10:30",initial,,1,1
+calendar_scheduling_example_544,solver_sample,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_545,solver_all,"Monday, 14:30 - 15:30",solver,,1,1
+calendar_scheduling_example_546,solver_all,"Monday, 09:30 - 10:30",solver,,1,1
+calendar_scheduling_example_547,solver_all,"Monday, 10:30 - 11:30",solver,,1,1
+calendar_scheduling_example_548,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_549,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_549,raw,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_549,generic,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_549,conflict,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_549,verify_repair,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_549,full,"Monday, 09:30 - 10:00",initial,,1,1
+calendar_scheduling_example_549,solver_sample,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_550,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_551,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_552,solver_all,"Monday, 09:30 - 10:00",solver,,0,1
+calendar_scheduling_example_553,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_553,raw,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_553,generic,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_553,conflict,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_553,verify_repair,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_553,full,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_553,solver_sample,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_554,solver_all,"Monday, 09:30 - 10:30",solver,,1,1
+calendar_scheduling_example_555,solver_all,"Monday, 10:30 - 11:00",solver,,1,1
+calendar_scheduling_example_556,solver_all,"Monday, 10:30 - 11:00",solver,,0,1
+calendar_scheduling_example_557,solver_all,"Monday, 10:30 - 11:30",solver,,1,1
+calendar_scheduling_example_558,solver_all,"Monday, 15:00 - 15:30",solver,,1,1
+calendar_scheduling_example_559,solver_all,"Monday, 09:00 - 10:00",solver,,1,1
+calendar_scheduling_example_560,solver_all,"Monday, 12:00 - 13:00",solver,,1,1
+calendar_scheduling_example_561,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_562,solver_all,"Monday, 10:00 - 10:30",solver,,1,1
+calendar_scheduling_example_563,solver_all,"Monday, 16:00 - 17:00",solver,,1,1
+calendar_scheduling_example_564,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_565,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_566,solver_all,"Monday, 15:30 - 16:00",solver,,1,1
+calendar_scheduling_example_567,solver_all,"Monday, 11:30 - 12:00",solver,,1,1
+calendar_scheduling_example_568,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_569,solver_all,"Monday, 16:00 - 17:00",solver,,1,1
+calendar_scheduling_example_570,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_571,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_571,raw,"Monday, 12:30 - 13:00",initial,Preference exclusion on Monday from 12:30 to 17:00 conflicts.,0,1
+calendar_scheduling_example_571,generic,"Monday, 11:00 - 11:30",retry,,1,1
+calendar_scheduling_example_571,conflict,"Monday, 11:00 - 11:30",retry,,1,1
+calendar_scheduling_example_571,verify_repair,"Monday, 11:00 - 11:30",solver,Preference exclusion on Monday from 12:30 to 17:00 conflicts.,1,1
+calendar_scheduling_example_571,full,"Monday, 11:00 - 11:30",retry,Preference exclusion on Monday from 12:30 to 17:00 conflicts.,1,1
+calendar_scheduling_example_571,solver_sample,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_572,solver_all,"Monday, 11:30 - 12:30",solver,,1,1
+calendar_scheduling_example_573,solver_all,"Monday, 11:00 - 12:00",solver,,1,1
+calendar_scheduling_example_574,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_574,raw,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_574,generic,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_574,conflict,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_574,verify_repair,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_574,full,"Monday, 09:00 - 09:30",initial,,1,1
+calendar_scheduling_example_574,solver_sample,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_575,solver_all,"Monday, 10:00 - 10:30",solver,,0,1
+calendar_scheduling_example_576,solver_all,"Monday, 09:30 - 10:00",solver,,0,1
+calendar_scheduling_example_576,raw,"Monday, 09:30 - 10:00",initial,,0,1
+calendar_scheduling_example_576,generic,"Monday, 09:30 - 10:00",initial,,0,1
+calendar_scheduling_example_576,conflict,"Monday, 09:30 - 10:00",initial,,0,1
+calendar_scheduling_example_576,verify_repair,"Monday, 09:30 - 10:00",initial,,0,1
+calendar_scheduling_example_576,full,"Monday, 09:30 - 10:00",initial,,0,1
+calendar_scheduling_example_576,solver_sample,"Monday, 09:30 - 10:00",solver,,0,1
+calendar_scheduling_example_577,solver_all,"Monday, 14:00 - 15:00",solver,,1,1
+calendar_scheduling_example_577,raw,"Monday, 11:00 - 12:00",initial,Existing event on Monday from 11:30 to 13:00 conflicts.,0,1
+calendar_scheduling_example_577,generic,"Monday, 14:00 - 15:00",retry,,1,1
+calendar_scheduling_example_577,conflict,"Monday, 14:00 - 15:00",retry,,1,1
+calendar_scheduling_example_577,verify_repair,"Monday, 14:00 - 15:00",solver,Existing event on Monday from 11:30 to 13:00 conflicts.,1,1
+calendar_scheduling_example_577,full,"Monday, 14:00 - 15:00",retry,Existing event on Monday from 11:30 to 13:00 conflicts.,1,1
+calendar_scheduling_example_577,solver_sample,"Monday, 14:00 - 15:00",solver,,1,1
+calendar_scheduling_example_578,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_579,solver_all,"Monday, 09:00 - 09:30",solver,,0,1
+calendar_scheduling_example_580,solver_all,"Monday, 09:00 - 10:00",solver,,1,1
+calendar_scheduling_example_581,solver_all,"Monday, 14:30 - 15:30",solver,,1,1
+calendar_scheduling_example_582,solver_all,"Monday, 16:30 - 17:00",solver,,1,1
+calendar_scheduling_example_583,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_584,solver_all,"Monday, 13:00 - 13:30",solver,,1,1
+calendar_scheduling_example_585,solver_all,"Monday, 14:30 - 15:30",solver,,1,1
+calendar_scheduling_example_585,raw,"Monday, 13:30 - 14:30",initial,Existing event on Monday from 14:00 to 14:30 conflicts.,0,1
+calendar_scheduling_example_585,generic,"Monday, 11:30 - 12:30",retry,Existing event on Monday from 12:00 to 13:30 conflicts.,0,1
+calendar_scheduling_example_585,conflict,"Monday, 11:30 - 12:30",retry,Existing event on Monday from 12:00 to 13:30 conflicts.,0,1
+calendar_scheduling_example_585,verify_repair,"Monday, 14:30 - 15:30",solver,Existing event on Monday from 14:00 to 14:30 conflicts.,1,1
+calendar_scheduling_example_585,full,"Monday, 14:30 - 15:30",solver,Existing event on Monday from 14:00 to 14:30 conflicts.,1,1
+calendar_scheduling_example_585,solver_sample,"Monday, 14:30 - 15:30",solver,,1,1
+calendar_scheduling_example_586,solver_all,"Monday, 15:00 - 16:00",solver,,1,1
+calendar_scheduling_example_587,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_588,solver_all,"Monday, 15:30 - 16:30",solver,,1,1
+calendar_scheduling_example_589,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_590,solver_all,"Monday, 14:30 - 15:30",solver,,1,1
+calendar_scheduling_example_591,solver_all,"Monday, 13:00 - 14:00",solver,,1,1
+calendar_scheduling_example_592,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_593,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_594,solver_all,"Monday, 09:00 - 09:30",solver,,1,1
+calendar_scheduling_example_595,solver_all,"Monday, 12:30 - 13:00",solver,,1,1
+calendar_scheduling_example_596,solver_all,"Monday, 11:00 - 11:30",solver,,1,1
+calendar_scheduling_example_597,solver_all,"Monday, 13:30 - 14:00",solver,,1,1
+calendar_scheduling_example_598,solver_all,"Monday, 09:30 - 10:00",solver,,1,1
+calendar_scheduling_example_599,solver_all,"Monday, 11:00 - 12:00",solver,,1,1
+calendar_scheduling_example_600,solver_all,"Tuesday, 09:00 - 09:30",solver,,1,2
+calendar_scheduling_example_601,solver_all,"Monday, 11:30 - 12:00",solver,,1,2
+calendar_scheduling_example_602,solver_all,"Tuesday, 10:30 - 11:00",solver,,1,2
+calendar_scheduling_example_603,solver_all,"Tuesday, 14:30 - 15:30",solver,,1,2
+calendar_scheduling_example_604,solver_all,"Tuesday, 12:30 - 13:00",solver,,1,2
+calendar_scheduling_example_605,solver_all,"Monday, 10:00 - 10:30",solver,,1,2
+calendar_scheduling_example_605,raw,"Monday, 14:00 - 14:30",initial,Preference exclusion on Monday from 12:00 to 17:00 conflicts.,0,2
+calendar_scheduling_example_605,generic,"Monday, 10:00 - 10:30",retry,,1,2
+calendar_scheduling_example_605,conflict,"Tuesday, 14:00 - 14:30",retry,Preference exclusion on Tuesday from 09:00 to 17:00 conflicts.,0,2
+calendar_scheduling_example_605,verify_repair,"Monday, 10:00 - 10:30",solver,Preference exclusion on Monday from 12:00 to 17:00 conflicts.,1,2
+calendar_scheduling_example_605,full,"Monday, 10:00 - 10:30",solver,Preference exclusion on Monday from 12:00 to 17:00 conflicts.,1,2
+calendar_scheduling_example_605,solver_sample,"Monday, 10:00 - 10:30",solver,,1,2
+calendar_scheduling_example_606,solver_all,"Monday, 09:30 - 10:00",solver,,1,2
+calendar_scheduling_example_607,solver_all,"Monday, 09:30 - 10:00",solver,,1,2
+calendar_scheduling_example_608,solver_all,"Tuesday, 11:00 - 11:30",solver,,1,2
+calendar_scheduling_example_609,solver_all,"Monday, 11:00 - 11:30",solver,,1,2
+calendar_scheduling_example_610,solver_all,"Tuesday, 13:30 - 14:00",solver,,1,2
+calendar_scheduling_example_611,solver_all,"Monday, 09:00 - 09:30",solver,,1,2
+calendar_scheduling_example_612,solver_all,"Monday, 09:00 - 09:30",solver,,1,2
+calendar_scheduling_example_613,solver_all,"Tuesday, 14:30 - 15:30",solver,,1,2
+calendar_scheduling_example_614,solver_all,"Monday, 14:00 - 14:30",solver,,1,2
+calendar_scheduling_example_614,raw,"Monday, 16:00 - 16:30",initial,Existing event on Monday from 16:00 to 17:00 conflicts.,0,2
+calendar_scheduling_example_614,generic,"Tuesday, 09:00 - 09:30",retry,An earlier valid time exists. The request requires the earliest time.,0,2
+calendar_scheduling_example_614,conflict,"Tuesday, 09:00 - 09:30",retry,An earlier valid time exists. The request requires the earliest time.,0,2
+calendar_scheduling_example_614,verify_repair,"Monday, 14:00 - 14:30",solver,Existing event on Monday from 16:00 to 17:00 conflicts.,1,2
+calendar_scheduling_example_614,full,"Monday, 14:00 - 14:30",solver,Existing event on Monday from 16:00 to 17:00 conflicts.,1,2
+calendar_scheduling_example_614,solver_sample,"Monday, 14:00 - 14:30",solver,,1,2
+calendar_scheduling_example_615,solver_all,"Monday, 10:30 - 11:00",solver,,1,2
+calendar_scheduling_example_616,solver_all,"Monday, 11:00 - 11:30",solver,,1,2
+calendar_scheduling_example_617,solver_all,"Monday, 15:00 - 16:00",solver,,1,2
+calendar_scheduling_example_618,solver_all,"Monday, 09:00 - 09:30",solver,,0,2
+calendar_scheduling_example_619,solver_all,"Tuesday, 09:30 - 10:00",solver,,1,2
+calendar_scheduling_example_620,solver_all,"Monday, 12:30 - 13:30",solver,,1,2
+calendar_scheduling_example_621,solver_all,"Monday, 11:00 - 12:00",solver,,1,2
+calendar_scheduling_example_622,solver_all,"Monday, 10:00 - 11:00",solver,,1,2
+calendar_scheduling_example_623,solver_all,"Monday, 11:30 - 12:00",solver,,0,2
+calendar_scheduling_example_624,solver_all,"Monday, 09:30 - 10:00",solver,,1,2
+calendar_scheduling_example_625,solver_all,"Tuesday, 15:30 - 16:00",solver,,1,2
+calendar_scheduling_example_626,solver_all,"Tuesday, 09:00 - 10:00",solver,,1,2
+calendar_scheduling_example_627,solver_all,"Monday, 09:00 - 09:30",solver,,1,2
+calendar_scheduling_example_628,solver_all,"Monday, 09:00 - 10:00",solver,,1,2
+calendar_scheduling_example_629,solver_all,"Tuesday, 16:30 - 17:00",solver,,1,2
+calendar_scheduling_example_630,solver_all,"Tuesday, 09:00 - 09:30",solver,,0,2
+calendar_scheduling_example_631,solver_all,"Monday, 15:00 - 16:00",solver,,1,2
+calendar_scheduling_example_632,solver_all,"Tuesday, 09:30 - 10:00",solver,,1,2
+calendar_scheduling_example_633,solver_all,"Monday, 09:00 - 10:00",solver,,1,2
+calendar_scheduling_example_634,solver_all,"Tuesday, 09:00 - 09:30",solver,,1,2
+calendar_scheduling_example_635,solver_all,"Monday, 09:30 - 10:00",solver,,0,2
+calendar_scheduling_example_636,solver_all,"Tuesday, 09:30 - 10:00",solver,,1,2
+calendar_scheduling_example_636,raw,"Tuesday, 09:30 - 10:00",initial,,1,2
+calendar_scheduling_example_636,generic,"Tuesday, 09:30 - 10:00",initial,,1,2
+calendar_scheduling_example_636,conflict,"Tuesday, 09:30 - 10:00",initial,,1,2
+calendar_scheduling_example_636,verify_repair,"Tuesday, 09:30 - 10:00",initial,,1,2
+calendar_scheduling_example_636,full,"Tuesday, 09:30 - 10:00",initial,,1,2
+calendar_scheduling_example_636,solver_sample,"Tuesday, 09:30 - 10:00",solver,,1,2
+calendar_scheduling_example_637,solver_all,"Monday, 11:30 - 12:00",solver,,1,2
+calendar_scheduling_example_638,solver_all,"Tuesday, 11:00 - 11:30",solver,,1,2
+calendar_scheduling_example_639,solver_all,"Monday, 09:00 - 10:00",solver,,1,2
+calendar_scheduling_example_640,solver_all,"Monday, 10:00 - 10:30",solver,,1,2
+calendar_scheduling_example_641,solver_all,"Monday, 14:30 - 15:30",solver,,1,2
+calendar_scheduling_example_642,solver_all,"Tuesday, 12:00 - 13:00",solver,,1,2
+calendar_scheduling_example_643,solver_all,"Tuesday, 09:30 - 10:00",solver,,1,2
+calendar_scheduling_example_644,solver_all,"Monday, 11:00 - 12:00",solver,,1,2
+calendar_scheduling_example_645,solver_all,"Tuesday, 10:00 - 11:00",solver,,1,2
+calendar_scheduling_example_646,solver_all,"Monday, 13:00 - 14:00",solver,,1,2
+calendar_scheduling_example_647,solver_all,"Monday, 11:30 - 12:30",solver,,1,2
+calendar_scheduling_example_648,solver_all,"Monday, 09:00 - 09:30",solver,,1,2
+calendar_scheduling_example_648,raw,"Monday, 09:00 - 09:30",initial,,1,2
+calendar_scheduling_example_648,generic,"Monday, 09:00 - 09:30",initial,,1,2
+calendar_scheduling_example_648,conflict,"Monday, 09:00 - 09:30",initial,,1,2
+calendar_scheduling_example_648,verify_repair,"Monday, 09:00 - 09:30",initial,,1,2
+calendar_scheduling_example_648,full,"Monday, 09:00 - 09:30",initial,,1,2
+calendar_scheduling_example_648,solver_sample,"Monday, 09:00 - 09:30",solver,,1,2
+calendar_scheduling_example_649,solver_all,"Monday, 14:30 - 15:30",solver,,1,2
+calendar_scheduling_example_650,solver_all,"Tuesday, 11:30 - 12:30",solver,,1,2
+calendar_scheduling_example_651,solver_all,"Monday, 09:00 - 10:00",solver,,1,2
+calendar_scheduling_example_652,solver_all,"Tuesday, 10:30 - 11:00",solver,,0,2
+calendar_scheduling_example_653,solver_all,"Tuesday, 11:00 - 11:30",solver,,1,2
+calendar_scheduling_example_654,solver_all,"Monday, 09:00 - 09:30",solver,,0,2
+calendar_scheduling_example_655,solver_all,"Tuesday, 15:30 - 16:30",solver,,1,2
+calendar_scheduling_example_655,raw,"Tuesday, 14:30 - 15:30",initial,Existing event on Tuesday from 15:00 to 15:30 conflicts.,0,2
+calendar_scheduling_example_655,generic,"Tuesday, 15:30 - 16:30",retry,,1,2
+calendar_scheduling_example_655,conflict,"Tuesday, 14:00 - 15:00",retry,Existing event on Tuesday from 12:30 to 14:30 conflicts.,0,2
+calendar_scheduling_example_655,verify_repair,"Tuesday, 15:30 - 16:30",solver,Existing event on Tuesday from 15:00 to 15:30 conflicts.,1,2
+calendar_scheduling_example_655,full,"Tuesday, 15:30 - 16:30",solver,Existing event on Tuesday from 15:00 to 15:30 conflicts.,1,2
+calendar_scheduling_example_655,solver_sample,"Tuesday, 15:30 - 16:30",solver,,1,2
+calendar_scheduling_example_656,solver_all,"Tuesday, 14:30 - 15:00",solver,,1,2
+calendar_scheduling_example_657,solver_all,"Tuesday, 10:00 - 10:30",solver,,0,2
+calendar_scheduling_example_658,solver_all,"Tuesday, 09:00 - 09:30",solver,,1,2
+calendar_scheduling_example_659,solver_all,"Tuesday, 12:00 - 13:00",solver,,1,2
+calendar_scheduling_example_660,solver_all,"Monday, 10:30 - 11:30",solver,,1,2
+calendar_scheduling_example_661,solver_all,"Monday, 09:00 - 10:00",solver,,1,2
+calendar_scheduling_example_662,solver_all,"Monday, 13:00 - 14:00",solver,,1,2
+calendar_scheduling_example_663,solver_all,"Tuesday, 09:00 - 09:30",solver,,0,2
+calendar_scheduling_example_664,solver_all,"Tuesday, 14:00 - 15:00",solver,,1,2
+calendar_scheduling_example_665,solver_all,"Monday, 15:00 - 16:00",solver,,1,2
+calendar_scheduling_example_666,solver_all,"Tuesday, 13:30 - 14:00",solver,,1,2
+calendar_scheduling_example_667,solver_all,"Monday, 09:00 - 09:30",solver,,1,2
+calendar_scheduling_example_668,solver_all,"Monday, 12:00 - 13:00",solver,,1,2
+calendar_scheduling_example_669,solver_all,"Monday, 11:30 - 12:00",solver,,0,2
+calendar_scheduling_example_670,solver_all,"Monday, 09:00 - 09:30",solver,,0,2
+calendar_scheduling_example_671,solver_all,"Monday, 10:00 - 11:00",solver,,1,2
+calendar_scheduling_example_672,solver_all,"Monday, 11:00 - 11:30",solver,,1,2
+calendar_scheduling_example_673,solver_all,"Tuesday, 16:30 - 17:00",solver,,1,2
+calendar_scheduling_example_674,solver_all,"Tuesday, 16:30 - 17:00",solver,,1,2
+calendar_scheduling_example_674,raw,"Tuesday, 16:30 - 17:00",initial,,1,2
+calendar_scheduling_example_674,generic,"Tuesday, 16:30 - 17:00",initial,,1,2
+calendar_scheduling_example_674,conflict,"Tuesday, 16:30 - 17:00",initial,,1,2
+calendar_scheduling_example_674,verify_repair,"Tuesday, 16:30 - 17:00",initial,,1,2
+calendar_scheduling_example_674,full,"Tuesday, 16:30 - 17:00",initial,,1,2
+calendar_scheduling_example_674,solver_sample,"Tuesday, 16:30 - 17:00",solver,,1,2
+calendar_scheduling_example_675,solver_all,"Tuesday, 12:30 - 13:30",solver,,1,2
+calendar_scheduling_example_676,solver_all,"Tuesday, 10:00 - 11:00",solver,,1,2
+calendar_scheduling_example_677,solver_all,"Tuesday, 11:30 - 12:30",solver,,1,2
+calendar_scheduling_example_678,solver_all,"Tuesday, 14:00 - 15:00",solver,,1,2
+calendar_scheduling_example_679,solver_all,"Tuesday, 15:30 - 16:00",solver,,1,2
+calendar_scheduling_example_680,solver_all,"Monday, 10:00 - 11:00",solver,,1,2
+calendar_scheduling_example_681,solver_all,"Tuesday, 16:00 - 17:00",solver,,1,2
+calendar_scheduling_example_681,raw,"Tuesday, 16:00 - 17:00",initial,,1,2
+calendar_scheduling_example_681,generic,"Tuesday, 16:00 - 17:00",initial,,1,2
+calendar_scheduling_example_681,conflict,"Tuesday, 16:00 - 17:00",initial,,1,2
+calendar_scheduling_example_681,verify_repair,"Tuesday, 16:00 - 17:00",initial,,1,2
+calendar_scheduling_example_681,full,"Tuesday, 16:00 - 17:00",initial,,1,2
+calendar_scheduling_example_681,solver_sample,"Tuesday, 16:00 - 17:00",solver,,1,2
+calendar_scheduling_example_682,solver_all,"Tuesday, 10:30 - 11:00",solver,,1,2
+calendar_scheduling_example_683,solver_all,"Tuesday, 12:30 - 13:00",solver,,0,2
+calendar_scheduling_example_684,solver_all,"Tuesday, 14:00 - 14:30",solver,,1,2
+calendar_scheduling_example_685,solver_all,"Monday, 14:30 - 15:00",solver,,1,2
+calendar_scheduling_example_686,solver_all,"Monday, 14:30 - 15:00",solver,,1,2
+calendar_scheduling_example_687,solver_all,"Monday, 09:00 - 09:30",solver,,1,2
+calendar_scheduling_example_688,solver_all,"Monday, 09:30 - 10:00",solver,,1,2
+calendar_scheduling_example_689,solver_all,"Tuesday, 14:00 - 15:00",solver,,1,2
+calendar_scheduling_example_690,solver_all,"Monday, 09:00 - 10:00",solver,,1,2
+calendar_scheduling_example_691,solver_all,"Monday, 12:30 - 13:00",solver,,1,2
+calendar_scheduling_example_692,solver_all,"Tuesday, 09:00 - 09:30",solver,,1,2
+calendar_scheduling_example_693,solver_all,"Monday, 16:30 - 17:00",solver,,1,2
+calendar_scheduling_example_693,raw,"Monday, 16:30 - 17:00",initial,,1,2
+calendar_scheduling_example_693,generic,"Monday, 16:30 - 17:00",initial,,1,2
+calendar_scheduling_example_693,conflict,"Monday, 16:30 - 17:00",initial,,1,2
+calendar_scheduling_example_693,verify_repair,"Monday, 16:30 - 17:00",initial,,1,2
+calendar_scheduling_example_693,full,"Monday, 16:30 - 17:00",initial,,1,2
+calendar_scheduling_example_693,solver_sample,"Monday, 16:30 - 17:00",solver,,1,2
+calendar_scheduling_example_694,solver_all,"Tuesday, 15:30 - 16:00",solver,,1,2
+calendar_scheduling_example_695,solver_all,"Monday, 15:30 - 16:30",solver,,1,2
+calendar_scheduling_example_696,solver_all,"Tuesday, 15:30 - 16:30",solver,,1,2
+calendar_scheduling_example_697,solver_all,"Monday, 10:00 - 10:30",solver,,0,2
+calendar_scheduling_example_698,solver_all,"Monday, 10:30 - 11:00",solver,,1,2
+calendar_scheduling_example_699,solver_all,"Tuesday, 15:30 - 16:00",solver,,1,2
+calendar_scheduling_example_700,solver_all,"Monday, 11:30 - 12:00",solver,,1,3
+calendar_scheduling_example_701,solver_all,"Tuesday, 14:30 - 15:00",solver,,1,3
+calendar_scheduling_example_702,solver_all,"Tuesday, 09:30 - 10:00",solver,,1,3
+calendar_scheduling_example_703,solver_all,"Tuesday, 09:30 - 10:30",solver,,1,3
+calendar_scheduling_example_704,solver_all,"Monday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_705,solver_all,"Monday, 13:00 - 14:00",solver,,1,3
+calendar_scheduling_example_706,solver_all,"Monday, 10:30 - 11:30",solver,,1,3
+calendar_scheduling_example_706,raw,"Monday, 09:30 - 10:30",initial,Existing event on Monday from 10:00 to 10:30 conflicts.,0,3
+calendar_scheduling_example_706,generic,"Tuesday, 10:30 - 11:30",retry,Existing event on Tuesday from 11:00 to 11:30 conflicts.,0,3
+calendar_scheduling_example_706,conflict,"Monday, 15:00 - 16:00",retry,Existing event on Monday from 15:30 to 16:30 conflicts.,0,3
+calendar_scheduling_example_706,verify_repair,"Monday, 10:30 - 11:30",solver,Existing event on Monday from 10:00 to 10:30 conflicts.,1,3
+calendar_scheduling_example_706,full,"Monday, 10:30 - 11:30",solver,Existing event on Monday from 10:00 to 10:30 conflicts.,1,3
+calendar_scheduling_example_706,solver_sample,"Monday, 10:30 - 11:30",solver,,1,3
+calendar_scheduling_example_707,solver_all,"Monday, 16:00 - 16:30",solver,,1,3
+calendar_scheduling_example_708,solver_all,"Monday, 12:30 - 13:00",solver,,1,3
+calendar_scheduling_example_709,solver_all,"Tuesday, 15:00 - 16:00",solver,,1,3
+calendar_scheduling_example_710,solver_all,"Tuesday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_711,solver_all,"Wednesday, 09:30 - 10:30",solver,,1,3
+calendar_scheduling_example_712,solver_all,"Wednesday, 13:00 - 14:00",solver,,1,3
+calendar_scheduling_example_713,solver_all,"Monday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_714,solver_all,"Monday, 09:00 - 09:30",solver,,0,3
+calendar_scheduling_example_715,solver_all,"Tuesday, 10:00 - 11:00",solver,,1,3
+calendar_scheduling_example_715,raw,"Tuesday, 09:00 - 10:00",initial,Existing event on Tuesday from 09:30 to 10:00 conflicts.,0,3
+calendar_scheduling_example_715,generic,"Tuesday, 12:00 - 13:00",retry,An earlier valid time exists. The request requires the earliest time.,0,3
+calendar_scheduling_example_715,conflict,"Tuesday, 10:00 - 11:00",retry,,1,3
+calendar_scheduling_example_715,verify_repair,"Tuesday, 10:00 - 11:00",solver,Existing event on Tuesday from 09:30 to 10:00 conflicts.,1,3
+calendar_scheduling_example_715,full,"Tuesday, 10:00 - 11:00",retry,Existing event on Tuesday from 09:30 to 10:00 conflicts.,1,3
+calendar_scheduling_example_715,solver_sample,"Tuesday, 10:00 - 11:00",solver,,1,3
+calendar_scheduling_example_716,solver_all,"Tuesday, 11:30 - 12:00",solver,,1,3
+calendar_scheduling_example_717,solver_all,"Monday, 10:00 - 10:30",solver,,1,3
+calendar_scheduling_example_718,solver_all,"Monday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_719,solver_all,"Monday, 11:00 - 12:00",solver,,1,3
+calendar_scheduling_example_719,raw,"Wednesday, 16:30 - 17:30",initial,"Outside the requested days, working hours or duration.",0,3
+calendar_scheduling_example_719,generic,"Wednesday, 16:30 - 17:00",retry,"Outside the requested days, working hours or duration.",0,3
+calendar_scheduling_example_719,conflict,"Monday, 11:00 - 12:00",retry,,1,3
+calendar_scheduling_example_719,verify_repair,"Monday, 11:00 - 12:00",solver,"Outside the requested days, working hours or duration.",1,3
+calendar_scheduling_example_719,full,"Monday, 11:00 - 12:00",retry,"Outside the requested days, working hours or duration.",1,3
+calendar_scheduling_example_719,solver_sample,"Monday, 11:00 - 12:00",solver,,1,3
+calendar_scheduling_example_720,solver_all,"Monday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_721,solver_all,"Wednesday, 10:30 - 11:30",solver,,1,3
+calendar_scheduling_example_722,solver_all,"Monday, 12:00 - 13:00",solver,,1,3
+calendar_scheduling_example_723,solver_all,"Monday, 12:00 - 12:30",solver,,1,3
+calendar_scheduling_example_724,solver_all,"Monday, 16:00 - 16:30",solver,,1,3
+calendar_scheduling_example_724,raw,"Monday, 16:00 - 16:30",initial,,1,3
+calendar_scheduling_example_724,generic,"Monday, 16:00 - 16:30",initial,,1,3
+calendar_scheduling_example_724,conflict,"Monday, 16:00 - 16:30",initial,,1,3
+calendar_scheduling_example_724,verify_repair,"Monday, 16:00 - 16:30",initial,,1,3
+calendar_scheduling_example_724,full,"Monday, 16:00 - 16:30",initial,,1,3
+calendar_scheduling_example_724,solver_sample,"Monday, 16:00 - 16:30",solver,,1,3
+calendar_scheduling_example_725,solver_all,"Monday, 10:00 - 10:30",solver,,1,3
+calendar_scheduling_example_725,raw,"Monday, 11:30 - 12:00",initial,An earlier valid time exists. The request requires the earliest time.,0,3
+calendar_scheduling_example_725,generic,"Monday, 15:00 - 15:30",retry,An earlier valid time exists. The request requires the earliest time.,0,3
+calendar_scheduling_example_725,conflict,"Monday, 09:00 - 09:30",retry,Existing event on Monday from 09:00 to 10:00 conflicts.,0,3
+calendar_scheduling_example_725,verify_repair,"Monday, 10:00 - 10:30",solver,An earlier valid time exists. The request requires the earliest time.,1,3
+calendar_scheduling_example_725,full,"Monday, 10:00 - 10:30",solver,An earlier valid time exists. The request requires the earliest time.,1,3
+calendar_scheduling_example_725,solver_sample,"Monday, 10:00 - 10:30",solver,,1,3
+calendar_scheduling_example_726,solver_all,"Tuesday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_727,solver_all,"Tuesday, 10:00 - 10:30",solver,,0,3
+calendar_scheduling_example_728,solver_all,"Wednesday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_729,solver_all,"Tuesday, 11:30 - 12:30",solver,,1,3
+calendar_scheduling_example_730,solver_all,"Tuesday, 16:00 - 17:00",solver,,1,3
+calendar_scheduling_example_731,solver_all,"Monday, 11:00 - 12:00",solver,,1,3
+calendar_scheduling_example_732,solver_all,"Monday, 10:30 - 11:00",solver,,1,3
+calendar_scheduling_example_733,solver_all,"Monday, 09:00 - 09:30",solver,,0,3
+calendar_scheduling_example_733,raw,"Wednesday, 15:00 - 15:30",initial,Preference exclusion on Wednesday from 09:00 to 17:00 conflicts.,0,3
+calendar_scheduling_example_733,generic,"Wednesday, 09:00 - 09:30",retry,Existing event on Wednesday from 09:00 to 09:30 conflicts.,0,3
+calendar_scheduling_example_733,conflict,"Tuesday, 12:30 - 13:00",retry,Preference exclusion on Tuesday from 09:00 to 17:00 conflicts.,0,3
+calendar_scheduling_example_733,verify_repair,"Monday, 09:00 - 09:30",solver,Preference exclusion on Wednesday from 09:00 to 17:00 conflicts.,0,3
+calendar_scheduling_example_733,full,"Monday, 09:00 - 09:30",solver,Preference exclusion on Wednesday from 09:00 to 17:00 conflicts.,0,3
+calendar_scheduling_example_733,solver_sample,"Monday, 09:00 - 09:30",solver,,0,3
+calendar_scheduling_example_734,solver_all,"Monday, 16:00 - 17:00",solver,,1,3
+calendar_scheduling_example_734,raw,"Monday, 13:00 - 14:00",initial,Existing event on Monday from 13:30 to 14:30 conflicts.,0,3
+calendar_scheduling_example_734,generic,"Wednesday, 10:30 - 11:30",retry,Preference exclusion on Wednesday from 09:00 to 17:00 conflicts.,0,3
+calendar_scheduling_example_734,conflict,"Monday, 15:00 - 16:00",retry,Existing event on Monday from 15:30 to 16:00 conflicts.,0,3
+calendar_scheduling_example_734,verify_repair,"Monday, 16:00 - 17:00",solver,Existing event on Monday from 13:30 to 14:30 conflicts.,1,3
+calendar_scheduling_example_734,full,"Monday, 16:00 - 17:00",solver,Existing event on Monday from 13:30 to 14:30 conflicts.,1,3
+calendar_scheduling_example_734,solver_sample,"Monday, 16:00 - 17:00",solver,,1,3
+calendar_scheduling_example_735,solver_all,"Monday, 09:30 - 10:00",solver,,1,3
+calendar_scheduling_example_736,solver_all,"Tuesday, 16:00 - 16:30",solver,,1,3
+calendar_scheduling_example_737,solver_all,"Wednesday, 14:00 - 14:30",solver,,1,3
+calendar_scheduling_example_738,solver_all,"Wednesday, 14:30 - 15:00",solver,,1,3
+calendar_scheduling_example_739,solver_all,"Wednesday, 16:00 - 17:00",solver,,1,3
+calendar_scheduling_example_740,solver_all,"Wednesday, 16:00 - 16:30",solver,,1,3
+calendar_scheduling_example_741,solver_all,"Wednesday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_742,solver_all,"Monday, 14:00 - 14:30",solver,,1,3
+calendar_scheduling_example_743,solver_all,"Monday, 09:30 - 10:30",solver,,1,3
+calendar_scheduling_example_744,solver_all,"Monday, 14:30 - 15:00",solver,,1,3
+calendar_scheduling_example_745,solver_all,"Tuesday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_746,solver_all,"Tuesday, 10:00 - 11:00",solver,,1,3
+calendar_scheduling_example_746,raw,"Tuesday, 10:00 - 11:00",initial,,1,3
+calendar_scheduling_example_746,generic,"Tuesday, 10:00 - 11:00",initial,,1,3
+calendar_scheduling_example_746,conflict,"Tuesday, 10:00 - 11:00",initial,,1,3
+calendar_scheduling_example_746,verify_repair,"Tuesday, 10:00 - 11:00",initial,,1,3
+calendar_scheduling_example_746,full,"Tuesday, 10:00 - 11:00",initial,,1,3
+calendar_scheduling_example_746,solver_sample,"Tuesday, 10:00 - 11:00",solver,,1,3
+calendar_scheduling_example_747,solver_all,"Monday, 11:00 - 11:30",solver,,1,3
+calendar_scheduling_example_748,solver_all,"Wednesday, 11:00 - 12:00",solver,,1,3
+calendar_scheduling_example_749,solver_all,"Tuesday, 11:00 - 11:30",solver,,1,3
+calendar_scheduling_example_749,raw,"Wednesday, 13:00 - 13:30",initial,Preference exclusion on Wednesday from 09:00 to 17:00 conflicts.,0,3
+calendar_scheduling_example_749,generic,"Wednesday, 13:00 - 13:30",retry,Preference exclusion on Wednesday from 09:00 to 17:00 conflicts.,0,3
+calendar_scheduling_example_749,conflict,"Tuesday, 11:00 - 11:30",retry,,1,3
+calendar_scheduling_example_749,verify_repair,"Tuesday, 11:00 - 11:30",solver,Preference exclusion on Wednesday from 09:00 to 17:00 conflicts.,1,3
+calendar_scheduling_example_749,full,"Tuesday, 11:00 - 11:30",retry,Preference exclusion on Wednesday from 09:00 to 17:00 conflicts.,1,3
+calendar_scheduling_example_749,solver_sample,"Tuesday, 11:00 - 11:30",solver,,1,3
+calendar_scheduling_example_750,solver_all,"Tuesday, 12:00 - 12:30",solver,,1,3
+calendar_scheduling_example_751,solver_all,"Tuesday, 11:00 - 11:30",solver,,1,3
+calendar_scheduling_example_752,solver_all,"Tuesday, 09:00 - 10:00",solver,,1,3
+calendar_scheduling_example_753,solver_all,"Monday, 12:30 - 13:30",solver,,1,3
+calendar_scheduling_example_754,solver_all,"Monday, 11:30 - 12:00",solver,,1,3
+calendar_scheduling_example_755,solver_all,"Tuesday, 10:00 - 10:30",solver,,1,3
+calendar_scheduling_example_756,solver_all,"Tuesday, 10:30 - 11:00",solver,,1,3
+calendar_scheduling_example_756,raw,"Tuesday, 10:30 - 11:00",initial,,1,3
+calendar_scheduling_example_756,generic,"Tuesday, 10:30 - 11:00",initial,,1,3
+calendar_scheduling_example_756,conflict,"Tuesday, 10:30 - 11:00",initial,,1,3
+calendar_scheduling_example_756,verify_repair,"Tuesday, 10:30 - 11:00",initial,,1,3
+calendar_scheduling_example_756,full,"Tuesday, 10:30 - 11:00",initial,,1,3
+calendar_scheduling_example_756,solver_sample,"Tuesday, 10:30 - 11:00",solver,,1,3
+calendar_scheduling_example_757,solver_all,"Wednesday, 11:00 - 12:00",solver,,1,3
+calendar_scheduling_example_758,solver_all,"Tuesday, 11:30 - 12:30",solver,,1,3
+calendar_scheduling_example_759,solver_all,"Tuesday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_760,solver_all,"Monday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_761,solver_all,"Wednesday, 15:30 - 16:30",solver,,1,3
+calendar_scheduling_example_762,solver_all,"Wednesday, 12:30 - 13:30",solver,,1,3
+calendar_scheduling_example_763,solver_all,"Monday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_764,solver_all,"Monday, 10:00 - 10:30",solver,,1,3
+calendar_scheduling_example_765,solver_all,"Monday, 12:30 - 13:00",solver,,1,3
+calendar_scheduling_example_765,raw,"Monday, 12:30 - 13:00",initial,,1,3
+calendar_scheduling_example_765,generic,"Monday, 12:30 - 13:00",initial,,1,3
+calendar_scheduling_example_765,conflict,"Monday, 12:30 - 13:00",initial,,1,3
+calendar_scheduling_example_765,verify_repair,"Monday, 12:30 - 13:00",initial,,1,3
+calendar_scheduling_example_765,full,"Monday, 12:30 - 13:00",initial,,1,3
+calendar_scheduling_example_765,solver_sample,"Monday, 12:30 - 13:00",solver,,1,3
+calendar_scheduling_example_766,solver_all,"Monday, 10:00 - 10:30",solver,,1,3
+calendar_scheduling_example_767,solver_all,"Wednesday, 15:30 - 16:30",solver,,1,3
+calendar_scheduling_example_768,solver_all,"Wednesday, 09:00 - 09:30",solver,,0,3
+calendar_scheduling_example_769,solver_all,"Monday, 11:30 - 12:00",solver,,1,3
+calendar_scheduling_example_769,raw,"Monday, 11:30 - 12:00",initial,,1,3
+calendar_scheduling_example_769,generic,"Monday, 11:30 - 12:00",initial,,1,3
+calendar_scheduling_example_769,conflict,"Monday, 11:30 - 12:00",initial,,1,3
+calendar_scheduling_example_769,verify_repair,"Monday, 11:30 - 12:00",initial,,1,3
+calendar_scheduling_example_769,full,"Monday, 11:30 - 12:00",initial,,1,3
+calendar_scheduling_example_769,solver_sample,"Monday, 11:30 - 12:00",solver,,1,3
+calendar_scheduling_example_770,solver_all,"Monday, 14:00 - 15:00",solver,,1,3
+calendar_scheduling_example_771,solver_all,"Tuesday, 11:30 - 12:00",solver,,1,3
+calendar_scheduling_example_772,solver_all,"Monday, 13:30 - 14:00",solver,,1,3
+calendar_scheduling_example_773,solver_all,"Monday, 09:00 - 10:00",solver,,1,3
+calendar_scheduling_example_774,solver_all,"Tuesday, 14:00 - 15:00",solver,,1,3
+calendar_scheduling_example_775,solver_all,"Monday, 14:30 - 15:30",solver,,1,3
+calendar_scheduling_example_776,solver_all,"Monday, 11:00 - 11:30",solver,,0,3
+calendar_scheduling_example_777,solver_all,"Wednesday, 10:00 - 10:30",solver,,1,3
+calendar_scheduling_example_778,solver_all,"Monday, 13:00 - 13:30",solver,,0,3
+calendar_scheduling_example_779,solver_all,"Monday, 12:30 - 13:00",solver,,1,3
+calendar_scheduling_example_780,solver_all,"Tuesday, 13:00 - 13:30",solver,,1,3
+calendar_scheduling_example_781,solver_all,"Wednesday, 09:30 - 10:00",solver,,1,3
+calendar_scheduling_example_782,solver_all,"Tuesday, 13:30 - 14:30",solver,,1,3
+calendar_scheduling_example_783,solver_all,"Wednesday, 16:30 - 17:00",solver,,1,3
+calendar_scheduling_example_784,solver_all,"Wednesday, 12:00 - 13:00",solver,,1,3
+calendar_scheduling_example_785,solver_all,"Monday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_786,solver_all,"Wednesday, 16:30 - 17:00",solver,,1,3
+calendar_scheduling_example_787,solver_all,"Wednesday, 15:30 - 16:30",solver,,1,3
+calendar_scheduling_example_788,solver_all,"Monday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_789,solver_all,"Monday, 09:00 - 09:30",solver,,0,3
+calendar_scheduling_example_790,solver_all,"Wednesday, 09:30 - 10:30",solver,,1,3
+calendar_scheduling_example_791,solver_all,"Wednesday, 11:30 - 12:00",solver,,1,3
+calendar_scheduling_example_792,solver_all,"Wednesday, 10:00 - 11:00",solver,,1,3
+calendar_scheduling_example_793,solver_all,"Tuesday, 11:30 - 12:00",solver,,1,3
+calendar_scheduling_example_794,solver_all,"Tuesday, 10:30 - 11:00",solver,,1,3
+calendar_scheduling_example_795,solver_all,"Monday, 10:30 - 11:30",solver,,1,3
+calendar_scheduling_example_795,raw,"Monday, 15:00 - 16:00",initial,An earlier valid time exists. The request requires the earliest time.,0,3
+calendar_scheduling_example_795,generic,"Monday, 10:30 - 11:30",retry,,1,3
+calendar_scheduling_example_795,conflict,"Monday, 10:30 - 11:30",retry,,1,3
+calendar_scheduling_example_795,verify_repair,"Monday, 10:30 - 11:30",solver,An earlier valid time exists. The request requires the earliest time.,1,3
+calendar_scheduling_example_795,full,"Monday, 10:30 - 11:30",retry,An earlier valid time exists. The request requires the earliest time.,1,3
+calendar_scheduling_example_795,solver_sample,"Monday, 10:30 - 11:30",solver,,1,3
+calendar_scheduling_example_796,solver_all,"Wednesday, 10:30 - 11:30",solver,,1,3
+calendar_scheduling_example_796,raw,"Wednesday, 10:30 - 11:30",initial,,1,3
+calendar_scheduling_example_796,generic,"Wednesday, 10:30 - 11:30",initial,,1,3
+calendar_scheduling_example_796,conflict,"Wednesday, 10:30 - 11:30",initial,,1,3
+calendar_scheduling_example_796,verify_repair,"Wednesday, 10:30 - 11:30",initial,,1,3
+calendar_scheduling_example_796,full,"Wednesday, 10:30 - 11:30",initial,,1,3
+calendar_scheduling_example_796,solver_sample,"Wednesday, 10:30 - 11:30",solver,,1,3
+calendar_scheduling_example_797,solver_all,"Tuesday, 12:00 - 13:00",solver,,1,3
+calendar_scheduling_example_798,solver_all,"Wednesday, 09:30 - 10:00",solver,,1,3
+calendar_scheduling_example_799,solver_all,"Monday, 09:00 - 09:30",solver,,1,3
+calendar_scheduling_example_800,solver_all,"Tuesday, 14:30 - 15:00",solver,,1,4
+calendar_scheduling_example_801,solver_all,"Monday, 10:00 - 10:30",solver,,1,4
+calendar_scheduling_example_801,raw,"Monday, 10:00 - 10:30",initial,,1,4
+calendar_scheduling_example_801,generic,"Monday, 10:00 - 10:30",initial,,1,4
+calendar_scheduling_example_801,conflict,"Monday, 10:00 - 10:30",initial,,1,4
+calendar_scheduling_example_801,verify_repair,"Monday, 10:00 - 10:30",initial,,1,4
+calendar_scheduling_example_801,full,"Monday, 10:00 - 10:30",initial,,1,4
+calendar_scheduling_example_801,solver_sample,"Monday, 10:00 - 10:30",solver,,1,4
+calendar_scheduling_example_802,solver_all,"Wednesday, 11:30 - 12:00",solver,,1,4
+calendar_scheduling_example_803,solver_all,"Monday, 13:30 - 14:30",solver,,1,4
+calendar_scheduling_example_804,solver_all,"Tuesday, 11:30 - 12:00",solver,,1,4
+calendar_scheduling_example_804,raw,"Tuesday, 11:30 - 12:00",initial,,1,4
+calendar_scheduling_example_804,generic,"Tuesday, 11:30 - 12:00",initial,,1,4
+calendar_scheduling_example_804,conflict,"Tuesday, 11:30 - 12:00",initial,,1,4
+calendar_scheduling_example_804,verify_repair,"Tuesday, 11:30 - 12:00",initial,,1,4
+calendar_scheduling_example_804,full,"Tuesday, 11:30 - 12:00",initial,,1,4
+calendar_scheduling_example_804,solver_sample,"Tuesday, 11:30 - 12:00",solver,,1,4
+calendar_scheduling_example_805,solver_all,"Wednesday, 11:00 - 12:00",solver,,1,4
+calendar_scheduling_example_806,solver_all,"Monday, 10:00 - 10:30",solver,,1,4
+calendar_scheduling_example_807,solver_all,"Monday, 10:00 - 11:00",solver,,1,4
+calendar_scheduling_example_808,solver_all,"Monday, 09:00 - 09:30",solver,,0,4
+calendar_scheduling_example_809,solver_all,"Monday, 10:30 - 11:00",solver,,0,4
+calendar_scheduling_example_810,solver_all,"Monday, 11:00 - 12:00",solver,,1,4
+calendar_scheduling_example_811,solver_all,"Wednesday, 10:00 - 10:30",solver,,1,4
+calendar_scheduling_example_812,solver_all,"Monday, 10:00 - 10:30",solver,,1,4
+calendar_scheduling_example_813,solver_all,"Monday, 10:00 - 11:00",solver,,1,4
+calendar_scheduling_example_813,raw,"Monday, 09:00 - 10:00",initial,Existing event on Monday from 09:30 to 10:00 conflicts.,0,4
+calendar_scheduling_example_813,generic,"Tuesday, 09:00 - 10:00",retry,Existing event on Tuesday from 09:30 to 10:00 conflicts.,0,4
+calendar_scheduling_example_813,conflict,"Monday, 10:00 - 11:00",retry,,1,4
+calendar_scheduling_example_813,verify_repair,"Monday, 10:00 - 11:00",solver,Existing event on Monday from 09:30 to 10:00 conflicts.,1,4
+calendar_scheduling_example_813,full,"Monday, 10:00 - 11:00",retry,Existing event on Monday from 09:30 to 10:00 conflicts.,1,4
+calendar_scheduling_example_813,solver_sample,"Monday, 10:00 - 11:00",solver,,1,4
+calendar_scheduling_example_814,solver_all,"Monday, 09:00 - 09:30",solver,,1,4
+calendar_scheduling_example_815,solver_all,"Monday, 09:00 - 10:00",solver,,1,4
+calendar_scheduling_example_815,raw,"Monday, 09:00 - 10:00",initial,,1,4
+calendar_scheduling_example_815,generic,"Monday, 09:00 - 10:00",initial,,1,4
+calendar_scheduling_example_815,conflict,"Monday, 09:00 - 10:00",initial,,1,4
+calendar_scheduling_example_815,verify_repair,"Monday, 09:00 - 10:00",initial,,1,4
+calendar_scheduling_example_815,full,"Monday, 09:00 - 10:00",initial,,1,4
+calendar_scheduling_example_815,solver_sample,"Monday, 09:00 - 10:00",solver,,1,4
+calendar_scheduling_example_816,solver_all,"Monday, 16:30 - 17:00",solver,,1,4
+calendar_scheduling_example_817,solver_all,"Thursday, 13:00 - 13:30",solver,,1,4
+calendar_scheduling_example_818,solver_all,"Tuesday, 10:30 - 11:30",solver,,0,4
+calendar_scheduling_example_819,solver_all,"Thursday, 14:30 - 15:00",solver,,1,4
+calendar_scheduling_example_820,solver_all,"Thursday, 14:00 - 15:00",solver,,1,4
+calendar_scheduling_example_821,solver_all,"Monday, 16:30 - 17:00",solver,,1,4
+calendar_scheduling_example_822,solver_all,"Thursday, 12:00 - 13:00",solver,,1,4
+calendar_scheduling_example_823,solver_all,"Thursday, 12:30 - 13:30",solver,,1,4
+calendar_scheduling_example_823,raw,"Monday, 14:30 - 15:30",initial,Existing event on Monday from 15:00 to 16:00 conflicts.,0,4
+calendar_scheduling_example_823,generic,"Tuesday, 14:30 - 15:30",retry,Preference exclusion on Tuesday from 09:00 to 17:00 conflicts.,0,4
+calendar_scheduling_example_823,conflict,"Tuesday, 14:30 - 15:30",retry,Preference exclusion on Tuesday from 09:00 to 17:00 conflicts.,0,4
+calendar_scheduling_example_823,verify_repair,"Thursday, 12:30 - 13:30",solver,Existing event on Monday from 15:00 to 16:00 conflicts.,1,4
+calendar_scheduling_example_823,full,"Thursday, 12:30 - 13:30",solver,Existing event on Monday from 15:00 to 16:00 conflicts.,1,4
+calendar_scheduling_example_823,solver_sample,"Thursday, 12:30 - 13:30",solver,,1,4
+calendar_scheduling_example_824,solver_all,"Monday, 11:30 - 12:30",solver,,1,4
+calendar_scheduling_example_825,solver_all,"Tuesday, 12:00 - 13:00",solver,,1,4
+calendar_scheduling_example_825,raw,"Tuesday, 12:00 - 13:00",initial,,1,4
+calendar_scheduling_example_825,generic,"Tuesday, 12:00 - 13:00",initial,,1,4
+calendar_scheduling_example_825,conflict,"Tuesday, 12:00 - 13:00",initial,,1,4
+calendar_scheduling_example_825,verify_repair,"Tuesday, 12:00 - 13:00",initial,,1,4
+calendar_scheduling_example_825,full,"Tuesday, 12:00 - 13:00",initial,,1,4
+calendar_scheduling_example_825,solver_sample,"Tuesday, 12:00 - 13:00",solver,,1,4
+calendar_scheduling_example_826,solver_all,"Monday, 09:30 - 10:00",solver,,1,4
+calendar_scheduling_example_827,solver_all,"Tuesday, 12:30 - 13:00",solver,,1,4
+calendar_scheduling_example_828,solver_all,"Monday, 09:30 - 10:00",solver,,1,4
+calendar_scheduling_example_829,solver_all,"Wednesday, 09:00 - 09:30",solver,,1,4
+calendar_scheduling_example_830,solver_all,"Wednesday, 12:00 - 13:00",solver,,1,4
+calendar_scheduling_example_831,solver_all,"Thursday, 10:30 - 11:00",solver,,1,4
+calendar_scheduling_example_832,solver_all,"Monday, 15:00 - 16:00",solver,,1,4
+calendar_scheduling_example_833,solver_all,"Monday, 09:00 - 09:30",solver,,0,4
+calendar_scheduling_example_834,solver_all,"Monday, 13:30 - 14:00",solver,,1,4
+calendar_scheduling_example_835,solver_all,"Tuesday, 09:30 - 10:00",solver,,1,4
+calendar_scheduling_example_836,solver_all,"Wednesday, 15:00 - 16:00",solver,,1,4
+calendar_scheduling_example_837,solver_all,"Wednesday, 10:30 - 11:00",solver,,0,4
+calendar_scheduling_example_838,solver_all,"Wednesday, 09:30 - 10:30",solver,,1,4
+calendar_scheduling_example_839,solver_all,"Monday, 10:00 - 11:00",solver,,1,4
+calendar_scheduling_example_840,solver_all,"Thursday, 12:30 - 13:30",solver,,1,4
+calendar_scheduling_example_841,solver_all,"Monday, 10:30 - 11:00",solver,,1,4
+calendar_scheduling_example_842,solver_all,"Tuesday, 12:00 - 13:00",solver,,1,4
+calendar_scheduling_example_843,solver_all,"Monday, 11:00 - 12:00",solver,,1,4
+calendar_scheduling_example_844,solver_all,"Wednesday, 11:30 - 12:30",solver,,1,4
+calendar_scheduling_example_845,solver_all,"Thursday, 14:30 - 15:30",solver,,1,4
+calendar_scheduling_example_846,solver_all,"Tuesday, 13:00 - 14:00",solver,,1,4
+calendar_scheduling_example_847,solver_all,"Tuesday, 14:00 - 15:00",solver,,1,4
+calendar_scheduling_example_848,solver_all,"Wednesday, 11:00 - 11:30",solver,,1,4
+calendar_scheduling_example_849,solver_all,"Tuesday, 09:00 - 09:30",solver,,0,4
+calendar_scheduling_example_850,solver_all,"Tuesday, 11:00 - 11:30",solver,,1,4
+calendar_scheduling_example_851,solver_all,"Tuesday, 11:30 - 12:00",solver,,1,4
+calendar_scheduling_example_852,solver_all,"Wednesday, 09:00 - 09:30",solver,,0,4
+calendar_scheduling_example_853,solver_all,"Thursday, 13:30 - 14:00",solver,,1,4
+calendar_scheduling_example_854,solver_all,"Thursday, 11:00 - 11:30",solver,,1,4
+calendar_scheduling_example_855,solver_all,"Thursday, 10:00 - 10:30",solver,,1,4
+calendar_scheduling_example_855,raw,"Monday, 15:30 - 16:00",initial,Existing event on Monday from 15:00 to 16:00 conflicts.,0,4
+calendar_scheduling_example_855,generic,"Monday, 15:30 - 16:00",retry,Existing event on Monday from 15:00 to 16:00 conflicts.,0,4
+calendar_scheduling_example_855,conflict,"Monday, 16:00 - 16:30",retry,Existing event on Monday from 16:00 to 17:00 conflicts.,0,4
+calendar_scheduling_example_855,verify_repair,"Thursday, 10:00 - 10:30",solver,Existing event on Monday from 15:00 to 16:00 conflicts.,1,4
+calendar_scheduling_example_855,full,"Thursday, 10:00 - 10:30",solver,Existing event on Monday from 15:00 to 16:00 conflicts.,1,4
+calendar_scheduling_example_855,solver_sample,"Thursday, 10:00 - 10:30",solver,,1,4
+calendar_scheduling_example_856,solver_all,"Wednesday, 15:00 - 16:00",solver,,1,4
+calendar_scheduling_example_857,solver_all,"Monday, 10:00 - 10:30",solver,,1,4
+calendar_scheduling_example_857,raw,"Monday, 10:00 - 10:30",initial,,1,4
+calendar_scheduling_example_857,generic,"Monday, 10:00 - 10:30",initial,,1,4
+calendar_scheduling_example_857,conflict,"Monday, 10:00 - 10:30",initial,,1,4
+calendar_scheduling_example_857,verify_repair,"Monday, 10:00 - 10:30",initial,,1,4
+calendar_scheduling_example_857,full,"Monday, 10:00 - 10:30",initial,,1,4
+calendar_scheduling_example_857,solver_sample,"Monday, 10:00 - 10:30",solver,,1,4
+calendar_scheduling_example_858,solver_all,"Tuesday, 12:00 - 13:00",solver,,1,4
+calendar_scheduling_example_859,solver_all,"Monday, 09:00 - 09:30",solver,,1,4
+calendar_scheduling_example_860,solver_all,"Monday, 09:00 - 10:00",solver,,1,4
+calendar_scheduling_example_861,solver_all,"Monday, 09:30 - 10:00",solver,,1,4
+calendar_scheduling_example_862,solver_all,"Monday, 14:30 - 15:30",solver,,1,4
+calendar_scheduling_example_863,solver_all,"Monday, 13:30 - 14:30",solver,,1,4
+calendar_scheduling_example_864,solver_all,"Tuesday, 14:00 - 15:00",solver,,1,4
+calendar_scheduling_example_865,solver_all,"Monday, 09:00 - 10:00",solver,,1,4
+calendar_scheduling_example_866,solver_all,"Wednesday, 15:30 - 16:00",solver,,1,4
+calendar_scheduling_example_866,raw,"Wednesday, 15:30 - 16:00",initial,,1,4
+calendar_scheduling_example_866,generic,"Wednesday, 15:30 - 16:00",initial,,1,4
+calendar_scheduling_example_866,conflict,"Wednesday, 15:30 - 16:00",initial,,1,4
+calendar_scheduling_example_866,verify_repair,"Wednesday, 15:30 - 16:00",initial,,1,4
+calendar_scheduling_example_866,full,"Wednesday, 15:30 - 16:00",initial,,1,4
+calendar_scheduling_example_866,solver_sample,"Wednesday, 15:30 - 16:00",solver,,1,4
+calendar_scheduling_example_867,solver_all,"Thursday, 16:00 - 16:30",solver,,1,4
+calendar_scheduling_example_868,solver_all,"Thursday, 09:00 - 09:30",solver,,0,4
+calendar_scheduling_example_869,solver_all,"Wednesday, 09:30 - 10:00",solver,,1,4
+calendar_scheduling_example_870,solver_all,"Wednesday, 10:30 - 11:00",solver,,1,4
+calendar_scheduling_example_871,solver_all,"Tuesday, 10:00 - 10:30",solver,,1,4
+calendar_scheduling_example_872,solver_all,"Wednesday, 16:00 - 16:30",solver,,1,4
+calendar_scheduling_example_873,solver_all,"Wednesday, 12:00 - 13:00",solver,,1,4
+calendar_scheduling_example_874,solver_all,"Wednesday, 11:30 - 12:30",solver,,1,4
+calendar_scheduling_example_875,solver_all,"Wednesday, 14:30 - 15:30",solver,,1,4
+calendar_scheduling_example_876,solver_all,"Monday, 09:00 - 09:30",solver,,1,4
+calendar_scheduling_example_877,solver_all,"Tuesday, 14:30 - 15:30",solver,,1,4
+calendar_scheduling_example_878,solver_all,"Monday, 16:30 - 17:00",solver,,1,4
+calendar_scheduling_example_879,solver_all,"Monday, 10:30 - 11:00",solver,,1,4
+calendar_scheduling_example_880,solver_all,"Thursday, 14:30 - 15:30",solver,,1,4
+calendar_scheduling_example_881,solver_all,"Monday, 16:30 - 17:00",solver,,1,4
+calendar_scheduling_example_882,solver_all,"Tuesday, 12:30 - 13:00",solver,,1,4
+calendar_scheduling_example_883,solver_all,"Monday, 09:30 - 10:00",solver,,1,4
+calendar_scheduling_example_884,solver_all,"Monday, 11:00 - 11:30",solver,,1,4
+calendar_scheduling_example_885,solver_all,"Monday, 09:00 - 10:00",solver,,0,4
+calendar_scheduling_example_886,solver_all,"Monday, 16:00 - 17:00",solver,,1,4
+calendar_scheduling_example_887,solver_all,"Monday, 10:30 - 11:00",solver,,1,4
+calendar_scheduling_example_888,solver_all,"Tuesday, 09:00 - 10:00",solver,,1,4
+calendar_scheduling_example_889,solver_all,"Monday, 16:30 - 17:00",solver,,1,4
+calendar_scheduling_example_890,solver_all,"Wednesday, 10:30 - 11:00",solver,,0,4
+calendar_scheduling_example_891,solver_all,"Wednesday, 09:30 - 10:00",solver,,1,4
+calendar_scheduling_example_892,solver_all,"Tuesday, 09:30 - 10:30",solver,,1,4
+calendar_scheduling_example_893,solver_all,"Wednesday, 09:30 - 10:00",solver,,1,4
+calendar_scheduling_example_894,solver_all,"Wednesday, 13:30 - 14:00",solver,,1,4
+calendar_scheduling_example_895,solver_all,"Thursday, 13:30 - 14:30",solver,,1,4
+calendar_scheduling_example_896,solver_all,"Wednesday, 09:00 - 10:00",solver,,1,4
+calendar_scheduling_example_897,solver_all,"Wednesday, 10:00 - 11:00",solver,,1,4
+calendar_scheduling_example_898,solver_all,"Tuesday, 10:00 - 10:30",solver,,1,4
+calendar_scheduling_example_899,solver_all,"Monday, 09:00 - 09:30",solver,,1,4
+calendar_scheduling_example_900,solver_all,"Monday, 09:00 - 10:00",solver,,1,5
+calendar_scheduling_example_901,solver_all,"Wednesday, 09:30 - 10:30",solver,,1,5
+calendar_scheduling_example_902,solver_all,"Tuesday, 15:30 - 16:30",solver,,1,5
+calendar_scheduling_example_903,solver_all,"Tuesday, 13:00 - 13:30",solver,,1,5
+calendar_scheduling_example_904,solver_all,"Tuesday, 14:00 - 14:30",solver,,1,5
+calendar_scheduling_example_905,solver_all,"Tuesday, 11:00 - 11:30",solver,,1,5
+calendar_scheduling_example_906,solver_all,"Monday, 09:00 - 09:30",solver,,1,5
+calendar_scheduling_example_907,solver_all,"Thursday, 09:00 - 10:00",solver,,1,5
+calendar_scheduling_example_908,solver_all,"Monday, 11:30 - 12:00",solver,,1,5
+calendar_scheduling_example_909,solver_all,"Thursday, 11:30 - 12:00",solver,,1,5
+calendar_scheduling_example_910,solver_all,"Friday, 14:30 - 15:30",solver,,1,5
+calendar_scheduling_example_911,solver_all,"Monday, 10:00 - 10:30",solver,,1,5
+calendar_scheduling_example_911,raw,"Tuesday, 15:30 - 16:00",initial,An earlier valid time exists. The request requires the earliest time.,0,5
+calendar_scheduling_example_911,generic,"Friday, 11:00 - 11:30",retry,An earlier valid time exists. The request requires the earliest time.,0,5
+calendar_scheduling_example_911,conflict,"Monday, 15:00 - 15:30",retry,An earlier valid time exists. The request requires the earliest time.,0,5
+calendar_scheduling_example_911,verify_repair,"Monday, 10:00 - 10:30",solver,An earlier valid time exists. The request requires the earliest time.,1,5
+calendar_scheduling_example_911,full,"Monday, 10:00 - 10:30",solver,An earlier valid time exists. The request requires the earliest time.,1,5
+calendar_scheduling_example_911,solver_sample,"Monday, 10:00 - 10:30",solver,,1,5
+calendar_scheduling_example_912,solver_all,"Friday, 16:00 - 16:30",solver,,1,5
+calendar_scheduling_example_913,solver_all,"Thursday, 09:00 - 09:30",solver,,1,5
+calendar_scheduling_example_914,solver_all,"Tuesday, 11:00 - 12:00",solver,,1,5
+calendar_scheduling_example_915,solver_all,"Wednesday, 10:30 - 11:00",solver,,1,5
+calendar_scheduling_example_916,solver_all,"Wednesday, 09:30 - 10:00",solver,,1,5
+calendar_scheduling_example_917,solver_all,"Monday, 12:30 - 13:00",solver,,1,5
+calendar_scheduling_example_917,raw,"Friday, 15:30 - 16:00",initial,An earlier valid time exists. The request requires the earliest time.,0,5
+calendar_scheduling_example_917,generic,"Wednesday, 12:30 - 13:00",retry,Existing event on Wednesday from 12:00 to 13:00 conflicts.,0,5
+calendar_scheduling_example_917,conflict,"Monday, 12:30 - 13:00",retry,,1,5
+calendar_scheduling_example_917,verify_repair,"Monday, 12:30 - 13:00",solver,An earlier valid time exists. The request requires the earliest time.,1,5
+calendar_scheduling_example_917,full,"Monday, 12:30 - 13:00",retry,An earlier valid time exists. The request requires the earliest time.,1,5
+calendar_scheduling_example_917,solver_sample,"Monday, 12:30 - 13:00",solver,,1,5
+calendar_scheduling_example_918,solver_all,"Thursday, 09:00 - 10:00",solver,,1,5
+calendar_scheduling_example_919,solver_all,"Monday, 10:30 - 11:00",solver,,1,5
+calendar_scheduling_example_920,solver_all,"Wednesday, 13:30 - 14:30",solver,,1,5
+calendar_scheduling_example_921,solver_all,"Monday, 10:00 - 10:30",solver,,1,5
+calendar_scheduling_example_922,solver_all,"Wednesday, 13:30 - 14:00",solver,,1,5
+calendar_scheduling_example_923,solver_all,"Monday, 09:30 - 10:00",solver,,1,5
+calendar_scheduling_example_924,solver_all,"Monday, 09:00 - 09:30",solver,,1,5
+calendar_scheduling_example_924,raw,"Monday, 09:00 - 09:30",initial,,1,5
+calendar_scheduling_example_924,generic,"Monday, 09:00 - 09:30",initial,,1,5
+calendar_scheduling_example_924,conflict,"Monday, 09:00 - 09:30",initial,,1,5
+calendar_scheduling_example_924,verify_repair,"Monday, 09:00 - 09:30",initial,,1,5
+calendar_scheduling_example_924,full,"Monday, 09:00 - 09:30",initial,,1,5
+calendar_scheduling_example_924,solver_sample,"Monday, 09:00 - 09:30",solver,,1,5
+calendar_scheduling_example_925,solver_all,"Tuesday, 10:00 - 10:30",solver,,1,5
+calendar_scheduling_example_926,solver_all,"Wednesday, 15:00 - 15:30",solver,,1,5
+calendar_scheduling_example_927,solver_all,"Tuesday, 13:00 - 14:00",solver,,1,5
+calendar_scheduling_example_928,solver_all,"Monday, 14:00 - 15:00",solver,,1,5
+calendar_scheduling_example_929,solver_all,"Thursday, 09:30 - 10:00",solver,,1,5
+calendar_scheduling_example_930,solver_all,"Thursday, 09:00 - 09:30",solver,,1,5
+calendar_scheduling_example_931,solver_all,"Monday, 12:30 - 13:00",solver,,1,5
+calendar_scheduling_example_931,raw,"Wednesday, 09:30 - 10:00",initial,Preference exclusion on Wednesday from 09:00 to 17:00 conflicts.,0,5
+calendar_scheduling_example_931,generic,"Monday, 12:30 - 13:00",retry,,1,5
+calendar_scheduling_example_931,conflict,"Thursday, 09:00 - 09:30",retry,Existing event on Thursday from 09:00 to 11:30 conflicts.,0,5
+calendar_scheduling_example_931,verify_repair,"Monday, 12:30 - 13:00",solver,Preference exclusion on Wednesday from 09:00 to 17:00 conflicts.,1,5
+calendar_scheduling_example_931,full,"Monday, 12:30 - 13:00",solver,Preference exclusion on Wednesday from 09:00 to 17:00 conflicts.,1,5
+calendar_scheduling_example_931,solver_sample,"Monday, 12:30 - 13:00",solver,,1,5
+calendar_scheduling_example_932,solver_all,"Wednesday, 09:00 - 09:30",solver,,0,5
+calendar_scheduling_example_933,solver_all,"Thursday, 09:00 - 10:00",solver,,1,5
+calendar_scheduling_example_934,solver_all,"Monday, 10:00 - 11:00",solver,,1,5
+calendar_scheduling_example_935,solver_all,"Monday, 09:00 - 09:30",solver,,1,5
+calendar_scheduling_example_936,solver_all,"Wednesday, 13:30 - 14:00",solver,,1,5
+calendar_scheduling_example_937,solver_all,"Wednesday, 10:00 - 10:30",solver,,1,5
+calendar_scheduling_example_938,solver_all,"Friday, 11:00 - 11:30",solver,,1,5
+calendar_scheduling_example_939,solver_all,"Monday, 12:30 - 13:00",solver,,1,5
+calendar_scheduling_example_940,solver_all,"Monday, 09:00 - 10:00",solver,,0,5
+calendar_scheduling_example_941,solver_all,"Tuesday, 13:30 - 14:30",solver,,1,5
+calendar_scheduling_example_942,solver_all,"Friday, 12:00 - 12:30",solver,,1,5
+calendar_scheduling_example_943,solver_all,"Monday, 10:30 - 11:00",solver,,1,5
+calendar_scheduling_example_943,raw,"Monday, 10:30 - 11:00",initial,,1,5
+calendar_scheduling_example_943,generic,"Monday, 10:30 - 11:00",initial,,1,5
+calendar_scheduling_example_943,conflict,"Monday, 10:30 - 11:00",initial,,1,5
+calendar_scheduling_example_943,verify_repair,"Monday, 10:30 - 11:00",initial,,1,5
+calendar_scheduling_example_943,full,"Monday, 10:30 - 11:00",initial,,1,5
+calendar_scheduling_example_943,solver_sample,"Monday, 10:30 - 11:00",solver,,1,5
+calendar_scheduling_example_944,solver_all,"Friday, 12:30 - 13:30",solver,,1,5
+calendar_scheduling_example_945,solver_all,"Monday, 10:30 - 11:00",solver,,1,5
+calendar_scheduling_example_945,raw,"Monday, 15:30 - 16:00",initial,An earlier valid time exists. The request requires the earliest time.,0,5
+calendar_scheduling_example_945,generic,"Wednesday, 15:30 - 16:00",retry,Existing event on Wednesday from 15:00 to 16:00 conflicts.,0,5
+calendar_scheduling_example_945,conflict,"Monday, 10:30 - 11:00",retry,,1,5
+calendar_scheduling_example_945,verify_repair,"Monday, 10:30 - 11:00",solver,An earlier valid time exists. The request requires the earliest time.,1,5
+calendar_scheduling_example_945,full,"Monday, 10:30 - 11:00",retry,An earlier valid time exists. The request requires the earliest time.,1,5
+calendar_scheduling_example_945,solver_sample,"Monday, 10:30 - 11:00",solver,,1,5
+calendar_scheduling_example_946,solver_all,"Wednesday, 09:30 - 10:00",solver,,1,5
+calendar_scheduling_example_947,solver_all,"Monday, 14:30 - 15:30",solver,,1,5
+calendar_scheduling_example_948,solver_all,"Tuesday, 14:00 - 15:00",solver,,1,5
+calendar_scheduling_example_949,solver_all,"Monday, 12:00 - 12:30",solver,,1,5
+calendar_scheduling_example_950,solver_all,"Friday, 14:30 - 15:00",solver,,1,5
+calendar_scheduling_example_951,solver_all,"Monday, 14:00 - 14:30",solver,,1,5
+calendar_scheduling_example_951,raw,"Tuesday, 09:30 - 10:00",initial,An earlier valid time exists. The request requires the earliest time.,0,5
+calendar_scheduling_example_951,generic,"Friday, 16:30 - 17:00",retry,Existing event on Friday from 16:30 to 17:00 conflicts.,0,5
+calendar_scheduling_example_951,conflict,"Monday, 14:00 - 14:30",retry,,1,5
+calendar_scheduling_example_951,verify_repair,"Monday, 14:00 - 14:30",solver,An earlier valid time exists. The request requires the earliest time.,1,5
+calendar_scheduling_example_951,full,"Monday, 14:00 - 14:30",retry,An earlier valid time exists. The request requires the earliest time.,1,5
+calendar_scheduling_example_951,solver_sample,"Monday, 14:00 - 14:30",solver,,1,5
+calendar_scheduling_example_952,solver_all,"Friday, 14:30 - 15:00",solver,,1,5
+calendar_scheduling_example_953,solver_all,"Tuesday, 14:30 - 15:00",solver,,1,5
+calendar_scheduling_example_954,solver_all,"Monday, 14:00 - 14:30",solver,,1,5
+calendar_scheduling_example_955,solver_all,"Wednesday, 11:00 - 11:30",solver,,1,5
+calendar_scheduling_example_956,solver_all,"Wednesday, 14:30 - 15:00",solver,,1,5
+calendar_scheduling_example_957,solver_all,"Wednesday, 10:30 - 11:00",solver,,1,5
+calendar_scheduling_example_958,solver_all,"Wednesday, 16:00 - 17:00",solver,,1,5
+calendar_scheduling_example_959,solver_all,"Tuesday, 11:00 - 11:30",solver,,1,5
+calendar_scheduling_example_960,solver_all,"Tuesday, 09:00 - 09:30",solver,,1,5
+calendar_scheduling_example_961,solver_all,"Thursday, 09:30 - 10:00",solver,,1,5
+calendar_scheduling_example_962,solver_all,"Monday, 14:30 - 15:00",solver,,1,5
+calendar_scheduling_example_963,solver_all,"Thursday, 12:30 - 13:30",solver,,1,5
+calendar_scheduling_example_964,solver_all,"Tuesday, 11:00 - 12:00",solver,,1,5
+calendar_scheduling_example_965,solver_all,"Tuesday, 16:00 - 16:30",solver,,1,5
+calendar_scheduling_example_966,solver_all,"Monday, 10:00 - 10:30",solver,,1,5
+calendar_scheduling_example_967,solver_all,"Wednesday, 16:00 - 17:00",solver,,1,5
+calendar_scheduling_example_968,solver_all,"Tuesday, 09:30 - 10:00",solver,,1,5
+calendar_scheduling_example_969,solver_all,"Thursday, 14:30 - 15:00",solver,,1,5
+calendar_scheduling_example_970,solver_all,"Wednesday, 10:00 - 11:00",solver,,1,5
+calendar_scheduling_example_971,solver_all,"Tuesday, 09:30 - 10:00",solver,,1,5
+calendar_scheduling_example_972,solver_all,"Monday, 10:00 - 10:30",solver,,1,5
+calendar_scheduling_example_973,solver_all,"Friday, 10:00 - 10:30",solver,,1,5
+calendar_scheduling_example_974,solver_all,"Friday, 12:30 - 13:30",solver,,1,5
+calendar_scheduling_example_975,solver_all,"Tuesday, 10:30 - 11:30",solver,,1,5
+calendar_scheduling_example_976,solver_all,"Wednesday, 15:30 - 16:30",solver,,1,5
+calendar_scheduling_example_977,solver_all,"Wednesday, 09:00 - 10:00",solver,,1,5
+calendar_scheduling_example_978,solver_all,"Tuesday, 09:30 - 10:30",solver,,1,5
+calendar_scheduling_example_979,solver_all,"Monday, 11:30 - 12:00",solver,,1,5
+calendar_scheduling_example_980,solver_all,"Thursday, 09:00 - 09:30",solver,,1,5
+calendar_scheduling_example_981,solver_all,"Wednesday, 10:30 - 11:00",solver,,0,5
+calendar_scheduling_example_982,solver_all,"Thursday, 11:30 - 12:00",solver,,0,5
+calendar_scheduling_example_983,solver_all,"Thursday, 09:30 - 10:30",solver,,1,5
+calendar_scheduling_example_984,solver_all,"Thursday, 12:00 - 13:00",solver,,1,5
+calendar_scheduling_example_985,solver_all,"Wednesday, 15:00 - 16:00",solver,,1,5
+calendar_scheduling_example_986,solver_all,"Tuesday, 12:30 - 13:00",solver,,1,5
+calendar_scheduling_example_987,solver_all,"Tuesday, 12:00 - 12:30",solver,,1,5
+calendar_scheduling_example_988,solver_all,"Wednesday, 14:30 - 15:30",solver,,1,5
+calendar_scheduling_example_988,raw,"Friday, 14:30 - 15:30",initial,Existing event on Friday from 15:00 to 17:00 conflicts.,0,5
+calendar_scheduling_example_988,generic,"Wednesday, 14:30 - 15:30",retry,,1,5
+calendar_scheduling_example_988,conflict,"Friday, 10:30 - 11:30",retry,Existing event on Friday from 10:30 to 11:00 conflicts.,0,5
+calendar_scheduling_example_988,verify_repair,"Wednesday, 14:30 - 15:30",solver,Existing event on Friday from 15:00 to 17:00 conflicts.,1,5
+calendar_scheduling_example_988,full,"Wednesday, 14:30 - 15:30",solver,Existing event on Friday from 15:00 to 17:00 conflicts.,1,5
+calendar_scheduling_example_988,solver_sample,"Wednesday, 14:30 - 15:30",solver,,1,5
+calendar_scheduling_example_989,solver_all,"Monday, 13:00 - 13:30",solver,,1,5
+calendar_scheduling_example_990,solver_all,"Thursday, 13:00 - 13:30",solver,,1,5
+calendar_scheduling_example_991,solver_all,"Monday, 12:30 - 13:00",solver,,1,5
+calendar_scheduling_example_992,solver_all,"Thursday, 15:00 - 15:30",solver,,1,5
+calendar_scheduling_example_992,raw,"Tuesday, 15:00 - 15:30",initial,Preference exclusion on Tuesday from 09:00 to 17:00 conflicts.,0,5
+calendar_scheduling_example_992,generic,"Wednesday, 13:30 - 14:00",retry,Preference exclusion on Wednesday from 09:00 to 17:00 conflicts.,0,5
+calendar_scheduling_example_992,conflict,"Wednesday, 09:00 - 09:30",retry,Preference exclusion on Wednesday from 09:00 to 17:00 conflicts.,0,5
+calendar_scheduling_example_992,verify_repair,"Thursday, 15:00 - 15:30",solver,Preference exclusion on Tuesday from 09:00 to 17:00 conflicts.,1,5
+calendar_scheduling_example_992,full,"Thursday, 15:00 - 15:30",solver,Preference exclusion on Tuesday from 09:00 to 17:00 conflicts.,1,5
+calendar_scheduling_example_992,solver_sample,"Thursday, 15:00 - 15:30",solver,,1,5
+calendar_scheduling_example_993,solver_all,"Monday, 09:00 - 10:00",solver,,1,5
+calendar_scheduling_example_994,solver_all,"Wednesday, 16:00 - 16:30",solver,,1,5
+calendar_scheduling_example_995,solver_all,"Monday, 09:00 - 10:00",solver,,1,5
+calendar_scheduling_example_996,solver_all,"Monday, 13:00 - 14:00",solver,,1,5
+calendar_scheduling_example_997,solver_all,"Tuesday, 09:30 - 10:00",solver,,1,5
+calendar_scheduling_example_998,solver_all,"Monday, 10:00 - 10:30",solver,,1,5
+calendar_scheduling_example_999,solver_all,"Monday, 09:00 - 09:30",solver,,1,5

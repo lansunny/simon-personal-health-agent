@@ -1,262 +1,158 @@
 <div align="center">
 
-<img src="docs/assets/simon-cover.svg" alt="Simon — Event-driven Health Personal Agent" width="100%" />
+# Simon · Personal Agent Harness
 
-**懂日程、记得偏好、会和你商量的健康 Personal Agent。**
+**面向长期任务的个人智能体执行框架**
 
-An event-driven health personal agent with multi-agent orchestration, long-term memory and a bounded, recoverable runtime.
+有限预算规划 · 主动询问 · 最晚安全提醒 · 中断恢复
 
-<img alt="Python 3.13" src="https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white" />
-<img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-Orchestration-171719" />
-<img alt="MCP tools" src="https://img.shields.io/badge/MCP-Read--only%20Tools-FDA7CE?labelColor=171719" />
-<img alt="Personal Agent" src="https://img.shields.io/badge/Personal%20Agent-Persistent%20State-DFFF74?labelColor=171719" />
-<img alt="Dreaming memory" src="https://img.shields.io/badge/Memory-Scenario%20Wiki-FDA7CE?labelColor=171719" />
-<img alt="126 regression checks" src="https://img.shields.io/badge/Regression-126%20passing-DFFF74?labelColor=171719" />
+[快速运行](#quickstart) · [工作原理](#architecture) · [实验结果](#evaluation) · [故障复现](#runtime) · [健康规划应用](app/README.md)
 
 </div>
 
-<p align="center">
-  <a href="#preview">界面预览</a> ·
-  <a href="#architecture">多智能体架构</a> ·
-  <a href="#memory">记忆管理</a> ·
-  <a href="#runtime">运行时保障</a> ·
-  <a href="#evaluation">评测证据</a> ·
-  <a href="#quickstart">快速开始</a> ·
-  <a href="#scope">功能支持</a>
-</p>
+用户要求“约最早的会”，智能体找到一个空档就可以停止询问吗？会议临时提前，原计划还能等多久？提醒已写入接收端，控制进程却没来得及记录进度，重启后应该再发一次吗？
 
-<a id="preview"></a>
-## 界面预览
+Simon 把这些问题交给可检查的程序处理。模型提出候选，校验器检查约束，搜索器给出仍可执行的排程，接收端按版本和回执决定是否接受动作。
 
-临时会议撞上了原定散步。Simon 保留 20 分钟活动，提出新的时段，等你确认后更新计划。下图为当前移动端使用合成数据运行的离线演示。
-
-<table>
-  <tr>
-    <th align="center">今天</th>
-    <th align="center">聊聊</th>
-    <th align="center">节奏</th>
-  </tr>
-  <tr>
-    <td align="center" width="33%"><a href="docs/assets/today-demo.jpg"><img src="docs/assets/today-demo.jpg" alt="Simon 今天：查看临时会议后的日程变更候选" width="276" /></a><br />查看日程变更，确认后生效</td>
-    <td align="center" width="33%"><a href="docs/assets/chat-demo.jpg"><img src="docs/assets/chat-demo.jpg" alt="Simon 聊聊：在对话中调整原定散步" width="276" /></a><br />在聊天里调整运动、饮食与作息</td>
-    <td align="center" width="33%"><a href="docs/assets/week-demo.jpg"><img src="docs/assets/week-demo.jpg" alt="Simon 节奏：查看近期活动与睡眠记录" width="276" /></a><br />查看实际记录与计划执行反馈</td>
-  </tr>
-</table>
-
-[本地运行演示](docs/quickstart.md#隔离演示数据) · [查看 Vue 界面源码](frontend/mobile/vivid/live.html)
-
-用户对话或日程变化触发规划。Simon 按影响领域调度 Agent，结合已确认偏好和环境证据生成候选。候选通过规则校验与授权检查后更新计划，执行反馈再进入下一次规划。
-
-## 工程重点
-
-| 架构能力 | 实现机制 |
-| --- | --- |
-| **Multi-Agent Orchestration** | 双 LangGraph 编排完整规划与事件增量调整；领域条件路由、并行分支、reducer 汇合、有限协调返工。 |
-| **Persistent Personal State** | Session / Goal / Task 持续状态，将对话、日程事件、候选行动、执行反馈与复盘关联。 |
-| **Dreaming & Scenario Wiki** | 从已提交计划和执行反馈提炼带出处的场景经验，按日期和角色加载。Agent 可补读页面，也能从原始历史按需查证。 |
-| **Grounded Planning** | MCP 获取天气、POI、餐馆与双向步行路线；程序校验候选 ID、证据时效、行程预算与量化口径。 |
-| **Controlled Actions** | Pydantic 契约、工具白名单、程序校验、interrupt / resume、分项自动授权和事务版本检查。 |
-| **Recoverable Execution** | 持久 Job、租约与执行代次、取消、幂等回执；模型与网络调用在业务锁外运行。 |
-| **Runtime Resilience** | 分层 Deadline、有限重试、备用源、领域失败隔离、依赖熔断与并发控制；迟到结果不能绕过提交检查。 |
-
-<a id="architecture"></a>
-## 多智能体架构
-
-### 两张图，分别处理完整规划与事件调整
-
-```mermaid
-flowchart TB
-    U[用户对话] --> S[会话控制与意图识别]
-    E[日历 / 授权通知 / 环境变化] --> P[持久事件任务]
-    S -->|规划与局部修改| H[健康任务图<br/>路由澄清 · 角色并行 · 协调返工]
-    S -->|日程变化| P
-    P --> F[事件调整图<br/>影响分析 · 按需协作 · 时间约束求解]
-    H --> I[程序校验<br/>interrupt / resume 等待确认]
-    F --> AC[持久候选行动<br/>授权或确认 · 依赖版本检查]
-    I & AC --> B[正式计划 · 事项 · 提醒]
-    B --> FB[实际反馈与复盘]
-    FB --> M[(个人状态与可追溯记忆)]
-    M -.-> H
-    M -.-> F
-```
-
-> 上图聚焦规划与变更路径，完整节点图见[架构设计](docs/architecture.md)。只读问答可直接使用工具与 Advisor。`Review` 负责观测与复盘，程序规则负责校验；事件候选在图外行动层确认，健康任务图使用 `interrupt / resume`。
-
-| 角色 | 主要职责 | 关键约束 |
-| --- | --- | --- |
-| **Router / Supervisor** | 识别请求、澄清缺项、选择领域与查询范围 | 已授权位置无需重复索要；只读查询不强行创建健康计划 |
-| **Activity** | 比较场地与路线，提出运动选择 | 候选 ID 来自地图，往返时间不能挤占全部运动预算 |
-| **Diet** | 结合偏好、预算、记录与餐馆证据提供饮食建议 | 菜品与营养建议以可核实证据为依据 |
-| **Sleep** | 结合既有作息与反馈提供休息安排 | 卧床机会与实际睡眠分开 |
-| **Review** | 根据实际样本生成观测与调整建议 | 区分实际反馈、缺失记录与已确认偏好 |
-| **Coordinator** | 整合角色草稿并根据校验结果返工 | 未请求领域保留旧计划，最多有限次数协调 |
-
-每次角色执行创建独立 `messages`。跨角色通过 State 交换结构化结果和证据，而非共享对话列表；并行字段使用 reducer 聚合。日期、路线分段、冲突处理和量化由程序完成。
-
-实现入口：[健康任务图](app/multi_agent/graph.py) · [事件协作图](app/personal/planning.py) · [角色工具循环](app/multi_agent/runners/deepseek.py) · [约束求解](app/personal/schedule_engine.py)
-
-## Personal Agent 的持续闭环
-
-**持续状态。** Session 保存对话关联，Goal 描述长期方向，Task 承载可执行事项。新事件只触发相关领域处理，已反馈完成的事项不会被新事件再次重排。
-
-**真实信息入口。** 支持手动事件、ICS 日历与安卓通知桥。事件归档后交给持久任务执行，明确取消才释放时段；外部消息不能替用户开启自动授权。
-
-**受控行动。** 候选与正式计划分开保存。提交时重新核对计划、事件、业务记录、反馈和策略依赖；确认、自动执行和撤回均受既有约束控制。
-
-**反馈驱动。** 真实执行反馈进入记录投影和复盘；提醒入队、设备接受、用户已读与用户完成是不同状态。
-
-实现入口：[Personal Agent](app/personal/agent.py) · [持久任务](app/personal/runtime.py) · [会话与事项](app/personal/continuity.py)
-
-<a id="memory"></a>
-## 可追溯的记忆与按需补查
-
-| 层次 | 保存什么 | 如何使用 |
-| --- | --- | --- |
-| 工作上下文 | 当前需求、有效档案、相关事项、近期记录 | ContextBuilder 按角色选取并检查输入预算 |
-| 跨任务偏好 | 用户明确表达并确认的偏好、临时条件及来源 | 支持确认、替代、过期与撤回；临时条件不覆盖长期档案 |
-| 原始存档与修订 | 对话原文、记录修订、计划版本、来源日志 | Agent 可按日期、主题、关键词、版本和游标补查 |
-| 场景经验 Wiki | 已提交规划与明确反馈支持的方法、反例和关联页面 | Dreaming 增量整理；按角色加载、补读和引用，提交前复核来源 |
-
-角色在内部工具循环中可调用 `query_history`、`read_memories`、`read_history_message`，将补查结果加入当前推理，再决定是否继续检索。每轮检查消息预算，裁剪时保留工具请求/返回配对；原始数据保留在数据库中。
-
-使用 **SQLite 结构化记忆与参数化检索**；输入预算按 UTF-8 字节保守估算。
-
-实现入口：[记忆生命周期](app/backend/memory.py) · [历史访问器](app/backend/agent_history.py) · [角色上下文](app/multi_agent/context_builder.py)
-
-**Dreaming** 使用独立 LangGraph 执行 `collect → extract → verify → publish`，将历史规划经历组织为场景与领域页面。角色按当前场景选择经验，同时重新查询环境并计算方案；模型的泛化解释保留为待验证草稿。版本发布、来源撤回、有限预算及失败回执见 [场景 Wiki 设计](docs/dreaming.md)。
-
-## 工具证据与可解释量化
-
-- **地理环境：** 已授权坐标 → 高德坐标转换、POI 与双向步行路线 → Agent 比较候选 → 程序校验与日程分段。
-- **地区天气：** Open-Meteo 为主，高德天气回退；保留真实覆盖日期、单位、来源和报告时间。普通规划与事件调整共用天气分流规则。
-- **餐馆推荐：** 结合位置、偏好与参考价格选择真实候选；未知菜单与营养不填成确定事实。
-- **量化输出：** MET 情景估算区分总量/相对静息额外量和未估算部分；餐食按用户提供的分量与标签计算；计划量与实际记录分开。
-- **资源控制：** 模型轮数、工具次数、历史补查次数、输入大小和每日调用量均有上限，达到本地额度时返回明确原因。
-
-实现入口：[MCP 服务](app/integrations/mcp_server.py) · [天气适配](app/integrations/weather_providers.py) · [天气规则](app/multi_agent/weather_rules.py) · [量化](app/multi_agent/quantification.py)
-
-<a id="runtime"></a>
-## 有执行边界的 Agent Runtime
-
-模型负责理解、选择与解释；运行时负责时间、权限、恢复和提交。重试、工具补查与备用源共享父级剩余预算，不能通过重新调用延长整次任务。
-
-| 执行边界 | 默认预算 | 失败处理 |
-| --- | ---: | --- |
-| 整体任务 | 240 s | 停止后续调度与提交，保存终态或核对持久回执 |
-| 领域 / 角色节点 | 80 s | 必需领域失败阻断候选；辅助复盘可明确降级 |
-| 单工具 | 40 s | 保留已完成证据，反馈缺项，其他工具按剩余预算继续 |
-| 单依赖，含重试与退避 | 35 s | 瞬时错误有限重试，父级允许时才切备用源 |
-| 单次模型 / 外部 HTTP | 20 / 10 s | 每次尝试独立计量，仍受全部父级期限约束 |
-
-- **依赖隔离：** 模型、天气与地图分别管理健康状态。持续依赖故障触发熔断，冷却后有限探测；429按 `Retry-After` 暂停，不计为业务或模型参数错误。
-- **部分成功：** MCP 后续工具失败不覆盖已有结果。缺少天气时生成带说明的室内候选；必需领域未完成时保留有效草稿，停止不完整候选的提交。
-- **取消与恢复：** 业务事务提交前核对期限、取消标记、owner 与 attempt。旧执行迟到、重复确认和进程退出后的重放均受版本与幂等约束。
-- **未知结果核对：** 已完成的合法提交通过持久 action 回执恢复；超时不等于撤回此前已经生效的动作。
-
-实现入口：[执行 Scope](app/execution.py) · [依赖控制器](app/resilience.py) · [运行时设计](docs/reliability.md)
-
-<a id="evaluation"></a>
-## 故障注入与可复现验证
-
-**126 项离线回归通过。** 历史故障实验覆盖 51 个场景，每个场景重复三轮，共 153 次工程断言检查。
-
-### 长历史中的场景 Wiki
-
-两位合成用户，每人 200 条历史，六个新任务使用同一 DeepSeek 模型对照。Wiki 与全文直读严格完成相同的四题，计入构建后，Wiki 的模型输入量减少 **65.5%**。
-
-| 长档读法 | 严格完成 | 最终选择匹配 | 输入 Tokens（含构建） |
-| --- | ---: | ---: | ---: |
-| 动态补查 | 4/6 | 4/6 | 387,838 |
-| 线性摘录 | 4/6 | 4/6 | 391,163 |
-| **生产 Wiki** | **4/6** | **5/6** | **446,638** |
-| 全文直读 | 4/6 | 5/6 | 1,294,851 |
-
-全文直读的单次输入最高 55,294 Tokens。Wiki 与全文直读在共同完成题上的平均耗时为 24.26 秒与 24.35 秒。两种轻量基线都达到相同严格完成数，输入量更小。小样本结果主要体现 Wiki 对长历史的压缩价值。 [完整报告](evals/results/long-memory-20261118/report.md) · [合成评测集](data/evaluation/long_memory_v2/README.md)
-
-### 分层故障注入
-
-| 评测层 | 场景数 | 检查次数 | 未通过 |
-| --- | ---: | ---: | ---: |
-| 错误分类、请求重试与额度计量 | 8 | 24 | 0 |
-| 分层期限、取消、租约与恢复 | 21 | 63 | 0 |
-| 部分成功、业务降级与提交安全 | 14 | 42 | 0 |
-| 依赖熔断、限流与并发隔离 | 8 | 24 | 0 |
-
-覆盖 HTTP 429 / 503、慢响应、工具部分失败、必需领域失败、任务取消、旧执行回流、SQLite 锁竞争、重复提交与实际子进程退出恢复。依赖响应使用脚本注入，时间控制结合虚拟时钟与真实短时等待，业务数据写入隔离 SQLite。
-
-这些故障注入结果验证指定故障下的恢复行为和状态不变量，不代表生产任务成功率或真实模型准确率；故障注入不调用付费模型与外部 API。
-
-```powershell
-.\.venv\Scripts\python.exe -X utf8 -B -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe -X utf8 -B evals/run_fault_evaluation.py --repetitions 3 --output outputs/evaluation/my-fault-run
-```
-
-公开证据：[评测说明](docs/evaluation.md) · [机器可读汇总](evals/results/resilience-20261114/summary.json) · [逐例观察](evals/results/resilience-20261114/cases.json) · [故障场景源码](tests/test_resilience.py)
+**仓库主线是 [`harness/`](harness/) 中的研究原型。** 它使用公开题面、缓存的模型回答和本地模拟任务。早期的 [LangGraph 健康规划应用](app/README.md) 保留为独立可运行的应用案例。两者可分别运行，健康应用尚未接入这套研究调度器。
 
 <a id="quickstart"></a>
-## 快速开始
+## 一分钟跑通
 
-建议使用 **Python 3.13**。以下为 Windows PowerShell：
+使用 Python 3.12。在仓库根目录执行，无需安装依赖、配置模型密钥或连接个人日历。
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-Copy-Item .env.example .env
-.\.venv\Scripts\python.exe run.py
+```bash
+python -B -X utf8 harness/demo.py
+python -B -X utf8 harness/demo.py --budget 0
 ```
 
-打开终端打印的地址，默认 `http://127.0.0.1:8000/`。API 文档位于 `/docs`。
+**同一场会议，两种搜索预算。** 论文、面试和出行材料共用一台设备，每项任务都需要用户先确认。原本最晚能等到 14:40 提醒。14:10 收到新会议，用户将在 14:55 至 15:55 无法确认。
 
-| 模式 | 配置与行为 |
+| 可用预算 | 提醒时刻 | 为什么停在这里 |
+| --- | --- | --- |
+| 最多扩展 64 个节点 | **14:25** | 扩展 14 个节点后找到可行排程，并证明再等 5 分钟就无法保住全部目标。 |
+| 不扩展节点 | **14:20** | 初始方案足以支持等到此时。更晚的时间尚未验证，沿用已确认的安全时刻。 |
+
+演示随后强制退出主工作进程。备用进程按新时刻写入一条本地回执。主进程恢复后，旧版计时器到点也不会再次执行。[查看演示源码](harness/demo.py) · [查看排程与枚举对照](harness/experiment_03.md)
+
+<a id="architecture"></a>
+## 一个计划如何生效
+
+下图对应 [持久化控制器](harness/phase1_kernel.py) 的单事项回放。控制器处理日程快照、时钟和取消事件。模型候选校验与部分可见日程询问另有独立实验入口。
+
+```mermaid
+flowchart TD
+    I["事件入库 · 去重与时间顺序检查"] --> T{"事件类型"}
+    T -->|日程变化| P["核对权限、当前版本与已有回执"]
+    P -->|仍允许排程| S["搜索确认顺序与设备执行顺序"]
+    S --> D{"当前排程的证据"}
+    D -->|存在可行方案| W["保留已验证的最晚时刻"]
+    D -->|冲突已证实或当前仍未判明| N["立即请求用户介入"]
+    W --> A["登记两份计时器并检查故障覆盖"]
+    N --> A
+    A --> V["事务内复核前序版本并发布"]
+    T -->|取消| X["撤销活动版本"]
+    T -->|时钟到点| R["接收端核验活动版本、有效期与回执"]
+    V -.-> R
+    X -.-> R
+    R -->|仍有效且未执行| L["写入本地回执"]
+    R -->|旧版、过期或重复| B["拦截动作"]
+```
+
+### 1. 模型候选如何通过校验
+
+[`verify()`](harness/harness.py) 接收工具的校验与修复函数。日程适配器只接受一个完整时间段，逐项核对星期、时长、工作时间、忙碌区间和偏好。模型最多重试一次，修正结果仍需重新校验。无法通过时，程序可以调用规则求解器或放弃交付。每条结果都保留来源。
+
+[日程适配器](harness/calendar_tool.py) · [模型对照实验](harness/calendar_bench.py) · [否定句与多候选反例](harness/test_review.py)
+
+### 2. 提醒最多可以推迟多久
+
+用户确认与设备执行各占一条队列。两条队列可以并行，执行某项任务前必须完成对应确认。搜索器使用束搜索、分支定界、容量动态规划与 Pareto 支配剪枝，估计最坏情形下的最低加权逾期损失。
+
+| 搜索证据 | 决策 |
 | --- | --- |
-| **Demo** | 内置示例与离线角色，无需模型 Key 即可体验规划流程。 |
-| **Live** | 在 `.env` 填写 DeepSeek Key，并按需配置高德/Tavily；使用模型和环境服务前选择相应授权。 |
+| 可行方案的损失上界为零 | 当前时刻可以保住全部任务，尝试更晚的提醒点。 |
+| 损失下界大于零 | 已证明无法全部按期完成，立即提示取舍。 |
+| 上下界还无法判定 | 不把预算耗尽当成无解。保留已验证的较早时刻，若当前也未验证则立即提醒。 |
 
-希望直接查看示例交互，可使用[隔离演示数据](docs/quickstart.md#隔离演示数据)。模型名以账户可用模型为准；真实密钥仅保存在本机 `.env`。
+这里的最坏情形限定为云端中断、处理耗时达到设定上界且本地副本可用。时间按 5 分钟离散。只有下一格已证明不可行，才把一个可行提醒点称为最晚时刻。
 
-详细配置：[快速开始](docs/quickstart.md) · [安卓适配](android/README.md)
+[搜索器](harness/search.py) · [提醒决策](harness/guard.py) · [独立 MILP 求解器](harness/search_oracle.py)
 
-## 源码导航
+### 3. 找到空档后何时可以停止追问
 
-```text
-app/
-├── execution.py     # 继承期限、取消、执行范围与迟到结果隔离
-├── resilience.py    # 依赖分类、有限重试、熔断与并发控制
-├── personal/        # 持续会话、目标、事项、事件图、任务与反馈
-├── multi_agent/     # 健康图、State、角色、上下文、规则与工具循环
-├── integrations/    # 本地 stdio MCP 与地图/天气/搜索适配
-├── backend/         # HTTP 服务、业务版本、历史与长期记忆
-└── mobile/          # 配对、分项数据范围与设备桥接接口
-frontend/mobile/vivid/   # 对话式界面、毛绒伙伴与动态玻璃
-android/                 # Android WebView 与设备能力适配
-scripts/                 # 示例数据初始化
-tests/                   # 输入契约、工具权限与分层故障场景
-evals/                   # 故障注入执行器与公开评测记录
-docs/                    # 架构、记忆、上手及实现范围
+在 Natural Plan 的衍生任务中，隐藏一名参与者的日历。每次只能确认一个具体时段。若用户要求最早，还必须用已有约束和否定答复排除更早候选。下面是[第 806 题的真实题面](harness/benchmark/questions.jsonl)与模拟回答。
+
+| 询问策略 | 第一问 | 第二问 | 第三问 | 已经掌握的证据 |
+| --- | --- | --- | --- | --- |
+| 只按先验日程覆盖排序 | 周一 10:30 可用 | 周四 14:30 可用 | 周二 10:00 可用 | 已找到空档，不能证明最早。 |
+| 按时间顺序询问 | 周一 09:00 忙 | 周一 09:30 忙 | 周一 10:00 可用 | 更早候选都已排除，可以交付周一 10:00。 |
+
+[询问策略及证据判定](harness/probe_bench.py) · [数据切分、消融与置信区间](harness/PROBE_BENCH.md)
+
+<a id="runtime"></a>
+### 4. 改期与重启时如何避免重复执行
+
+两个工作进程各有自己的 SQLite 计时器库。新版本先登记，再由接收端在同一写事务中核对前序版本、撤销状态和历史回执。控制器保存已消费的输入。重启时如果接收端已经记账，控制器可据此恢复进度。
+
+```bash
+python -B -X utf8 harness/phase1_kernel.py demo
+python -B -X utf8 harness/simon_acceptance_demo.py --scenario missing-review
 ```
 
-进一步阅读：[架构设计](docs/architecture.md) · [记忆机制](docs/memory.md) · [功能支持](docs/capabilities.md)
+第一条命令的最终回执只有一条，版本为 2，时刻为第 25 分钟。第二条单独演示动态插单，缺少前置审核时，即使已有本地意向也不会模拟开工。
 
+[版本切换](harness/handoff.py) · [四个控制进程强退点](harness/test_phase1_kernel.py) · [插单与审核](harness/SIMON_ACCEPTANCE_DEMO.md)
+
+<a id="evaluation"></a>
+## 实验结果与复现
+
+| 实验与数据 | 对照结果 | 适用范围 |
+| --- | --- | --- |
+| [排程搜索](harness/results/search_report.md) · 24 个合成留出实例 | 束宽 4、最多扩展 64 个节点，命中最低加权逾期损失 **24/24**。截止时间优先为 **11/24**。 | 每例 6 或 8 个目标。MILP 仅核验该项损失。只有 11 例能全部按期完成。 |
+| [模型与规则](harness/results/calendar_report.md) · Natural Plan 固定抽样 100 题 | DeepSeek Flash 直答 **58**，校验后规则修复 **96**，同题纯规则 **97**。 | 官方脚本按参考时段判分。保留 61 个模型候选，另 39 题由规则重算，主要收益来自模板约束。 |
+| [主动询问](harness/results/probe_bench_summary.json) · 493 道衍生题 | 三问内获得合格证据，时间优先 **410**，时间先验 **419**，场景覆盖 **424**。 | 覆盖相对时间先验提高 1.01 个百分点，95% 自举区间为 −0.61 至 +2.64，优势尚不确定。 |
+| [最早时段消融](harness/PROBE_BENCH.md) · 上述评测中的 96 题 | 忽略最早要求的覆盖策略有 **84** 题找到空档、**24** 题能证明最早。按序询问能证明 **78** 题。 | 三种考虑目标的策略在该子集均按序询问。这里比较的是停止条件与询问顺序。 |
+| [改期中断](harness/results/handoff_switch.csv) · 8 种本地故障组合 | 先切换再登记漏执行 **3 次**，先登记再切换漏执行 **0 次**。 | 两路共享接收端，不能保证外部消息送达。 |
+| [模型到执行的回放](harness/agent_bench.py) · 100 条候选 | 22 个提醒提前，1 例需要立即提示冲突，旧版生效 0 次。 | 候选被假定已获接受，叠加同一份合成周一负载，整批共享一次主进程退出。 |
+
+### 复算结果
+
+```bash
+# 在仓库根目录执行。25 项定向测试和两档演示只需 Python 标准库。
+python -B -X utf8 harness/review.py
+
+# 使用独立的 Python 3.12 环境安装研究依赖，再复算五份输出。
+python -m pip install -r harness/requirements.txt
+python -B -X utf8 harness/review.py --bench
+
+# 进入研究目录后运行完整离线回归。
+cd harness
+python -B -X utf8 -m unittest -q
+```
+
+复算使用随仓库提供的模型响应，不需要 API 密钥。脚本在临时目录中先运行无参考答案的询问和执行回放，再引入标准答案复算模型评分。重新请求模型是单独的可选步骤，会产生费用。
+
+[三分钟核验指南](harness/REVIEW.md) · [公开数据来源](harness/benchmark/NOTICE.md) · [模型参数和失分样例](harness/BENCHMARK.md) · [全部实验入口](harness/README.md)
+
+<a id="preview"></a>
+## 应用案例 · 个人健康规划
+
+早期 Simon 应用把运动、饮食与作息交给不同的 LangGraph 角色。日程变化后，只重排受影响的事项。MCP 提供地点、路线与天气证据，已确认的反馈进入可追溯的场景 Wiki。下图使用离线合成数据。
+
+<p align="center">
+  <img src="docs/assets/today-demo.jpg" width="26%" alt="今天的日程与变更候选" />
+  <img src="docs/assets/chat-demo.jpg" width="26%" alt="对话确认散步改期" />
+  <img src="docs/assets/week-demo.jpg" width="26%" alt="活动与睡眠反馈" />
+</p>
+
+<a id="memory"></a>
 <a id="scope"></a>
-## 功能支持
 
-| 范围 | 当前状态 |
-| --- | --- |
-| 健康规划 | 多角色协作、澄清、局部更新、检查点与人工确认 |
-| 日程变化 | 事件解析、冲突分析、候选调整、分项授权与执行反馈 |
-| 地图与天气 | 高德 POI / 餐馆 / 步行路线；Open-Meteo 主天气源与高德回退 |
-| 个人记忆 | 偏好生命周期、原文存档、按需补查、Dreaming 与按角色加载的场景 Wiki |
-| 运行时保障 | 分层期限、有限重试、备用源、熔断、领域隔离、取消与执行代次保护 |
-| 工程验证 | 126 项离线回归、153 次历史故障断言、48 项长历史配对案例 |
-| Web | 对话、日程、记录、权限和提醒收件箱 |
-| Android（实验性） | WebView、单次定位、日历、筛选通知与计步适配；真机兼容性待验证 |
-| 提醒 | 持久收件箱、前台接收与回执；后台推送和精确闹钟待接入 |
-| 运行环境 | 本地单用户、单进程，Python 3.13 |
+[应用源码与启动方式](app/README.md) · [多智能体设计](docs/architecture.md) · [长期记忆](docs/dreaming.md) · [历史应用评测](evals/README.md) · [Android 接入](android/README.md)
 
-适用于一般成年人的日常健康管理。能量消耗为 MET 情景估算；支持范围见[功能文档](docs/capabilities.md)。
+## 当前边界与许可
 
-## 致谢与授权
+研究控制器在单机上处理一个提醒事项和一组共享资源的目标。追问、插单、恢复分别有可运行实验。尚未评估真实用户的多日完成率、响应疲劳或手机后台送达。健康应用与研究实验使用独立的依赖和评测口径。
 
-依赖 LangGraph、FastAPI、SQLite、Vue 与 MCP SDK；动态玻璃使用 [ashi-liquid-glass](https://github.com/the-Ashkanian/ashi-liquid-glass)。界面设计参考 [Taste Skill](https://github.com/Leonxlnx/taste-skill) 与 [Interface Design](https://github.com/Dammyjay93/interface-design)。
-
-项目代码许可证见 [LICENSE](LICENSE)；第三方资源保留原有授权，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+项目代码采用 [MIT 许可](LICENSE)。Natural Plan 题面按 CC BY 4.0 改编，官方评分脚本沿用 Apache 2.0。完整归属见 [第三方声明](THIRD_PARTY_NOTICES.md)。

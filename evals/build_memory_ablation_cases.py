@@ -140,17 +140,29 @@ def main():
                            'Single stochastic run; no statistical or real-user health claims.'],
                 'files': {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in TARGET.glob('*.json')}}
     write(TARGET / 'manifest.json', protocol)
-    (TARGET / 'README.md').write_text('''# 三组记忆表示探索集 v1
+    (TARGET / 'README.md').write_text('''# Simon · 记忆表示消融集 v1
 
-四位新虚构用户，40次历史经历、四次偏好修订及新反馈、20项新任务。五类场景各四项：分散证据、条件复用、证据不足、修订失效、当前要求覆盖历史。
+[项目首页](../../../README.md) · [健康应用评测](../../../evals/README.md) · [逐项任务与允许答案](TASKS.md)
 
-任务与评分标签在Live前冻结；旧personal_memory_v2未用于本轮成绩。允许多个合理场地/时长，标签只给评分器。由同一开发过程构造，称预冻结合成探索集，不宣称外部独立盲标。
+**要检验的问题**　相同的历史、工具权限和模型预算下，派生记忆的组织方式如何影响选择与时间约束？
 
-每用户第一版本供三个任务复用，中途确认偏好修订及新增反馈后，第二版本供两个任务复用。修订后的信息不进入第一阶段。
+| 组别 | 提供给智能体的内容 |
+| --- | --- |
+| A | 原始历史与动态补查 |
+| B | A 加按时间倒序提取的可追溯摘录 |
+| C | A 加场景 Wiki 的主题页面 |
 
-A原始历史与动态补查；B额外提供逆时间线的可追溯摘录；C额外提供生产Wiki主题页面。B不是自由生成的LLM摘要，此设计控制压缩引入的幻觉。B/C额外记忆最多3500 UTF-8字节；不是精确Tokenizer等长。三组相同模型、工具白名单、角色预算、每任务请求上限和环境夹具。派生资料统一内联，不另给C独有工具。
+B 与 C 各最多添加 3,500 个 UTF-8 字节，派生内容统一内联。字节上限相同不代表 Token 数完全相同。三组使用同一模型、工具白名单、角色预算、每任务请求上限和环境。
 
-诊断任务屏蔽预先指定页面，保留原始历史工具，单独报告。审计字段用于检查来源与结构化决定；全文事实正确性仍需人工审阅，不以引用次数或自评代替效果。
+## 时间与评分
+
+[4 位虚构用户](personas.json)共有 40 次历史经历和 [4 次更新](updates.json)。每位用户先做 3 项任务，再确认修订与新反馈，之后做 2 项任务。后续信息不可提前使用。
+
+[20 项任务](tasks.json)覆盖分散证据、条件复用、证据不足、修订失效和当前要求优先，每类 4 项。[评分标签](labels.json)仅提供给评分器，允许多个合理的场地或时长。[页面屏蔽诊断](diagnostics.json)保留原始历史工具，另行统计。
+
+[冻结清单](manifest.json) · [运行脚本](../../../evals/run_memory_ablation.py) · [数据核对](../../../evals/check_memory_ablation.py)
+
+这是同一开发过程构建的合成探索集。任务与标签在模型运行前冻结，未复用旧八题的成绩。出处检查只能验证可追溯性，自由文本仍需人工审阅。
 ''', encoding='utf-8')
     print(json.dumps({'path': str(TARGET), 'tasks': len(tasks)}, ensure_ascii=False))
 

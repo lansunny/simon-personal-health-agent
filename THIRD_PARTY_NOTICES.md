@@ -4,6 +4,7 @@
 
 | 资源 | 使用方式 | 授权与来源 |
 | --- | --- | --- |
+| Natural Plan · Calendar Scheduling | 将公开日程题拆为题面与参考答案，保留官方评分脚本，另构建部分可见的衍生任务 | [Google DeepMind](https://github.com/google-deepmind/natural-plan) · [数据 CC BY 4.0 与改动说明](harness/benchmark/NOTICE.md) · [评分脚本 Apache 2.0](harness/benchmark/LICENSE) |
 | Vue | 本地提供的Vue运行时 | [随附MIT许可证](frontend/VUE-LICENSE.txt)、[Vue](https://github.com/vuejs/core) |
 | ashi-liquid-glass | 修改后用于网页的LITE玻璃效果 | [随附MIT许可证](frontend/mobile/vivid/ASHI-LICENSE.txt)、[原项目](https://github.com/the-Ashkanian/ashi-liquid-glass) |
 | Gradle Wrapper | 安卓源码构建入口 | [随附许可证](android/gradle/wrapper/GRADLE-LICENSE.txt)、[Gradle](https://github.com/gradle/gradle) |

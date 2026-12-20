@@ -1,0 +1,1387 @@
+﻿variant,case,fault,receipt,upper,backup,limit,safe,sent,final,reason,delivered,approved,backup_end,calls,unnecessary,reaction,cost,after_safe,failed
+H1 Top-K,面试作品集导出,nominal,10,0,fast,155,155,,,,0,0,,1,0,0,1.0,0,0
+H1 Top-K,面试作品集导出,nominal,10,1,fast,155,155,,,,0,0,,1,0,0,1.0,0,0
+H1 Top-K,面试作品集导出,nominal,35,0,fast,155,155,,,,0,0,,1,0,0,1.0,0,0
+H1 Top-K,面试作品集导出,nominal,35,1,fast,155,155,,,,0,0,,1,0,0,1.0,0,0
+H1 Top-K,面试作品集导出,nominal,60,0,fast,155,155,,,,0,0,,2,0,0,2.0,0,0
+H1 Top-K,面试作品集导出,nominal,60,1,fast,155,155,,,,0,0,,2,0,0,2.0,0,0
+H1 Top-K,面试作品集导出,nominal,75,0,fast,155,155,,,,0,0,,2,0,0,2.0,0,0
+H1 Top-K,面试作品集导出,nominal,75,1,fast,155,155,,,,0,0,,2,0,0,2.0,0,0
+H1 Top-K,面试作品集导出,nominal,100,0,fast,155,155,,,,0,0,,3,0,0,3.0,0,0
+H1 Top-K,面试作品集导出,nominal,100,1,fast,155,155,,,,0,0,,3,0,0,3.0,0,0
+H1 Top-K,面试作品集导出,nominal,135,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+H1 Top-K,面试作品集导出,nominal,135,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+H1 Top-K,面试作品集导出,nominal,1000000,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+H1 Top-K,面试作品集导出,nominal,1000000,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+H1 Top-K,面试作品集导出,slow,10,0,fast,155,155,55,,confirmed_failure,1,1,98,1,0,45,4.6,0,0
+H1 Top-K,面试作品集导出,slow,10,1,fast,155,155,55,,confirmed_failure,1,1,130,1,0,45,4.6,0,0
+H1 Top-K,面试作品集导出,slow,35,0,fast,155,155,55,,confirmed_failure,1,1,98,1,0,20,2.6,0,0
+H1 Top-K,面试作品集导出,slow,35,1,fast,155,155,55,,confirmed_failure,1,1,130,1,0,20,2.6,0,0
+H1 Top-K,面试作品集导出,slow,60,0,fast,155,155,100,,confirmed_failure,1,1,143,2,0,40,5.2,0,0
+H1 Top-K,面试作品集导出,slow,60,1,fast,155,155,100,,confirmed_failure,1,1,175,2,0,40,5.2,0,0
+H1 Top-K,面试作品集导出,slow,75,0,fast,155,155,100,,confirmed_failure,1,1,143,2,0,25,4.0,0,0
+H1 Top-K,面试作品集导出,slow,75,1,fast,155,155,100,,confirmed_failure,1,1,175,2,0,25,4.0,0,0
+H1 Top-K,面试作品集导出,slow,100,0,fast,155,155,135,,confirmed_failure,1,1,178,3,0,35,5.8,0,0
+H1 Top-K,面试作品集导出,slow,100,1,fast,155,155,135,,confirmed_failure,1,1,210,3,0,35,5.8,0,0
+H1 Top-K,面试作品集导出,slow,135,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,20,4.6,0,0
+H1 Top-K,面试作品集导出,slow,135,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,20,4.6,0,0
+H1 Top-K,面试作品集导出,slow,1000000,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,0,3.0,0,0
+H1 Top-K,面试作品集导出,slow,1000000,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+H1 Top-K,面试作品集导出,shared_outage,10,0,fast,155,155,55,,confirmed_failure,1,1,98,1,0,45,4.6,0,1
+H1 Top-K,面试作品集导出,shared_outage,10,1,fast,155,155,55,,confirmed_failure,1,1,130,1,0,45,4.6,0,1
+H1 Top-K,面试作品集导出,shared_outage,35,0,fast,155,155,55,,confirmed_failure,1,1,98,1,0,20,2.6,0,1
+H1 Top-K,面试作品集导出,shared_outage,35,1,fast,155,155,55,,confirmed_failure,1,1,130,1,0,20,2.6,0,1
+H1 Top-K,面试作品集导出,shared_outage,60,0,fast,155,155,100,,confirmed_failure,1,1,143,2,0,40,5.2,0,1
+H1 Top-K,面试作品集导出,shared_outage,60,1,fast,155,155,100,,confirmed_failure,1,1,175,2,0,40,5.2,0,1
+H1 Top-K,面试作品集导出,shared_outage,75,0,fast,155,155,100,,confirmed_failure,1,1,143,2,0,25,4.0,0,1
+H1 Top-K,面试作品集导出,shared_outage,75,1,fast,155,155,100,,confirmed_failure,1,1,175,2,0,25,4.0,0,1
+H1 Top-K,面试作品集导出,shared_outage,100,0,fast,155,155,135,,confirmed_failure,1,1,178,3,0,35,5.8,0,1
+H1 Top-K,面试作品集导出,shared_outage,100,1,fast,155,155,135,,confirmed_failure,1,1,210,3,0,35,5.8,0,1
+H1 Top-K,面试作品集导出,shared_outage,135,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,20,4.6,0,1
+H1 Top-K,面试作品集导出,shared_outage,135,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,20,4.6,0,1
+H1 Top-K,面试作品集导出,shared_outage,1000000,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,0,3.0,0,1
+H1 Top-K,面试作品集导出,shared_outage,1000000,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,1
+H1 Top-K,论文实验汇报,nominal,10,0,fast,155,155,,,,0,0,,1,0,0,1.0,0,0
+H1 Top-K,论文实验汇报,nominal,10,1,fast,155,155,,,,0,0,,1,0,0,1.0,0,0
+H1 Top-K,论文实验汇报,nominal,35,0,fast,155,155,,,,0,0,,1,0,0,1.0,0,0
+H1 Top-K,论文实验汇报,nominal,35,1,fast,155,155,,,,0,0,,1,0,0,1.0,0,0
+H1 Top-K,论文实验汇报,nominal,60,0,fast,155,155,,,,0,0,,2,0,0,2.0,0,0
+H1 Top-K,论文实验汇报,nominal,60,1,fast,155,155,,,,0,0,,2,0,0,2.0,0,0
+H1 Top-K,论文实验汇报,nominal,75,0,fast,155,155,,,,0,0,,2,0,0,2.0,0,0
+H1 Top-K,论文实验汇报,nominal,75,1,fast,155,155,,,,0,0,,2,0,0,2.0,0,0
+H1 Top-K,论文实验汇报,nominal,100,0,fast,155,155,,,,0,0,,3,0,0,3.0,0,0
+H1 Top-K,论文实验汇报,nominal,100,1,fast,155,155,,,,0,0,,3,0,0,3.0,0,0
+H1 Top-K,论文实验汇报,nominal,135,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+H1 Top-K,论文实验汇报,nominal,135,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+H1 Top-K,论文实验汇报,nominal,1000000,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+H1 Top-K,论文实验汇报,nominal,1000000,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+H1 Top-K,论文实验汇报,slow,10,0,fast,155,155,55,,confirmed_failure,1,1,98,1,0,45,4.6,0,0
+H1 Top-K,论文实验汇报,slow,10,1,fast,155,155,55,,confirmed_failure,1,1,130,1,0,45,4.6,0,0
+H1 Top-K,论文实验汇报,slow,35,0,fast,155,155,55,,confirmed_failure,1,1,98,1,0,20,2.6,0,0
+H1 Top-K,论文实验汇报,slow,35,1,fast,155,155,55,,confirmed_failure,1,1,130,1,0,20,2.6,0,0
+H1 Top-K,论文实验汇报,slow,60,0,fast,155,155,100,,confirmed_failure,1,1,188,2,0,40,5.2,0,0
+H1 Top-K,论文实验汇报,slow,60,1,fast,155,155,100,,confirmed_failure,1,1,215,2,0,40,5.2,0,0
+H1 Top-K,论文实验汇报,slow,75,0,fast,155,155,100,,confirmed_failure,1,1,188,2,0,25,4.0,0,0
+H1 Top-K,论文实验汇报,slow,75,1,fast,155,155,100,,confirmed_failure,1,1,215,2,0,25,4.0,0,0
+H1 Top-K,论文实验汇报,slow,100,0,fast,155,155,135,,confirmed_failure,1,1,188,3,0,35,5.8,0,0
+H1 Top-K,论文实验汇报,slow,100,1,fast,155,155,135,,confirmed_failure,1,1,215,3,0,35,5.8,0,0
+H1 Top-K,论文实验汇报,slow,135,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,20,4.6,0,0
+H1 Top-K,论文实验汇报,slow,135,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,20,4.6,0,0
+H1 Top-K,论文实验汇报,slow,1000000,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,0,3.0,0,0
+H1 Top-K,论文实验汇报,slow,1000000,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+H1 Top-K,论文实验汇报,shared_outage,10,0,fast,155,155,55,,confirmed_failure,1,1,98,1,0,45,4.6,0,1
+H1 Top-K,论文实验汇报,shared_outage,10,1,fast,155,155,55,,confirmed_failure,1,1,130,1,0,45,4.6,0,1
+H1 Top-K,论文实验汇报,shared_outage,35,0,fast,155,155,55,,confirmed_failure,1,1,98,1,0,20,2.6,0,1
+H1 Top-K,论文实验汇报,shared_outage,35,1,fast,155,155,55,,confirmed_failure,1,1,130,1,0,20,2.6,0,1
+H1 Top-K,论文实验汇报,shared_outage,60,0,fast,155,155,100,,confirmed_failure,1,1,188,2,0,40,5.2,0,1
+H1 Top-K,论文实验汇报,shared_outage,60,1,fast,155,155,100,,confirmed_failure,1,1,215,2,0,40,5.2,0,1
+H1 Top-K,论文实验汇报,shared_outage,75,0,fast,155,155,100,,confirmed_failure,1,1,188,2,0,25,4.0,0,1
+H1 Top-K,论文实验汇报,shared_outage,75,1,fast,155,155,100,,confirmed_failure,1,1,215,2,0,25,4.0,0,1
+H1 Top-K,论文实验汇报,shared_outage,100,0,fast,155,155,135,,confirmed_failure,1,1,188,3,0,35,5.8,0,1
+H1 Top-K,论文实验汇报,shared_outage,100,1,fast,155,155,135,,confirmed_failure,1,1,215,3,0,35,5.8,0,1
+H1 Top-K,论文实验汇报,shared_outage,135,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,20,4.6,0,1
+H1 Top-K,论文实验汇报,shared_outage,135,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,20,4.6,0,1
+H1 Top-K,论文实验汇报,shared_outage,1000000,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,0,3.0,0,1
+H1 Top-K,论文实验汇报,shared_outage,1000000,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,1
+H1 Top-K,出行材料准备,nominal,10,0,fast,140,140,,,,0,0,,1,0,0,1.0,0,0
+H1 Top-K,出行材料准备,nominal,10,1,fast,140,140,,,,0,0,,1,0,0,1.0,0,0
+H1 Top-K,出行材料准备,nominal,35,0,fast,140,140,,,,0,0,,1,0,0,1.0,0,0
+H1 Top-K,出行材料准备,nominal,35,1,fast,140,140,,,,0,0,,1,0,0,1.0,0,0
+H1 Top-K,出行材料准备,nominal,60,0,fast,140,140,,,,0,0,,2,0,0,2.0,0,0
+H1 Top-K,出行材料准备,nominal,60,1,fast,140,140,,,,0,0,,2,0,0,2.0,0,0
+H1 Top-K,出行材料准备,nominal,75,0,fast,140,140,,,,0,0,,2,0,0,2.0,0,0
+H1 Top-K,出行材料准备,nominal,75,1,fast,140,140,,,,0,0,,2,0,0,2.0,0,0
+H1 Top-K,出行材料准备,nominal,100,0,fast,140,140,,,,0,0,,3,0,0,3.0,0,0
+H1 Top-K,出行材料准备,nominal,100,1,fast,140,140,,,,0,0,,3,0,0,3.0,0,0
+H1 Top-K,出行材料准备,nominal,135,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,1,0,11.0,0,0
+H1 Top-K,出行材料准备,nominal,135,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,1,0,11.0,0,0
+H1 Top-K,出行材料准备,nominal,1000000,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,1,0,11.0,0,0
+H1 Top-K,出行材料准备,nominal,1000000,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,1,0,11.0,0,0
+H1 Top-K,出行材料准备,slow,10,0,fast,140,140,55,,confirmed_failure,1,1,98,1,0,45,4.6,0,0
+H1 Top-K,出行材料准备,slow,10,1,fast,140,140,55,,confirmed_failure,1,1,165,1,0,45,4.6,0,0
+H1 Top-K,出行材料准备,slow,35,0,fast,140,140,55,,confirmed_failure,1,1,98,1,0,20,2.6,0,0
+H1 Top-K,出行材料准备,slow,35,1,fast,140,140,55,,confirmed_failure,1,1,165,1,0,20,2.6,0,0
+H1 Top-K,出行材料准备,slow,60,0,fast,140,140,100,,confirmed_failure,1,1,143,2,0,40,5.2,0,0
+H1 Top-K,出行材料准备,slow,60,1,fast,140,140,100,,confirmed_failure,1,1,175,2,0,40,5.2,0,0
+H1 Top-K,出行材料准备,slow,75,0,fast,140,140,100,,confirmed_failure,1,1,143,2,0,25,4.0,0,0
+H1 Top-K,出行材料准备,slow,75,1,fast,140,140,100,,confirmed_failure,1,1,175,2,0,25,4.0,0,0
+H1 Top-K,出行材料准备,slow,100,0,fast,140,140,135,,confirmed_failure,1,1,178,3,0,35,5.8,0,0
+H1 Top-K,出行材料准备,slow,100,1,fast,140,140,135,,confirmed_failure,1,1,210,3,0,35,5.8,0,0
+H1 Top-K,出行材料准备,slow,135,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,5,3.4,0,0
+H1 Top-K,出行材料准备,slow,135,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,5,3.4,0,0
+H1 Top-K,出行材料准备,slow,1000000,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,0,3.0,0,0
+H1 Top-K,出行材料准备,slow,1000000,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,0,3.0,0,0
+H1 Top-K,出行材料准备,shared_outage,10,0,fast,140,140,55,,confirmed_failure,1,1,98,1,0,45,4.6,0,1
+H1 Top-K,出行材料准备,shared_outage,10,1,fast,140,140,55,,confirmed_failure,1,1,165,1,0,45,4.6,0,1
+H1 Top-K,出行材料准备,shared_outage,35,0,fast,140,140,55,,confirmed_failure,1,1,98,1,0,20,2.6,0,1
+H1 Top-K,出行材料准备,shared_outage,35,1,fast,140,140,55,,confirmed_failure,1,1,165,1,0,20,2.6,0,1
+H1 Top-K,出行材料准备,shared_outage,60,0,fast,140,140,100,,confirmed_failure,1,1,143,2,0,40,5.2,0,1
+H1 Top-K,出行材料准备,shared_outage,60,1,fast,140,140,100,,confirmed_failure,1,1,175,2,0,40,5.2,0,1
+H1 Top-K,出行材料准备,shared_outage,75,0,fast,140,140,100,,confirmed_failure,1,1,143,2,0,25,4.0,0,1
+H1 Top-K,出行材料准备,shared_outage,75,1,fast,140,140,100,,confirmed_failure,1,1,175,2,0,25,4.0,0,1
+H1 Top-K,出行材料准备,shared_outage,100,0,fast,140,140,135,,confirmed_failure,1,1,178,3,0,35,5.8,0,1
+H1 Top-K,出行材料准备,shared_outage,100,1,fast,140,140,135,,confirmed_failure,1,1,210,3,0,35,5.8,0,1
+H1 Top-K,出行材料准备,shared_outage,135,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,5,3.4,0,1
+H1 Top-K,出行材料准备,shared_outage,135,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,5,3.4,0,1
+H1 Top-K,出行材料准备,shared_outage,1000000,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,0,3.0,0,1
+H1 Top-K,出行材料准备,shared_outage,1000000,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,0,3.0,0,1
+H2 等间隔,面试作品集导出,nominal,10,0,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+H2 等间隔,面试作品集导出,nominal,10,1,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+H2 等间隔,面试作品集导出,nominal,35,0,local,100,100,,,,0,0,,2,0,0,2.0,0,0
+H2 等间隔,面试作品集导出,nominal,35,1,local,100,100,,,,0,0,,2,0,0,2.0,0,0
+H2 等间隔,面试作品集导出,nominal,60,0,local,100,100,,,,0,0,,2,0,0,2.0,0,0
+H2 等间隔,面试作品集导出,nominal,60,1,local,100,100,,,,0,0,,2,0,0,2.0,0,0
+H2 等间隔,面试作品集导出,nominal,75,0,local,100,100,,,,0,0,,3,0,0,3.0,0,0
+H2 等间隔,面试作品集导出,nominal,75,1,local,100,100,,,,0,0,,3,0,0,3.0,0,0
+H2 等间隔,面试作品集导出,nominal,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,1,0,11.0,0,0
+H2 等间隔,面试作品集导出,nominal,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+H2 等间隔,面试作品集导出,nominal,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,1,0,11.0,0,0
+H2 等间隔,面试作品集导出,nominal,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+H2 等间隔,面试作品集导出,nominal,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,1,0,11.0,0,0
+H2 等间隔,面试作品集导出,nominal,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+H2 等间隔,面试作品集导出,slow,10,0,local,100,100,35,,confirmed_failure,1,1,115,1,0,25,3.0,0,0
+H2 等间隔,面试作品集导出,slow,10,1,local,100,100,35,,confirmed_failure,1,1,165,1,0,25,3.0,0,0
+H2 等间隔,面试作品集导出,slow,35,0,local,100,100,65,,confirmed_failure,1,1,145,2,0,30,4.4,0,0
+H2 等间隔,面试作品集导出,slow,35,1,local,100,100,65,,confirmed_failure,1,1,195,2,0,30,4.4,0,0
+H2 等间隔,面试作品集导出,slow,60,0,local,100,100,65,,confirmed_failure,1,1,145,2,0,5,2.4,0,0
+H2 等间隔,面试作品集导出,slow,60,1,local,100,100,65,,confirmed_failure,1,1,195,2,0,5,2.4,0,0
+H2 等间隔,面试作品集导出,slow,75,0,local,100,100,100,100,confirmed_failure,1,1,180,3,0,25,5.0,0,0
+H2 等间隔,面试作品集导出,slow,75,1,local,100,100,100,100,confirmed_failure,1,1,230,3,0,25,5.0,0,0
+H2 等间隔,面试作品集导出,slow,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,0,3.0,0,0
+H2 等间隔,面试作品集导出,slow,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+H2 等间隔,面试作品集导出,slow,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,0,3.0,0,0
+H2 等间隔,面试作品集导出,slow,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+H2 等间隔,面试作品集导出,slow,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,0,3.0,0,0
+H2 等间隔,面试作品集导出,slow,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+H2 等间隔,面试作品集导出,shared_outage,10,0,local,100,100,35,,confirmed_failure,1,1,115,1,0,25,3.0,0,0
+H2 等间隔,面试作品集导出,shared_outage,10,1,local,100,100,35,,confirmed_failure,1,1,165,1,0,25,3.0,0,0
+H2 等间隔,面试作品集导出,shared_outage,35,0,local,100,100,65,,confirmed_failure,1,1,145,2,0,30,4.4,0,0
+H2 等间隔,面试作品集导出,shared_outage,35,1,local,100,100,65,,confirmed_failure,1,1,195,2,0,30,4.4,0,0
+H2 等间隔,面试作品集导出,shared_outage,60,0,local,100,100,65,,confirmed_failure,1,1,145,2,0,5,2.4,0,0
+H2 等间隔,面试作品集导出,shared_outage,60,1,local,100,100,65,,confirmed_failure,1,1,195,2,0,5,2.4,0,0
+H2 等间隔,面试作品集导出,shared_outage,75,0,local,100,100,100,100,confirmed_failure,1,1,180,3,0,25,5.0,0,0
+H2 等间隔,面试作品集导出,shared_outage,75,1,local,100,100,100,100,confirmed_failure,1,1,230,3,0,25,5.0,0,0
+H2 等间隔,面试作品集导出,shared_outage,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,0,3.0,0,0
+H2 等间隔,面试作品集导出,shared_outage,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+H2 等间隔,面试作品集导出,shared_outage,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,0,3.0,0,0
+H2 等间隔,面试作品集导出,shared_outage,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+H2 等间隔,面试作品集导出,shared_outage,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,0,3.0,0,0
+H2 等间隔,面试作品集导出,shared_outage,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,nominal,10,0,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+H2 等间隔,论文实验汇报,nominal,10,1,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+H2 等间隔,论文实验汇报,nominal,35,0,local,70,70,,,,0,0,,2,0,0,2.0,0,0
+H2 等间隔,论文实验汇报,nominal,35,1,local,70,70,,,,0,0,,2,0,0,2.0,0,0
+H2 等间隔,论文实验汇报,nominal,60,0,local,70,70,,,,0,0,,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,nominal,60,1,local,70,70,,,,0,0,,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,nominal,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,1,0,11.0,0,0
+H2 等间隔,论文实验汇报,nominal,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+H2 等间隔,论文实验汇报,nominal,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,1,0,11.0,0,0
+H2 等间隔,论文实验汇报,nominal,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+H2 等间隔,论文实验汇报,nominal,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,1,0,11.0,0,0
+H2 等间隔,论文实验汇报,nominal,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+H2 等间隔,论文实验汇报,nominal,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,1,0,11.0,0,0
+H2 等间隔,论文实验汇报,nominal,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+H2 等间隔,论文实验汇报,slow,10,0,local,70,70,25,,confirmed_failure,1,1,105,1,0,15,2.2,0,0
+H2 等间隔,论文实验汇报,slow,10,1,local,70,70,25,,confirmed_failure,1,1,155,1,0,15,2.2,0,0
+H2 等间隔,论文实验汇报,slow,35,0,local,70,70,45,,confirmed_failure,1,1,125,2,0,10,2.8,0,0
+H2 等间隔,论文实验汇报,slow,35,1,local,70,70,45,,confirmed_failure,1,1,175,2,0,10,2.8,0,0
+H2 等间隔,论文实验汇报,slow,60,0,local,70,70,70,70,confirmed_failure,1,1,150,3,0,10,3.8,0,0
+H2 等间隔,论文实验汇报,slow,60,1,local,70,70,70,70,confirmed_failure,1,1,200,3,0,10,3.8,0,0
+H2 等间隔,论文实验汇报,slow,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,slow,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,slow,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,slow,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,slow,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,slow,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,slow,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,slow,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,shared_outage,10,0,local,70,70,25,,confirmed_failure,1,1,105,1,0,15,2.2,0,0
+H2 等间隔,论文实验汇报,shared_outage,10,1,local,70,70,25,,confirmed_failure,1,1,155,1,0,15,2.2,0,0
+H2 等间隔,论文实验汇报,shared_outage,35,0,local,70,70,45,,confirmed_failure,1,1,125,2,0,10,2.8,0,0
+H2 等间隔,论文实验汇报,shared_outage,35,1,local,70,70,45,,confirmed_failure,1,1,175,2,0,10,2.8,0,0
+H2 等间隔,论文实验汇报,shared_outage,60,0,local,70,70,70,70,confirmed_failure,1,1,150,3,0,10,3.8,0,0
+H2 等间隔,论文实验汇报,shared_outage,60,1,local,70,70,70,70,confirmed_failure,1,1,200,3,0,10,3.8,0,0
+H2 等间隔,论文实验汇报,shared_outage,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,shared_outage,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,shared_outage,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,shared_outage,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,shared_outage,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,shared_outage,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,shared_outage,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+H2 等间隔,论文实验汇报,shared_outage,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,nominal,10,0,local,40,40,,,,0,0,,1,0,0,1.0,0,0
+H2 等间隔,出行材料准备,nominal,10,1,local,40,40,,,,0,0,,1,0,0,1.0,0,0
+H2 等间隔,出行材料准备,nominal,35,0,local,40,40,,,,0,0,,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,nominal,35,1,local,40,40,,,,0,0,,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,nominal,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,1,0,11.0,0,0
+H2 等间隔,出行材料准备,nominal,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,1,0,11.0,0,0
+H2 等间隔,出行材料准备,nominal,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,1,0,11.0,0,0
+H2 等间隔,出行材料准备,nominal,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,1,0,11.0,0,0
+H2 等间隔,出行材料准备,nominal,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,1,0,11.0,0,0
+H2 等间隔,出行材料准备,nominal,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,1,0,11.0,0,0
+H2 等间隔,出行材料准备,nominal,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,1,0,11.0,0,0
+H2 等间隔,出行材料准备,nominal,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,1,0,11.0,0,0
+H2 等间隔,出行材料准备,nominal,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,1,0,11.0,0,0
+H2 等间隔,出行材料准备,nominal,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,1,0,11.0,0,0
+H2 等间隔,出行材料准备,slow,10,0,local,40,40,15,,confirmed_failure,1,1,105,1,0,5,1.4,0,0
+H2 等间隔,出行材料准备,slow,10,1,local,40,40,15,,confirmed_failure,1,1,160,1,0,5,1.4,0,0
+H2 等间隔,出行材料准备,slow,35,0,local,40,40,40,40,confirmed_failure,1,1,130,3,0,5,3.4,0,0
+H2 等间隔,出行材料准备,slow,35,1,local,40,40,40,40,confirmed_failure,1,1,185,3,0,5,3.4,0,0
+H2 等间隔,出行材料准备,slow,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,slow,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,slow,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,slow,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,slow,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,slow,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,slow,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,slow,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,slow,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,slow,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,shared_outage,10,0,local,40,40,15,,confirmed_failure,1,1,105,1,0,5,1.4,0,0
+H2 等间隔,出行材料准备,shared_outage,10,1,local,40,40,15,,confirmed_failure,1,1,160,1,0,5,1.4,0,0
+H2 等间隔,出行材料准备,shared_outage,35,0,local,40,40,40,40,confirmed_failure,1,1,130,3,0,5,3.4,0,0
+H2 等间隔,出行材料准备,shared_outage,35,1,local,40,40,40,40,confirmed_failure,1,1,185,3,0,5,3.4,0,0
+H2 等间隔,出行材料准备,shared_outage,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,shared_outage,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,shared_outage,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,shared_outage,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,shared_outage,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,shared_outage,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,shared_outage,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,shared_outage,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,shared_outage,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+H2 等间隔,出行材料准备,shared_outage,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+H2 只查一次,面试作品集导出,nominal,10,0,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,nominal,10,1,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,nominal,35,0,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,nominal,35,1,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,nominal,60,0,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,nominal,60,1,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,nominal,75,0,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,nominal,75,1,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,nominal,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,1,1,0,9.0,0,0
+H2 只查一次,面试作品集导出,nominal,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,1,1,0,9.0,0,0
+H2 只查一次,面试作品集导出,nominal,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,1,1,0,9.0,0,0
+H2 只查一次,面试作品集导出,nominal,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,1,1,0,9.0,0,0
+H2 只查一次,面试作品集导出,nominal,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,1,1,0,9.0,0,0
+H2 只查一次,面试作品集导出,nominal,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,1,1,0,9.0,0,0
+H2 只查一次,面试作品集导出,slow,10,0,local,100,100,100,100,confirmed_failure,1,1,180,1,0,90,8.2,0,0
+H2 只查一次,面试作品集导出,slow,10,1,local,100,100,100,100,confirmed_failure,1,1,230,1,0,90,8.2,0,0
+H2 只查一次,面试作品集导出,slow,35,0,local,100,100,100,100,confirmed_failure,1,1,180,1,0,65,6.2,0,0
+H2 只查一次,面试作品集导出,slow,35,1,local,100,100,100,100,confirmed_failure,1,1,230,1,0,65,6.2,0,0
+H2 只查一次,面试作品集导出,slow,60,0,local,100,100,100,100,confirmed_failure,1,1,180,1,0,40,4.2,0,0
+H2 只查一次,面试作品集导出,slow,60,1,local,100,100,100,100,confirmed_failure,1,1,230,1,0,40,4.2,0,0
+H2 只查一次,面试作品集导出,slow,75,0,local,100,100,100,100,confirmed_failure,1,1,180,1,0,25,3.0,0,0
+H2 只查一次,面试作品集导出,slow,75,1,local,100,100,100,100,confirmed_failure,1,1,230,1,0,25,3.0,0,0
+H2 只查一次,面试作品集导出,slow,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,slow,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,slow,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,slow,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,slow,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,slow,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,shared_outage,10,0,local,100,100,100,100,confirmed_failure,1,1,180,1,0,90,8.2,0,0
+H2 只查一次,面试作品集导出,shared_outage,10,1,local,100,100,100,100,confirmed_failure,1,1,230,1,0,90,8.2,0,0
+H2 只查一次,面试作品集导出,shared_outage,35,0,local,100,100,100,100,confirmed_failure,1,1,180,1,0,65,6.2,0,0
+H2 只查一次,面试作品集导出,shared_outage,35,1,local,100,100,100,100,confirmed_failure,1,1,230,1,0,65,6.2,0,0
+H2 只查一次,面试作品集导出,shared_outage,60,0,local,100,100,100,100,confirmed_failure,1,1,180,1,0,40,4.2,0,0
+H2 只查一次,面试作品集导出,shared_outage,60,1,local,100,100,100,100,confirmed_failure,1,1,230,1,0,40,4.2,0,0
+H2 只查一次,面试作品集导出,shared_outage,75,0,local,100,100,100,100,confirmed_failure,1,1,180,1,0,25,3.0,0,0
+H2 只查一次,面试作品集导出,shared_outage,75,1,local,100,100,100,100,confirmed_failure,1,1,230,1,0,25,3.0,0,0
+H2 只查一次,面试作品集导出,shared_outage,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,shared_outage,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,shared_outage,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,shared_outage,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,shared_outage,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,1,0,0,1.0,0,0
+H2 只查一次,面试作品集导出,shared_outage,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,nominal,10,0,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,nominal,10,1,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,nominal,35,0,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,nominal,35,1,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,nominal,60,0,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,nominal,60,1,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,nominal,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,1,0,9.0,0,0
+H2 只查一次,论文实验汇报,nominal,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,1,0,9.0,0,0
+H2 只查一次,论文实验汇报,nominal,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,1,0,9.0,0,0
+H2 只查一次,论文实验汇报,nominal,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,1,0,9.0,0,0
+H2 只查一次,论文实验汇报,nominal,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,1,0,9.0,0,0
+H2 只查一次,论文实验汇报,nominal,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,1,0,9.0,0,0
+H2 只查一次,论文实验汇报,nominal,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,1,0,9.0,0,0
+H2 只查一次,论文实验汇报,nominal,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,1,0,9.0,0,0
+H2 只查一次,论文实验汇报,slow,10,0,local,70,70,70,70,confirmed_failure,1,1,150,1,0,60,5.8,0,0
+H2 只查一次,论文实验汇报,slow,10,1,local,70,70,70,70,confirmed_failure,1,1,200,1,0,60,5.8,0,0
+H2 只查一次,论文实验汇报,slow,35,0,local,70,70,70,70,confirmed_failure,1,1,150,1,0,35,3.8,0,0
+H2 只查一次,论文实验汇报,slow,35,1,local,70,70,70,70,confirmed_failure,1,1,200,1,0,35,3.8,0,0
+H2 只查一次,论文实验汇报,slow,60,0,local,70,70,70,70,confirmed_failure,1,1,150,1,0,10,1.8,0,0
+H2 只查一次,论文实验汇报,slow,60,1,local,70,70,70,70,confirmed_failure,1,1,200,1,0,10,1.8,0,0
+H2 只查一次,论文实验汇报,slow,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,slow,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,slow,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,slow,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,slow,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,slow,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,slow,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,slow,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,shared_outage,10,0,local,70,70,70,70,confirmed_failure,1,1,150,1,0,60,5.8,0,0
+H2 只查一次,论文实验汇报,shared_outage,10,1,local,70,70,70,70,confirmed_failure,1,1,200,1,0,60,5.8,0,0
+H2 只查一次,论文实验汇报,shared_outage,35,0,local,70,70,70,70,confirmed_failure,1,1,150,1,0,35,3.8,0,0
+H2 只查一次,论文实验汇报,shared_outage,35,1,local,70,70,70,70,confirmed_failure,1,1,200,1,0,35,3.8,0,0
+H2 只查一次,论文实验汇报,shared_outage,60,0,local,70,70,70,70,confirmed_failure,1,1,150,1,0,10,1.8,0,0
+H2 只查一次,论文实验汇报,shared_outage,60,1,local,70,70,70,70,confirmed_failure,1,1,200,1,0,10,1.8,0,0
+H2 只查一次,论文实验汇报,shared_outage,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,shared_outage,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,shared_outage,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,shared_outage,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,shared_outage,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,shared_outage,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,shared_outage,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+H2 只查一次,论文实验汇报,shared_outage,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,nominal,10,0,local,40,40,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,nominal,10,1,local,40,40,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,nominal,35,0,local,40,40,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,nominal,35,1,local,40,40,,,,0,0,,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,nominal,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,1,0,9.0,0,0
+H2 只查一次,出行材料准备,nominal,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,1,0,9.0,0,0
+H2 只查一次,出行材料准备,nominal,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,1,0,9.0,0,0
+H2 只查一次,出行材料准备,nominal,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,1,0,9.0,0,0
+H2 只查一次,出行材料准备,nominal,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,1,0,9.0,0,0
+H2 只查一次,出行材料准备,nominal,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,1,0,9.0,0,0
+H2 只查一次,出行材料准备,nominal,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,1,0,9.0,0,0
+H2 只查一次,出行材料准备,nominal,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,1,0,9.0,0,0
+H2 只查一次,出行材料准备,nominal,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,1,0,9.0,0,0
+H2 只查一次,出行材料准备,nominal,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,1,0,9.0,0,0
+H2 只查一次,出行材料准备,slow,10,0,local,40,40,40,40,confirmed_failure,1,1,130,1,0,30,3.4,0,0
+H2 只查一次,出行材料准备,slow,10,1,local,40,40,40,40,confirmed_failure,1,1,185,1,0,30,3.4,0,0
+H2 只查一次,出行材料准备,slow,35,0,local,40,40,40,40,confirmed_failure,1,1,130,1,0,5,1.4,0,0
+H2 只查一次,出行材料准备,slow,35,1,local,40,40,40,40,confirmed_failure,1,1,185,1,0,5,1.4,0,0
+H2 只查一次,出行材料准备,slow,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,slow,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,slow,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,slow,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,slow,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,slow,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,slow,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,slow,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,slow,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,slow,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,shared_outage,10,0,local,40,40,40,40,confirmed_failure,1,1,130,1,0,30,3.4,0,0
+H2 只查一次,出行材料准备,shared_outage,10,1,local,40,40,40,40,confirmed_failure,1,1,185,1,0,30,3.4,0,0
+H2 只查一次,出行材料准备,shared_outage,35,0,local,40,40,40,40,confirmed_failure,1,1,130,1,0,5,1.4,0,0
+H2 只查一次,出行材料准备,shared_outage,35,1,local,40,40,40,40,confirmed_failure,1,1,185,1,0,5,1.4,0,0
+H2 只查一次,出行材料准备,shared_outage,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,shared_outage,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,shared_outage,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,shared_outage,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,shared_outage,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,shared_outage,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,shared_outage,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,shared_outage,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,shared_outage,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+H2 只查一次,出行材料准备,shared_outage,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+H2 不查,面试作品集导出,nominal,10,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,nominal,10,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,nominal,35,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,nominal,35,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,nominal,60,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,nominal,60,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,nominal,75,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,nominal,75,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,nominal,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,nominal,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,nominal,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,nominal,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,nominal,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,nominal,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,1,0,8.0,0,0
+H2 不查,面试作品集导出,slow,10,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,90,7.2,0,0
+H2 不查,面试作品集导出,slow,10,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,90,7.2,0,0
+H2 不查,面试作品集导出,slow,35,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,65,5.2,0,0
+H2 不查,面试作品集导出,slow,35,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,65,5.2,0,0
+H2 不查,面试作品集导出,slow,60,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,40,3.2,0,0
+H2 不查,面试作品集导出,slow,60,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,40,3.2,0,0
+H2 不查,面试作品集导出,slow,75,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,25,2.0,0,0
+H2 不查,面试作品集导出,slow,75,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,25,2.0,0,0
+H2 不查,面试作品集导出,slow,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,0,0.0,0,0
+H2 不查,面试作品集导出,slow,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,0,0.0,0,0
+H2 不查,面试作品集导出,slow,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,0,0.0,0,0
+H2 不查,面试作品集导出,slow,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,0,0.0,0,0
+H2 不查,面试作品集导出,slow,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,0,0.0,0,0
+H2 不查,面试作品集导出,slow,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,0,0.0,0,0
+H2 不查,面试作品集导出,shared_outage,10,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,90,7.2,0,0
+H2 不查,面试作品集导出,shared_outage,10,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,90,7.2,0,0
+H2 不查,面试作品集导出,shared_outage,35,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,65,5.2,0,0
+H2 不查,面试作品集导出,shared_outage,35,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,65,5.2,0,0
+H2 不查,面试作品集导出,shared_outage,60,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,40,3.2,0,0
+H2 不查,面试作品集导出,shared_outage,60,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,40,3.2,0,0
+H2 不查,面试作品集导出,shared_outage,75,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,25,2.0,0,0
+H2 不查,面试作品集导出,shared_outage,75,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,25,2.0,0,0
+H2 不查,面试作品集导出,shared_outage,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,0,0.0,0,0
+H2 不查,面试作品集导出,shared_outage,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,0,0.0,0,0
+H2 不查,面试作品集导出,shared_outage,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,0,0.0,0,0
+H2 不查,面试作品集导出,shared_outage,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,0,0.0,0,0
+H2 不查,面试作品集导出,shared_outage,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,0,0,0,0.0,0,0
+H2 不查,面试作品集导出,shared_outage,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,nominal,10,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,nominal,10,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,nominal,35,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,nominal,35,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,nominal,60,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,nominal,60,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,nominal,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,nominal,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,nominal,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,nominal,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,nominal,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,nominal,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,nominal,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,nominal,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,1,0,8.0,0,0
+H2 不查,论文实验汇报,slow,10,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,60,4.8,0,0
+H2 不查,论文实验汇报,slow,10,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,60,4.8,0,0
+H2 不查,论文实验汇报,slow,35,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,35,2.8,0,0
+H2 不查,论文实验汇报,slow,35,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,35,2.8,0,0
+H2 不查,论文实验汇报,slow,60,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,10,0.8,0,0
+H2 不查,论文实验汇报,slow,60,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,10,0.8,0,0
+H2 不查,论文实验汇报,slow,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,slow,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,slow,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,slow,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,slow,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,slow,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,slow,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,slow,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,shared_outage,10,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,60,4.8,0,0
+H2 不查,论文实验汇报,shared_outage,10,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,60,4.8,0,0
+H2 不查,论文实验汇报,shared_outage,35,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,35,2.8,0,0
+H2 不查,论文实验汇报,shared_outage,35,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,35,2.8,0,0
+H2 不查,论文实验汇报,shared_outage,60,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,10,0.8,0,0
+H2 不查,论文实验汇报,shared_outage,60,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,10,0.8,0,0
+H2 不查,论文实验汇报,shared_outage,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,shared_outage,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,shared_outage,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,shared_outage,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,shared_outage,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,shared_outage,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,shared_outage,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,0,0,0,0.0,0,0
+H2 不查,论文实验汇报,shared_outage,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,0,0,0,0.0,0,0
+H2 不查,出行材料准备,nominal,10,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,1,0,8.0,0,0
+H2 不查,出行材料准备,nominal,10,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,1,0,8.0,0,0
+H2 不查,出行材料准备,nominal,35,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,1,0,8.0,0,0
+H2 不查,出行材料准备,nominal,35,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,1,0,8.0,0,0
+H2 不查,出行材料准备,nominal,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,1,0,8.0,0,0
+H2 不查,出行材料准备,nominal,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,1,0,8.0,0,0
+H2 不查,出行材料准备,nominal,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,1,0,8.0,0,0
+H2 不查,出行材料准备,nominal,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,1,0,8.0,0,0
+H2 不查,出行材料准备,nominal,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,1,0,8.0,0,0
+H2 不查,出行材料准备,nominal,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,1,0,8.0,0,0
+H2 不查,出行材料准备,nominal,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,1,0,8.0,0,0
+H2 不查,出行材料准备,nominal,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,1,0,8.0,0,0
+H2 不查,出行材料准备,nominal,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,1,0,8.0,0,0
+H2 不查,出行材料准备,nominal,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,1,0,8.0,0,0
+H2 不查,出行材料准备,slow,10,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,30,2.4,0,0
+H2 不查,出行材料准备,slow,10,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,30,2.4,0,0
+H2 不查,出行材料准备,slow,35,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,5,0.4,0,0
+H2 不查,出行材料准备,slow,35,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,5,0.4,0,0
+H2 不查,出行材料准备,slow,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,0,0.0,0,0
+H2 不查,出行材料准备,slow,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,0,0.0,0,0
+H2 不查,出行材料准备,slow,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,0,0.0,0,0
+H2 不查,出行材料准备,slow,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,0,0.0,0,0
+H2 不查,出行材料准备,slow,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,0,0.0,0,0
+H2 不查,出行材料准备,slow,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,0,0.0,0,0
+H2 不查,出行材料准备,slow,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,0,0.0,0,0
+H2 不查,出行材料准备,slow,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,0,0.0,0,0
+H2 不查,出行材料准备,slow,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,0,0.0,0,0
+H2 不查,出行材料准备,slow,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,0,0.0,0,0
+H2 不查,出行材料准备,shared_outage,10,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,30,2.4,0,0
+H2 不查,出行材料准备,shared_outage,10,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,30,2.4,0,0
+H2 不查,出行材料准备,shared_outage,35,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,5,0.4,0,0
+H2 不查,出行材料准备,shared_outage,35,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,5,0.4,0,0
+H2 不查,出行材料准备,shared_outage,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,0,0.0,0,0
+H2 不查,出行材料准备,shared_outage,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,0,0.0,0,0
+H2 不查,出行材料准备,shared_outage,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,0,0.0,0,0
+H2 不查,出行材料准备,shared_outage,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,0,0.0,0,0
+H2 不查,出行材料准备,shared_outage,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,0,0.0,0,0
+H2 不查,出行材料准备,shared_outage,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,0,0.0,0,0
+H2 不查,出行材料准备,shared_outage,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,0,0.0,0,0
+H2 不查,出行材料准备,shared_outage,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,0,0.0,0,0
+H2 不查,出行材料准备,shared_outage,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,0,0,0,0.0,0,0
+H2 不查,出行材料准备,shared_outage,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,0,0,0,0.0,0,0
+H3 截止前30分,面试作品集导出,nominal,10,0,local,210,100,,,,0,0,,1,0,0,1.0,0,0
+H3 截止前30分,面试作品集导出,nominal,10,1,local,210,100,,,,0,0,,1,0,0,1.0,0,0
+H3 截止前30分,面试作品集导出,nominal,35,0,local,210,100,,,,0,0,,1,0,0,1.0,0,0
+H3 截止前30分,面试作品集导出,nominal,35,1,local,210,100,,,,0,0,,1,0,0,1.0,0,0
+H3 截止前30分,面试作品集导出,nominal,60,0,local,210,100,,,,0,0,,2,0,0,2.0,0,0
+H3 截止前30分,面试作品集导出,nominal,60,1,local,210,100,,,,0,0,,2,0,0,2.0,0,0
+H3 截止前30分,面试作品集导出,nominal,75,0,local,210,100,,,,0,0,,2,0,0,2.0,0,0
+H3 截止前30分,面试作品集导出,nominal,75,1,local,210,100,,,,0,0,,2,0,0,2.0,0,0
+H3 截止前30分,面试作品集导出,nominal,100,0,local,210,100,,,,0,0,,3,0,0,3.0,0,0
+H3 截止前30分,面试作品集导出,nominal,100,1,local,210,100,,,,0,0,,3,0,0,3.0,0,0
+H3 截止前30分,面试作品集导出,nominal,135,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+H3 截止前30分,面试作品集导出,nominal,135,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+H3 截止前30分,面试作品集导出,nominal,1000000,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+H3 截止前30分,面试作品集导出,nominal,1000000,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+H3 截止前30分,面试作品集导出,slow,10,0,local,210,100,55,,confirmed_failure,1,1,135,1,0,45,4.6,0,0
+H3 截止前30分,面试作品集导出,slow,10,1,local,210,100,55,,confirmed_failure,1,1,185,1,0,45,4.6,0,0
+H3 截止前30分,面试作品集导出,slow,35,0,local,210,100,55,,confirmed_failure,1,1,135,1,0,20,2.6,0,0
+H3 截止前30分,面试作品集导出,slow,35,1,local,210,100,55,,confirmed_failure,1,1,185,1,0,20,2.6,0,0
+H3 截止前30分,面试作品集导出,slow,60,0,local,210,100,100,,confirmed_failure,1,1,180,2,0,40,5.2,0,0
+H3 截止前30分,面试作品集导出,slow,60,1,local,210,100,100,,confirmed_failure,1,1,230,2,0,40,5.2,0,0
+H3 截止前30分,面试作品集导出,slow,75,0,local,210,100,100,,confirmed_failure,1,1,180,2,0,25,4.0,0,0
+H3 截止前30分,面试作品集导出,slow,75,1,local,210,100,100,,confirmed_failure,1,1,230,2,0,25,4.0,0,0
+H3 截止前30分,面试作品集导出,slow,100,0,local,210,100,135,,confirmed_failure,1,1,215,3,0,35,5.8,1,0
+H3 截止前30分,面试作品集导出,slow,100,1,local,210,100,135,,confirmed_failure,1,1,265,3,0,35,5.8,1,1
+H3 截止前30分,面试作品集导出,slow,135,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,75,9.0,1,1
+H3 截止前30分,面试作品集导出,slow,135,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,75,9.0,1,1
+H3 截止前30分,面试作品集导出,slow,1000000,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,0,3.0,1,1
+H3 截止前30分,面试作品集导出,slow,1000000,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,0,3.0,1,1
+H3 截止前30分,面试作品集导出,shared_outage,10,0,local,210,100,55,,confirmed_failure,1,1,135,1,0,45,4.6,0,0
+H3 截止前30分,面试作品集导出,shared_outage,10,1,local,210,100,55,,confirmed_failure,1,1,185,1,0,45,4.6,0,0
+H3 截止前30分,面试作品集导出,shared_outage,35,0,local,210,100,55,,confirmed_failure,1,1,135,1,0,20,2.6,0,0
+H3 截止前30分,面试作品集导出,shared_outage,35,1,local,210,100,55,,confirmed_failure,1,1,185,1,0,20,2.6,0,0
+H3 截止前30分,面试作品集导出,shared_outage,60,0,local,210,100,100,,confirmed_failure,1,1,180,2,0,40,5.2,0,0
+H3 截止前30分,面试作品集导出,shared_outage,60,1,local,210,100,100,,confirmed_failure,1,1,230,2,0,40,5.2,0,0
+H3 截止前30分,面试作品集导出,shared_outage,75,0,local,210,100,100,,confirmed_failure,1,1,180,2,0,25,4.0,0,0
+H3 截止前30分,面试作品集导出,shared_outage,75,1,local,210,100,100,,confirmed_failure,1,1,230,2,0,25,4.0,0,0
+H3 截止前30分,面试作品集导出,shared_outage,100,0,local,210,100,135,,confirmed_failure,1,1,215,3,0,35,5.8,1,0
+H3 截止前30分,面试作品集导出,shared_outage,100,1,local,210,100,135,,confirmed_failure,1,1,265,3,0,35,5.8,1,1
+H3 截止前30分,面试作品集导出,shared_outage,135,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,75,9.0,1,1
+H3 截止前30分,面试作品集导出,shared_outage,135,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,75,9.0,1,1
+H3 截止前30分,面试作品集导出,shared_outage,1000000,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,0,3.0,1,1
+H3 截止前30分,面试作品集导出,shared_outage,1000000,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,0,3.0,1,1
+H3 截止前30分,论文实验汇报,nominal,10,0,local,210,70,,,,0,0,,1,0,0,1.0,0,0
+H3 截止前30分,论文实验汇报,nominal,10,1,local,210,70,,,,0,0,,1,0,0,1.0,0,0
+H3 截止前30分,论文实验汇报,nominal,35,0,local,210,70,,,,0,0,,1,0,0,1.0,0,0
+H3 截止前30分,论文实验汇报,nominal,35,1,local,210,70,,,,0,0,,1,0,0,1.0,0,0
+H3 截止前30分,论文实验汇报,nominal,60,0,local,210,70,,,,0,0,,2,0,0,2.0,0,0
+H3 截止前30分,论文实验汇报,nominal,60,1,local,210,70,,,,0,0,,2,0,0,2.0,0,0
+H3 截止前30分,论文实验汇报,nominal,75,0,local,210,70,,,,0,0,,2,0,0,2.0,0,0
+H3 截止前30分,论文实验汇报,nominal,75,1,local,210,70,,,,0,0,,2,0,0,2.0,0,0
+H3 截止前30分,论文实验汇报,nominal,100,0,local,210,70,,,,0,0,,3,0,0,3.0,0,0
+H3 截止前30分,论文实验汇报,nominal,100,1,local,210,70,,,,0,0,,3,0,0,3.0,0,0
+H3 截止前30分,论文实验汇报,nominal,135,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+H3 截止前30分,论文实验汇报,nominal,135,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+H3 截止前30分,论文实验汇报,nominal,1000000,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+H3 截止前30分,论文实验汇报,nominal,1000000,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+H3 截止前30分,论文实验汇报,slow,10,0,local,210,70,55,,confirmed_failure,1,1,135,1,0,45,4.6,0,0
+H3 截止前30分,论文实验汇报,slow,10,1,local,210,70,55,,confirmed_failure,1,1,185,1,0,45,4.6,0,0
+H3 截止前30分,论文实验汇报,slow,35,0,local,210,70,55,,confirmed_failure,1,1,135,1,0,20,2.6,0,0
+H3 截止前30分,论文实验汇报,slow,35,1,local,210,70,55,,confirmed_failure,1,1,185,1,0,20,2.6,0,0
+H3 截止前30分,论文实验汇报,slow,60,0,local,210,70,100,,confirmed_failure,1,1,225,2,0,40,5.2,1,0
+H3 截止前30分,论文实验汇报,slow,60,1,local,210,70,100,,confirmed_failure,1,1,270,2,0,40,5.2,1,1
+H3 截止前30分,论文实验汇报,slow,75,0,local,210,70,100,,confirmed_failure,1,1,225,2,0,25,4.0,1,0
+H3 截止前30分,论文实验汇报,slow,75,1,local,210,70,100,,confirmed_failure,1,1,270,2,0,25,4.0,1,1
+H3 截止前30分,论文实验汇报,slow,100,0,local,210,70,135,,confirmed_failure,1,1,225,3,0,35,5.8,1,0
+H3 截止前30分,论文实验汇报,slow,100,1,local,210,70,135,,confirmed_failure,1,1,270,3,0,35,5.8,1,1
+H3 截止前30分,论文实验汇报,slow,135,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,75,9.0,1,1
+H3 截止前30分,论文实验汇报,slow,135,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,75,9.0,1,1
+H3 截止前30分,论文实验汇报,slow,1000000,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,0,3.0,1,1
+H3 截止前30分,论文实验汇报,slow,1000000,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,0,3.0,1,1
+H3 截止前30分,论文实验汇报,shared_outage,10,0,local,210,70,55,,confirmed_failure,1,1,135,1,0,45,4.6,0,0
+H3 截止前30分,论文实验汇报,shared_outage,10,1,local,210,70,55,,confirmed_failure,1,1,185,1,0,45,4.6,0,0
+H3 截止前30分,论文实验汇报,shared_outage,35,0,local,210,70,55,,confirmed_failure,1,1,135,1,0,20,2.6,0,0
+H3 截止前30分,论文实验汇报,shared_outage,35,1,local,210,70,55,,confirmed_failure,1,1,185,1,0,20,2.6,0,0
+H3 截止前30分,论文实验汇报,shared_outage,60,0,local,210,70,100,,confirmed_failure,1,1,225,2,0,40,5.2,1,0
+H3 截止前30分,论文实验汇报,shared_outage,60,1,local,210,70,100,,confirmed_failure,1,1,270,2,0,40,5.2,1,1
+H3 截止前30分,论文实验汇报,shared_outage,75,0,local,210,70,100,,confirmed_failure,1,1,225,2,0,25,4.0,1,0
+H3 截止前30分,论文实验汇报,shared_outage,75,1,local,210,70,100,,confirmed_failure,1,1,270,2,0,25,4.0,1,1
+H3 截止前30分,论文实验汇报,shared_outage,100,0,local,210,70,135,,confirmed_failure,1,1,225,3,0,35,5.8,1,0
+H3 截止前30分,论文实验汇报,shared_outage,100,1,local,210,70,135,,confirmed_failure,1,1,270,3,0,35,5.8,1,1
+H3 截止前30分,论文实验汇报,shared_outage,135,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,75,9.0,1,1
+H3 截止前30分,论文实验汇报,shared_outage,135,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,75,9.0,1,1
+H3 截止前30分,论文实验汇报,shared_outage,1000000,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,0,3.0,1,1
+H3 截止前30分,论文实验汇报,shared_outage,1000000,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,0,3.0,1,1
+H3 截止前30分,出行材料准备,nominal,10,0,local,210,40,,,,0,0,,1,0,0,1.0,0,0
+H3 截止前30分,出行材料准备,nominal,10,1,local,210,40,,,,0,0,,1,0,0,1.0,0,0
+H3 截止前30分,出行材料准备,nominal,35,0,local,210,40,,,,0,0,,1,0,0,1.0,0,0
+H3 截止前30分,出行材料准备,nominal,35,1,local,210,40,,,,0,0,,1,0,0,1.0,0,0
+H3 截止前30分,出行材料准备,nominal,60,0,local,210,40,,,,0,0,,2,0,0,2.0,0,0
+H3 截止前30分,出行材料准备,nominal,60,1,local,210,40,,,,0,0,,2,0,0,2.0,0,0
+H3 截止前30分,出行材料准备,nominal,75,0,local,210,40,,,,0,0,,2,0,0,2.0,0,0
+H3 截止前30分,出行材料准备,nominal,75,1,local,210,40,,,,0,0,,2,0,0,2.0,0,0
+H3 截止前30分,出行材料准备,nominal,100,0,local,210,40,,,,0,0,,3,0,0,3.0,0,0
+H3 截止前30分,出行材料准备,nominal,100,1,local,210,40,,,,0,0,,3,0,0,3.0,0,0
+H3 截止前30分,出行材料准备,nominal,135,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,1,0,11.0,0,0
+H3 截止前30分,出行材料准备,nominal,135,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,1,0,11.0,0,0
+H3 截止前30分,出行材料准备,nominal,1000000,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,1,0,11.0,0,0
+H3 截止前30分,出行材料准备,nominal,1000000,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,1,0,11.0,0,0
+H3 截止前30分,出行材料准备,slow,10,0,local,210,40,55,,confirmed_failure,1,1,145,1,0,45,4.6,1,0
+H3 截止前30分,出行材料准备,slow,10,1,local,210,40,55,,confirmed_failure,1,1,235,1,0,45,4.6,1,0
+H3 截止前30分,出行材料准备,slow,35,0,local,210,40,55,,confirmed_failure,1,1,145,1,0,20,2.6,1,0
+H3 截止前30分,出行材料准备,slow,35,1,local,210,40,55,,confirmed_failure,1,1,235,1,0,20,2.6,1,0
+H3 截止前30分,出行材料准备,slow,60,0,local,210,40,100,,confirmed_failure,1,1,190,2,0,40,5.2,1,0
+H3 截止前30分,出行材料准备,slow,60,1,local,210,40,100,,confirmed_failure,1,1,245,2,0,40,5.2,1,1
+H3 截止前30分,出行材料准备,slow,75,0,local,210,40,100,,confirmed_failure,1,1,190,2,0,25,4.0,1,0
+H3 截止前30分,出行材料准备,slow,75,1,local,210,40,100,,confirmed_failure,1,1,245,2,0,25,4.0,1,1
+H3 截止前30分,出行材料准备,slow,100,0,local,210,40,135,,confirmed_failure,1,1,225,3,0,35,5.8,1,0
+H3 截止前30分,出行材料准备,slow,100,1,local,210,40,135,,confirmed_failure,1,1,280,3,0,35,5.8,1,1
+H3 截止前30分,出行材料准备,slow,135,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,75,9.0,1,1
+H3 截止前30分,出行材料准备,slow,135,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,75,9.0,1,1
+H3 截止前30分,出行材料准备,slow,1000000,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,0,3.0,1,1
+H3 截止前30分,出行材料准备,slow,1000000,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,0,3.0,1,1
+H3 截止前30分,出行材料准备,shared_outage,10,0,local,210,40,55,,confirmed_failure,1,1,145,1,0,45,4.6,1,0
+H3 截止前30分,出行材料准备,shared_outage,10,1,local,210,40,55,,confirmed_failure,1,1,235,1,0,45,4.6,1,0
+H3 截止前30分,出行材料准备,shared_outage,35,0,local,210,40,55,,confirmed_failure,1,1,145,1,0,20,2.6,1,0
+H3 截止前30分,出行材料准备,shared_outage,35,1,local,210,40,55,,confirmed_failure,1,1,235,1,0,20,2.6,1,0
+H3 截止前30分,出行材料准备,shared_outage,60,0,local,210,40,100,,confirmed_failure,1,1,190,2,0,40,5.2,1,0
+H3 截止前30分,出行材料准备,shared_outage,60,1,local,210,40,100,,confirmed_failure,1,1,245,2,0,40,5.2,1,1
+H3 截止前30分,出行材料准备,shared_outage,75,0,local,210,40,100,,confirmed_failure,1,1,190,2,0,25,4.0,1,0
+H3 截止前30分,出行材料准备,shared_outage,75,1,local,210,40,100,,confirmed_failure,1,1,245,2,0,25,4.0,1,1
+H3 截止前30分,出行材料准备,shared_outage,100,0,local,210,40,135,,confirmed_failure,1,1,225,3,0,35,5.8,1,0
+H3 截止前30分,出行材料准备,shared_outage,100,1,local,210,40,135,,confirmed_failure,1,1,280,3,0,35,5.8,1,1
+H3 截止前30分,出行材料准备,shared_outage,135,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,75,9.0,1,1
+H3 截止前30分,出行材料准备,shared_outage,135,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,75,9.0,1,1
+H3 截止前30分,出行材料准备,shared_outage,1000000,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,0,3.0,1,1
+H3 截止前30分,出行材料准备,shared_outage,1000000,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,0,3.0,1,1
+H3 均值时延,面试作品集导出,nominal,10,0,local,125,100,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,面试作品集导出,nominal,10,1,local,125,100,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,面试作品集导出,nominal,35,0,local,125,100,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,面试作品集导出,nominal,35,1,local,125,100,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,面试作品集导出,nominal,60,0,local,125,100,,,,0,0,,2,0,0,2.0,0,0
+H3 均值时延,面试作品集导出,nominal,60,1,local,125,100,,,,0,0,,2,0,0,2.0,0,0
+H3 均值时延,面试作品集导出,nominal,75,0,local,125,100,,,,0,0,,2,0,0,2.0,0,0
+H3 均值时延,面试作品集导出,nominal,75,1,local,125,100,,,,0,0,,2,0,0,2.0,0,0
+H3 均值时延,面试作品集导出,nominal,100,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,2,1,0,10.0,0,0
+H3 均值时延,面试作品集导出,nominal,100,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,2,1,0,10.0,0,0
+H3 均值时延,面试作品集导出,nominal,135,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,2,1,0,10.0,0,0
+H3 均值时延,面试作品集导出,nominal,135,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,2,1,0,10.0,0,0
+H3 均值时延,面试作品集导出,nominal,1000000,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,2,1,0,10.0,0,0
+H3 均值时延,面试作品集导出,nominal,1000000,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,2,1,0,10.0,0,0
+H3 均值时延,面试作品集导出,slow,10,0,local,125,100,55,,confirmed_failure,1,1,135,1,0,45,4.6,0,0
+H3 均值时延,面试作品集导出,slow,10,1,local,125,100,55,,confirmed_failure,1,1,185,1,0,45,4.6,0,0
+H3 均值时延,面试作品集导出,slow,35,0,local,125,100,55,,confirmed_failure,1,1,135,1,0,20,2.6,0,0
+H3 均值时延,面试作品集导出,slow,35,1,local,125,100,55,,confirmed_failure,1,1,185,1,0,20,2.6,0,0
+H3 均值时延,面试作品集导出,slow,60,0,local,125,100,100,,confirmed_failure,1,1,180,2,0,40,5.2,0,0
+H3 均值时延,面试作品集导出,slow,60,1,local,125,100,100,,confirmed_failure,1,1,230,2,0,40,5.2,0,0
+H3 均值时延,面试作品集导出,slow,75,0,local,125,100,100,,confirmed_failure,1,1,180,2,0,25,4.0,0,0
+H3 均值时延,面试作品集导出,slow,75,1,local,125,100,100,,confirmed_failure,1,1,230,2,0,25,4.0,0,0
+H3 均值时延,面试作品集导出,slow,100,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,2,0,25,4.0,1,0
+H3 均值时延,面试作品集导出,slow,100,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,2,0,25,4.0,1,1
+H3 均值时延,面试作品集导出,slow,135,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,2,0,0,2.0,1,0
+H3 均值时延,面试作品集导出,slow,135,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,2,0,0,2.0,1,1
+H3 均值时延,面试作品集导出,slow,1000000,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,2,0,0,2.0,1,0
+H3 均值时延,面试作品集导出,slow,1000000,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,2,0,0,2.0,1,1
+H3 均值时延,面试作品集导出,shared_outage,10,0,local,125,100,55,,confirmed_failure,1,1,135,1,0,45,4.6,0,0
+H3 均值时延,面试作品集导出,shared_outage,10,1,local,125,100,55,,confirmed_failure,1,1,185,1,0,45,4.6,0,0
+H3 均值时延,面试作品集导出,shared_outage,35,0,local,125,100,55,,confirmed_failure,1,1,135,1,0,20,2.6,0,0
+H3 均值时延,面试作品集导出,shared_outage,35,1,local,125,100,55,,confirmed_failure,1,1,185,1,0,20,2.6,0,0
+H3 均值时延,面试作品集导出,shared_outage,60,0,local,125,100,100,,confirmed_failure,1,1,180,2,0,40,5.2,0,0
+H3 均值时延,面试作品集导出,shared_outage,60,1,local,125,100,100,,confirmed_failure,1,1,230,2,0,40,5.2,0,0
+H3 均值时延,面试作品集导出,shared_outage,75,0,local,125,100,100,,confirmed_failure,1,1,180,2,0,25,4.0,0,0
+H3 均值时延,面试作品集导出,shared_outage,75,1,local,125,100,100,,confirmed_failure,1,1,230,2,0,25,4.0,0,0
+H3 均值时延,面试作品集导出,shared_outage,100,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,2,0,25,4.0,1,0
+H3 均值时延,面试作品集导出,shared_outage,100,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,2,0,25,4.0,1,1
+H3 均值时延,面试作品集导出,shared_outage,135,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,2,0,0,2.0,1,0
+H3 均值时延,面试作品集导出,shared_outage,135,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,2,0,0,2.0,1,1
+H3 均值时延,面试作品集导出,shared_outage,1000000,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,2,0,0,2.0,1,0
+H3 均值时延,面试作品集导出,shared_outage,1000000,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,2,0,0,2.0,1,1
+H3 均值时延,论文实验汇报,nominal,10,0,local,75,70,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,论文实验汇报,nominal,10,1,local,75,70,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,论文实验汇报,nominal,35,0,local,75,70,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,论文实验汇报,nominal,35,1,local,75,70,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,论文实验汇报,nominal,60,0,local,75,70,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,论文实验汇报,nominal,60,1,local,75,70,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,论文实验汇报,nominal,75,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,1,1,0,9.0,0,0
+H3 均值时延,论文实验汇报,nominal,75,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,1,1,0,9.0,0,0
+H3 均值时延,论文实验汇报,nominal,100,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,1,1,0,9.0,0,0
+H3 均值时延,论文实验汇报,nominal,100,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,1,1,0,9.0,0,0
+H3 均值时延,论文实验汇报,nominal,135,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,1,1,0,9.0,0,0
+H3 均值时延,论文实验汇报,nominal,135,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,1,1,0,9.0,0,0
+H3 均值时延,论文实验汇报,nominal,1000000,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,1,1,0,9.0,0,0
+H3 均值时延,论文实验汇报,nominal,1000000,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,1,1,0,9.0,0,0
+H3 均值时延,论文实验汇报,slow,10,0,local,75,70,70,,confirmed_failure,1,1,150,1,0,60,5.8,0,0
+H3 均值时延,论文实验汇报,slow,10,1,local,75,70,70,,confirmed_failure,1,1,200,1,0,60,5.8,0,0
+H3 均值时延,论文实验汇报,slow,35,0,local,75,70,70,,confirmed_failure,1,1,150,1,0,35,3.8,0,0
+H3 均值时延,论文实验汇报,slow,35,1,local,75,70,70,,confirmed_failure,1,1,200,1,0,35,3.8,0,0
+H3 均值时延,论文实验汇报,slow,60,0,local,75,70,70,,confirmed_failure,1,1,150,1,0,10,1.8,0,0
+H3 均值时延,论文实验汇报,slow,60,1,local,75,70,70,,confirmed_failure,1,1,200,1,0,10,1.8,0,0
+H3 均值时延,论文实验汇报,slow,75,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,1,0,0,1.0,1,0
+H3 均值时延,论文实验汇报,slow,75,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,1,0,0,1.0,1,1
+H3 均值时延,论文实验汇报,slow,100,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,1,0,0,1.0,1,0
+H3 均值时延,论文实验汇报,slow,100,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,1,0,0,1.0,1,1
+H3 均值时延,论文实验汇报,slow,135,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,1,0,0,1.0,1,0
+H3 均值时延,论文实验汇报,slow,135,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,1,0,0,1.0,1,1
+H3 均值时延,论文实验汇报,slow,1000000,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,1,0,0,1.0,1,0
+H3 均值时延,论文实验汇报,slow,1000000,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,1,0,0,1.0,1,1
+H3 均值时延,论文实验汇报,shared_outage,10,0,local,75,70,70,,confirmed_failure,1,1,150,1,0,60,5.8,0,0
+H3 均值时延,论文实验汇报,shared_outage,10,1,local,75,70,70,,confirmed_failure,1,1,200,1,0,60,5.8,0,0
+H3 均值时延,论文实验汇报,shared_outage,35,0,local,75,70,70,,confirmed_failure,1,1,150,1,0,35,3.8,0,0
+H3 均值时延,论文实验汇报,shared_outage,35,1,local,75,70,70,,confirmed_failure,1,1,200,1,0,35,3.8,0,0
+H3 均值时延,论文实验汇报,shared_outage,60,0,local,75,70,70,,confirmed_failure,1,1,150,1,0,10,1.8,0,0
+H3 均值时延,论文实验汇报,shared_outage,60,1,local,75,70,70,,confirmed_failure,1,1,200,1,0,10,1.8,0,0
+H3 均值时延,论文实验汇报,shared_outage,75,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,1,0,0,1.0,1,0
+H3 均值时延,论文实验汇报,shared_outage,75,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,1,0,0,1.0,1,1
+H3 均值时延,论文实验汇报,shared_outage,100,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,1,0,0,1.0,1,0
+H3 均值时延,论文实验汇报,shared_outage,100,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,1,0,0,1.0,1,1
+H3 均值时延,论文实验汇报,shared_outage,135,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,1,0,0,1.0,1,0
+H3 均值时延,论文实验汇报,shared_outage,135,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,1,0,0,1.0,1,1
+H3 均值时延,论文实验汇报,shared_outage,1000000,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,1,0,0,1.0,1,0
+H3 均值时延,论文实验汇报,shared_outage,1000000,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,1,0,0,1.0,1,1
+H3 均值时延,出行材料准备,nominal,10,0,local,110,40,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,出行材料准备,nominal,10,1,local,110,40,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,出行材料准备,nominal,35,0,local,110,40,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,出行材料准备,nominal,35,1,local,110,40,,,,0,0,,1,0,0,1.0,0,0
+H3 均值时延,出行材料准备,nominal,60,0,local,110,40,,,,0,0,,2,0,0,2.0,0,0
+H3 均值时延,出行材料准备,nominal,60,1,local,110,40,,,,0,0,,2,0,0,2.0,0,0
+H3 均值时延,出行材料准备,nominal,75,0,local,110,40,,,,0,0,,2,0,0,2.0,0,0
+H3 均值时延,出行材料准备,nominal,75,1,local,110,40,,,,0,0,,2,0,0,2.0,0,0
+H3 均值时延,出行材料准备,nominal,100,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,2,1,0,10.0,0,0
+H3 均值时延,出行材料准备,nominal,100,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,2,1,0,10.0,0,0
+H3 均值时延,出行材料准备,nominal,135,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,2,1,0,10.0,0,0
+H3 均值时延,出行材料准备,nominal,135,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,2,1,0,10.0,0,0
+H3 均值时延,出行材料准备,nominal,1000000,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,2,1,0,10.0,0,0
+H3 均值时延,出行材料准备,nominal,1000000,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,2,1,0,10.0,0,0
+H3 均值时延,出行材料准备,slow,10,0,local,110,40,55,,confirmed_failure,1,1,145,1,0,45,4.6,1,0
+H3 均值时延,出行材料准备,slow,10,1,local,110,40,55,,confirmed_failure,1,1,235,1,0,45,4.6,1,0
+H3 均值时延,出行材料准备,slow,35,0,local,110,40,55,,confirmed_failure,1,1,145,1,0,20,2.6,1,0
+H3 均值时延,出行材料准备,slow,35,1,local,110,40,55,,confirmed_failure,1,1,235,1,0,20,2.6,1,0
+H3 均值时延,出行材料准备,slow,60,0,local,110,40,100,,confirmed_failure,1,1,190,2,0,40,5.2,1,0
+H3 均值时延,出行材料准备,slow,60,1,local,110,40,100,,confirmed_failure,1,1,245,2,0,40,5.2,1,1
+H3 均值时延,出行材料准备,slow,75,0,local,110,40,100,,confirmed_failure,1,1,190,2,0,25,4.0,1,0
+H3 均值时延,出行材料准备,slow,75,1,local,110,40,100,,confirmed_failure,1,1,245,2,0,25,4.0,1,1
+H3 均值时延,出行材料准备,slow,100,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,2,0,10,2.8,1,0
+H3 均值时延,出行材料准备,slow,100,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,2,0,10,2.8,1,1
+H3 均值时延,出行材料准备,slow,135,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,2,0,0,2.0,1,0
+H3 均值时延,出行材料准备,slow,135,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,2,0,0,2.0,1,1
+H3 均值时延,出行材料准备,slow,1000000,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,2,0,0,2.0,1,0
+H3 均值时延,出行材料准备,slow,1000000,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,2,0,0,2.0,1,1
+H3 均值时延,出行材料准备,shared_outage,10,0,local,110,40,55,,confirmed_failure,1,1,145,1,0,45,4.6,1,0
+H3 均值时延,出行材料准备,shared_outage,10,1,local,110,40,55,,confirmed_failure,1,1,235,1,0,45,4.6,1,0
+H3 均值时延,出行材料准备,shared_outage,35,0,local,110,40,55,,confirmed_failure,1,1,145,1,0,20,2.6,1,0
+H3 均值时延,出行材料准备,shared_outage,35,1,local,110,40,55,,confirmed_failure,1,1,235,1,0,20,2.6,1,0
+H3 均值时延,出行材料准备,shared_outage,60,0,local,110,40,100,,confirmed_failure,1,1,190,2,0,40,5.2,1,0
+H3 均值时延,出行材料准备,shared_outage,60,1,local,110,40,100,,confirmed_failure,1,1,245,2,0,40,5.2,1,1
+H3 均值时延,出行材料准备,shared_outage,75,0,local,110,40,100,,confirmed_failure,1,1,190,2,0,25,4.0,1,0
+H3 均值时延,出行材料准备,shared_outage,75,1,local,110,40,100,,confirmed_failure,1,1,245,2,0,25,4.0,1,1
+H3 均值时延,出行材料准备,shared_outage,100,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,2,0,10,2.8,1,0
+H3 均值时延,出行材料准备,shared_outage,100,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,2,0,10,2.8,1,1
+H3 均值时延,出行材料准备,shared_outage,135,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,2,0,0,2.0,1,0
+H3 均值时延,出行材料准备,shared_outage,135,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,2,0,0,2.0,1,1
+H3 均值时延,出行材料准备,shared_outage,1000000,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,2,0,0,2.0,1,0
+H3 均值时延,出行材料准备,shared_outage,1000000,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,2,0,0,2.0,1,1
+联合策略,面试作品集导出,nominal,10,0,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+联合策略,面试作品集导出,nominal,10,1,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+联合策略,面试作品集导出,nominal,35,0,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+联合策略,面试作品集导出,nominal,35,1,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+联合策略,面试作品集导出,nominal,60,0,local,100,100,,,,0,0,,2,0,0,2.0,0,0
+联合策略,面试作品集导出,nominal,60,1,local,100,100,,,,0,0,,2,0,0,2.0,0,0
+联合策略,面试作品集导出,nominal,75,0,local,100,100,,,,0,0,,2,0,0,2.0,0,0
+联合策略,面试作品集导出,nominal,75,1,local,100,100,,,,0,0,,2,0,0,2.0,0,0
+联合策略,面试作品集导出,nominal,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,2,1,0,10.0,0,0
+联合策略,面试作品集导出,nominal,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,2,1,0,10.0,0,0
+联合策略,面试作品集导出,nominal,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,2,1,0,10.0,0,0
+联合策略,面试作品集导出,nominal,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,2,1,0,10.0,0,0
+联合策略,面试作品集导出,nominal,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,2,1,0,10.0,0,0
+联合策略,面试作品集导出,nominal,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,2,1,0,10.0,0,0
+联合策略,面试作品集导出,slow,10,0,local,100,100,55,,confirmed_failure,1,1,135,1,0,45,4.6,0,0
+联合策略,面试作品集导出,slow,10,1,local,100,100,55,,confirmed_failure,1,1,185,1,0,45,4.6,0,0
+联合策略,面试作品集导出,slow,35,0,local,100,100,55,,confirmed_failure,1,1,135,1,0,20,2.6,0,0
+联合策略,面试作品集导出,slow,35,1,local,100,100,55,,confirmed_failure,1,1,185,1,0,20,2.6,0,0
+联合策略,面试作品集导出,slow,60,0,local,100,100,100,100,confirmed_failure,1,1,180,2,0,40,5.2,0,0
+联合策略,面试作品集导出,slow,60,1,local,100,100,100,100,confirmed_failure,1,1,230,2,0,40,5.2,0,0
+联合策略,面试作品集导出,slow,75,0,local,100,100,100,100,confirmed_failure,1,1,180,2,0,25,4.0,0,0
+联合策略,面试作品集导出,slow,75,1,local,100,100,100,100,confirmed_failure,1,1,230,2,0,25,4.0,0,0
+联合策略,面试作品集导出,slow,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,2,0,0,2.0,0,0
+联合策略,面试作品集导出,slow,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,2,0,0,2.0,0,0
+联合策略,面试作品集导出,slow,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,2,0,0,2.0,0,0
+联合策略,面试作品集导出,slow,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,2,0,0,2.0,0,0
+联合策略,面试作品集导出,slow,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,2,0,0,2.0,0,0
+联合策略,面试作品集导出,slow,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,2,0,0,2.0,0,0
+联合策略,面试作品集导出,shared_outage,10,0,local,100,100,55,,confirmed_failure,1,1,135,1,0,45,4.6,0,0
+联合策略,面试作品集导出,shared_outage,10,1,local,100,100,55,,confirmed_failure,1,1,185,1,0,45,4.6,0,0
+联合策略,面试作品集导出,shared_outage,35,0,local,100,100,55,,confirmed_failure,1,1,135,1,0,20,2.6,0,0
+联合策略,面试作品集导出,shared_outage,35,1,local,100,100,55,,confirmed_failure,1,1,185,1,0,20,2.6,0,0
+联合策略,面试作品集导出,shared_outage,60,0,local,100,100,100,100,confirmed_failure,1,1,180,2,0,40,5.2,0,0
+联合策略,面试作品集导出,shared_outage,60,1,local,100,100,100,100,confirmed_failure,1,1,230,2,0,40,5.2,0,0
+联合策略,面试作品集导出,shared_outage,75,0,local,100,100,100,100,confirmed_failure,1,1,180,2,0,25,4.0,0,0
+联合策略,面试作品集导出,shared_outage,75,1,local,100,100,100,100,confirmed_failure,1,1,230,2,0,25,4.0,0,0
+联合策略,面试作品集导出,shared_outage,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,2,0,0,2.0,0,0
+联合策略,面试作品集导出,shared_outage,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,2,0,0,2.0,0,0
+联合策略,面试作品集导出,shared_outage,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,2,0,0,2.0,0,0
+联合策略,面试作品集导出,shared_outage,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,2,0,0,2.0,0,0
+联合策略,面试作品集导出,shared_outage,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,2,0,0,2.0,0,0
+联合策略,面试作品集导出,shared_outage,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,2,0,0,2.0,0,0
+联合策略,论文实验汇报,nominal,10,0,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+联合策略,论文实验汇报,nominal,10,1,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+联合策略,论文实验汇报,nominal,35,0,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+联合策略,论文实验汇报,nominal,35,1,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+联合策略,论文实验汇报,nominal,60,0,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+联合策略,论文实验汇报,nominal,60,1,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+联合策略,论文实验汇报,nominal,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,1,0,9.0,0,0
+联合策略,论文实验汇报,nominal,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,1,0,9.0,0,0
+联合策略,论文实验汇报,nominal,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,1,0,9.0,0,0
+联合策略,论文实验汇报,nominal,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,1,0,9.0,0,0
+联合策略,论文实验汇报,nominal,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,1,0,9.0,0,0
+联合策略,论文实验汇报,nominal,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,1,0,9.0,0,0
+联合策略,论文实验汇报,nominal,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,1,0,9.0,0,0
+联合策略,论文实验汇报,nominal,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,1,0,9.0,0,0
+联合策略,论文实验汇报,slow,10,0,local,70,70,70,70,confirmed_failure,1,1,150,1,0,60,5.8,0,0
+联合策略,论文实验汇报,slow,10,1,local,70,70,70,70,confirmed_failure,1,1,200,1,0,60,5.8,0,0
+联合策略,论文实验汇报,slow,35,0,local,70,70,70,70,confirmed_failure,1,1,150,1,0,35,3.8,0,0
+联合策略,论文实验汇报,slow,35,1,local,70,70,70,70,confirmed_failure,1,1,200,1,0,35,3.8,0,0
+联合策略,论文实验汇报,slow,60,0,local,70,70,70,70,confirmed_failure,1,1,150,1,0,10,1.8,0,0
+联合策略,论文实验汇报,slow,60,1,local,70,70,70,70,confirmed_failure,1,1,200,1,0,10,1.8,0,0
+联合策略,论文实验汇报,slow,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+联合策略,论文实验汇报,slow,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+联合策略,论文实验汇报,slow,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+联合策略,论文实验汇报,slow,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+联合策略,论文实验汇报,slow,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+联合策略,论文实验汇报,slow,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+联合策略,论文实验汇报,slow,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+联合策略,论文实验汇报,slow,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+联合策略,论文实验汇报,shared_outage,10,0,local,70,70,70,70,confirmed_failure,1,1,150,1,0,60,5.8,0,0
+联合策略,论文实验汇报,shared_outage,10,1,local,70,70,70,70,confirmed_failure,1,1,200,1,0,60,5.8,0,0
+联合策略,论文实验汇报,shared_outage,35,0,local,70,70,70,70,confirmed_failure,1,1,150,1,0,35,3.8,0,0
+联合策略,论文实验汇报,shared_outage,35,1,local,70,70,70,70,confirmed_failure,1,1,200,1,0,35,3.8,0,0
+联合策略,论文实验汇报,shared_outage,60,0,local,70,70,70,70,confirmed_failure,1,1,150,1,0,10,1.8,0,0
+联合策略,论文实验汇报,shared_outage,60,1,local,70,70,70,70,confirmed_failure,1,1,200,1,0,10,1.8,0,0
+联合策略,论文实验汇报,shared_outage,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+联合策略,论文实验汇报,shared_outage,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+联合策略,论文实验汇报,shared_outage,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+联合策略,论文实验汇报,shared_outage,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+联合策略,论文实验汇报,shared_outage,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+联合策略,论文实验汇报,shared_outage,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+联合策略,论文实验汇报,shared_outage,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,1,0,0,1.0,0,0
+联合策略,论文实验汇报,shared_outage,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,1,0,0,1.0,0,0
+联合策略,出行材料准备,nominal,10,0,local,40,40,,,,0,0,,1,0,0,1.0,0,0
+联合策略,出行材料准备,nominal,10,1,local,40,40,,,,0,0,,1,0,0,1.0,0,0
+联合策略,出行材料准备,nominal,35,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,1,0,9.0,0,0
+联合策略,出行材料准备,nominal,35,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,1,0,9.0,0,0
+联合策略,出行材料准备,nominal,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,1,0,9.0,0,0
+联合策略,出行材料准备,nominal,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,1,0,9.0,0,0
+联合策略,出行材料准备,nominal,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,1,0,9.0,0,0
+联合策略,出行材料准备,nominal,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,1,0,9.0,0,0
+联合策略,出行材料准备,nominal,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,1,0,9.0,0,0
+联合策略,出行材料准备,nominal,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,1,0,9.0,0,0
+联合策略,出行材料准备,nominal,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,1,0,9.0,0,0
+联合策略,出行材料准备,nominal,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,1,0,9.0,0,0
+联合策略,出行材料准备,nominal,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,1,0,9.0,0,0
+联合策略,出行材料准备,nominal,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,1,0,9.0,0,0
+联合策略,出行材料准备,slow,10,0,local,40,40,30,,confirmed_failure,1,1,120,1,0,20,2.6,0,0
+联合策略,出行材料准备,slow,10,1,local,40,40,30,,confirmed_failure,1,1,175,1,0,20,2.6,0,0
+联合策略,出行材料准备,slow,35,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,5,1.4,0,0
+联合策略,出行材料准备,slow,35,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,5,1.4,0,0
+联合策略,出行材料准备,slow,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+联合策略,出行材料准备,slow,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+联合策略,出行材料准备,slow,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+联合策略,出行材料准备,slow,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+联合策略,出行材料准备,slow,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+联合策略,出行材料准备,slow,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+联合策略,出行材料准备,slow,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+联合策略,出行材料准备,slow,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+联合策略,出行材料准备,slow,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+联合策略,出行材料准备,slow,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+联合策略,出行材料准备,shared_outage,10,0,local,40,40,30,,confirmed_failure,1,1,120,1,0,20,2.6,0,0
+联合策略,出行材料准备,shared_outage,10,1,local,40,40,30,,confirmed_failure,1,1,175,1,0,20,2.6,0,0
+联合策略,出行材料准备,shared_outage,35,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,5,1.4,0,0
+联合策略,出行材料准备,shared_outage,35,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,5,1.4,0,0
+联合策略,出行材料准备,shared_outage,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+联合策略,出行材料准备,shared_outage,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+联合策略,出行材料准备,shared_outage,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+联合策略,出行材料准备,shared_outage,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+联合策略,出行材料准备,shared_outage,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+联合策略,出行材料准备,shared_outage,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+联合策略,出行材料准备,shared_outage,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+联合策略,出行材料准备,shared_outage,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+联合策略,出行材料准备,shared_outage,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,1,0,0,1.0,0,0
+联合策略,出行材料准备,shared_outage,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,1,0,0,1.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,10,0,fast,155,155,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,10,1,fast,155,155,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,35,0,fast,155,155,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,35,1,fast,155,155,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,60,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,60,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,75,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,75,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,100,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,100,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,135,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,135,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,1000000,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,nominal,1000000,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,10,0,fast,155,155,15,,confirmed_failure,1,1,58,1,0,5,1.4,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,10,1,fast,155,155,15,,confirmed_failure,1,1,90,1,0,5,1.4,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,35,0,fast,155,155,40,,confirmed_failure,1,1,83,3,0,5,3.4,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,35,1,fast,155,155,40,,confirmed_failure,1,1,115,3,0,5,3.4,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,60,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,95,10.6,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,60,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,95,10.6,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,75,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,80,9.4,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,75,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,80,9.4,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,100,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,55,7.4,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,100,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,55,7.4,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,135,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,20,4.6,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,135,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,20,4.6,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,1000000,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,0,3.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,slow,1000000,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,10,0,fast,155,155,15,,confirmed_failure,1,1,58,1,0,5,1.4,0,1
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,10,1,fast,155,155,15,,confirmed_failure,1,1,90,1,0,5,1.4,0,1
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,35,0,fast,155,155,40,,confirmed_failure,1,1,83,3,0,5,3.4,0,1
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,35,1,fast,155,155,40,,confirmed_failure,1,1,115,3,0,5,3.4,0,1
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,60,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,95,10.6,0,1
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,60,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,95,10.6,0,1
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,75,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,80,9.4,0,1
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,75,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,80,9.4,0,1
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,100,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,55,7.4,0,1
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,100,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,55,7.4,0,1
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,135,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,20,4.6,0,1
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,135,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,20,4.6,0,1
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,1000000,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,0,3.0,0,1
+对照 · 同查询 Top-K,面试作品集导出,shared_outage,1000000,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,1
+对照 · 同查询 Top-K,论文实验汇报,nominal,10,0,fast,155,155,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,nominal,10,1,fast,155,155,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,nominal,35,0,fast,155,155,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,nominal,35,1,fast,155,155,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,nominal,60,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,nominal,60,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,nominal,75,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,nominal,75,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,nominal,100,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,nominal,100,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,nominal,135,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,nominal,135,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,nominal,1000000,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,nominal,1000000,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,10,0,fast,155,155,15,,confirmed_failure,1,1,58,1,0,5,1.4,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,10,1,fast,155,155,15,,confirmed_failure,1,1,90,1,0,5,1.4,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,35,0,fast,155,155,40,,confirmed_failure,1,1,83,3,0,5,3.4,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,35,1,fast,155,155,40,,confirmed_failure,1,1,115,3,0,5,3.4,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,60,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,95,10.6,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,60,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,95,10.6,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,75,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,80,9.4,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,75,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,80,9.4,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,100,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,55,7.4,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,100,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,55,7.4,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,135,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,20,4.6,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,135,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,20,4.6,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,1000000,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,0,3.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,slow,1000000,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,10,0,fast,155,155,15,,confirmed_failure,1,1,58,1,0,5,1.4,0,1
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,10,1,fast,155,155,15,,confirmed_failure,1,1,90,1,0,5,1.4,0,1
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,35,0,fast,155,155,40,,confirmed_failure,1,1,83,3,0,5,3.4,0,1
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,35,1,fast,155,155,40,,confirmed_failure,1,1,115,3,0,5,3.4,0,1
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,60,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,95,10.6,0,1
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,60,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,95,10.6,0,1
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,75,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,80,9.4,0,1
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,75,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,80,9.4,0,1
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,100,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,55,7.4,0,1
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,100,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,55,7.4,0,1
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,135,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,20,4.6,0,1
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,135,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,20,4.6,0,1
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,1000000,0,fast,155,155,155,155,unresolved_at_cutoff,1,1,198,3,0,0,3.0,0,1
+对照 · 同查询 Top-K,论文实验汇报,shared_outage,1000000,1,fast,155,155,155,155,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,1
+对照 · 同查询 Top-K,出行材料准备,nominal,10,0,fast,140,140,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 Top-K,出行材料准备,nominal,10,1,fast,140,140,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 Top-K,出行材料准备,nominal,35,0,fast,140,140,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 Top-K,出行材料准备,nominal,35,1,fast,140,140,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 Top-K,出行材料准备,nominal,60,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,出行材料准备,nominal,60,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,出行材料准备,nominal,75,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,出行材料准备,nominal,75,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,出行材料准备,nominal,100,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,出行材料准备,nominal,100,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,出行材料准备,nominal,135,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,出行材料准备,nominal,135,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,出行材料准备,nominal,1000000,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,出行材料准备,nominal,1000000,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,1,0,11.0,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,10,0,fast,140,140,15,,confirmed_failure,1,1,58,1,0,5,1.4,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,10,1,fast,140,140,15,,confirmed_failure,1,1,90,1,0,5,1.4,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,35,0,fast,140,140,40,,confirmed_failure,1,1,83,3,0,5,3.4,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,35,1,fast,140,140,40,,confirmed_failure,1,1,115,3,0,5,3.4,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,60,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,80,9.4,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,60,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,80,9.4,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,75,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,65,8.2,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,75,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,65,8.2,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,100,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,40,6.2,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,100,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,40,6.2,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,135,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,5,3.4,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,135,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,5,3.4,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,1000000,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,0,3.0,0,0
+对照 · 同查询 Top-K,出行材料准备,slow,1000000,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,0,3.0,0,0
+对照 · 同查询 Top-K,出行材料准备,shared_outage,10,0,fast,140,140,15,,confirmed_failure,1,1,58,1,0,5,1.4,0,1
+对照 · 同查询 Top-K,出行材料准备,shared_outage,10,1,fast,140,140,15,,confirmed_failure,1,1,90,1,0,5,1.4,0,1
+对照 · 同查询 Top-K,出行材料准备,shared_outage,35,0,fast,140,140,40,,confirmed_failure,1,1,83,3,0,5,3.4,0,1
+对照 · 同查询 Top-K,出行材料准备,shared_outage,35,1,fast,140,140,40,,confirmed_failure,1,1,115,3,0,5,3.4,0,1
+对照 · 同查询 Top-K,出行材料准备,shared_outage,60,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,80,9.4,0,1
+对照 · 同查询 Top-K,出行材料准备,shared_outage,60,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,80,9.4,0,1
+对照 · 同查询 Top-K,出行材料准备,shared_outage,75,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,65,8.2,0,1
+对照 · 同查询 Top-K,出行材料准备,shared_outage,75,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,65,8.2,0,1
+对照 · 同查询 Top-K,出行材料准备,shared_outage,100,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,40,6.2,0,1
+对照 · 同查询 Top-K,出行材料准备,shared_outage,100,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,40,6.2,0,1
+对照 · 同查询 Top-K,出行材料准备,shared_outage,135,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,5,3.4,0,1
+对照 · 同查询 Top-K,出行材料准备,shared_outage,135,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,5,3.4,0,1
+对照 · 同查询 Top-K,出行材料准备,shared_outage,1000000,0,fast,140,140,140,140,unresolved_at_cutoff,1,1,183,3,0,0,3.0,0,1
+对照 · 同查询 Top-K,出行材料准备,shared_outage,1000000,1,fast,140,140,140,140,unresolved_at_cutoff,1,1,215,3,0,0,3.0,0,1
+对照 · 同查询 固定30分,面试作品集导出,nominal,10,0,local,210,100,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,nominal,10,1,local,210,100,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,nominal,35,0,local,210,100,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,nominal,35,1,local,210,100,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,nominal,60,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,nominal,60,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,nominal,75,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,nominal,75,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,nominal,100,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,nominal,100,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,nominal,135,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,nominal,135,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,nominal,1000000,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,nominal,1000000,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,面试作品集导出,slow,10,0,local,210,100,15,,confirmed_failure,1,1,95,1,0,5,1.4,0,0
+对照 · 同查询 固定30分,面试作品集导出,slow,10,1,local,210,100,15,,confirmed_failure,1,1,145,1,0,5,1.4,0,0
+对照 · 同查询 固定30分,面试作品集导出,slow,35,0,local,210,100,40,,confirmed_failure,1,1,120,3,0,5,3.4,0,0
+对照 · 同查询 固定30分,面试作品集导出,slow,35,1,local,210,100,40,,confirmed_failure,1,1,170,3,0,5,3.4,0,0
+对照 · 同查询 固定30分,面试作品集导出,slow,60,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,150,15.0,1,1
+对照 · 同查询 固定30分,面试作品集导出,slow,60,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,150,15.0,1,1
+对照 · 同查询 固定30分,面试作品集导出,slow,75,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,135,13.8,1,1
+对照 · 同查询 固定30分,面试作品集导出,slow,75,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,135,13.8,1,1
+对照 · 同查询 固定30分,面试作品集导出,slow,100,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,110,11.8,1,1
+对照 · 同查询 固定30分,面试作品集导出,slow,100,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,110,11.8,1,1
+对照 · 同查询 固定30分,面试作品集导出,slow,135,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,75,9.0,1,1
+对照 · 同查询 固定30分,面试作品集导出,slow,135,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,75,9.0,1,1
+对照 · 同查询 固定30分,面试作品集导出,slow,1000000,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,0,3.0,1,1
+对照 · 同查询 固定30分,面试作品集导出,slow,1000000,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,0,3.0,1,1
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,10,0,local,210,100,15,,confirmed_failure,1,1,95,1,0,5,1.4,0,0
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,10,1,local,210,100,15,,confirmed_failure,1,1,145,1,0,5,1.4,0,0
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,35,0,local,210,100,40,,confirmed_failure,1,1,120,3,0,5,3.4,0,0
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,35,1,local,210,100,40,,confirmed_failure,1,1,170,3,0,5,3.4,0,0
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,60,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,150,15.0,1,1
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,60,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,150,15.0,1,1
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,75,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,135,13.8,1,1
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,75,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,135,13.8,1,1
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,100,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,110,11.8,1,1
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,100,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,110,11.8,1,1
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,135,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,75,9.0,1,1
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,135,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,75,9.0,1,1
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,1000000,0,local,210,100,210,210,unresolved_at_cutoff,1,1,290,3,0,0,3.0,1,1
+对照 · 同查询 固定30分,面试作品集导出,shared_outage,1000000,1,local,210,100,210,210,unresolved_at_cutoff,1,1,340,3,0,0,3.0,1,1
+对照 · 同查询 固定30分,论文实验汇报,nominal,10,0,local,210,70,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,nominal,10,1,local,210,70,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,nominal,35,0,local,210,70,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,nominal,35,1,local,210,70,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,nominal,60,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,nominal,60,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,nominal,75,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,nominal,75,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,nominal,100,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,nominal,100,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,nominal,135,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,nominal,135,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,nominal,1000000,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,nominal,1000000,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,论文实验汇报,slow,10,0,local,210,70,15,,confirmed_failure,1,1,95,1,0,5,1.4,0,0
+对照 · 同查询 固定30分,论文实验汇报,slow,10,1,local,210,70,15,,confirmed_failure,1,1,145,1,0,5,1.4,0,0
+对照 · 同查询 固定30分,论文实验汇报,slow,35,0,local,210,70,40,,confirmed_failure,1,1,120,3,0,5,3.4,0,0
+对照 · 同查询 固定30分,论文实验汇报,slow,35,1,local,210,70,40,,confirmed_failure,1,1,170,3,0,5,3.4,0,0
+对照 · 同查询 固定30分,论文实验汇报,slow,60,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,150,15.0,1,1
+对照 · 同查询 固定30分,论文实验汇报,slow,60,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,150,15.0,1,1
+对照 · 同查询 固定30分,论文实验汇报,slow,75,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,135,13.8,1,1
+对照 · 同查询 固定30分,论文实验汇报,slow,75,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,135,13.8,1,1
+对照 · 同查询 固定30分,论文实验汇报,slow,100,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,110,11.8,1,1
+对照 · 同查询 固定30分,论文实验汇报,slow,100,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,110,11.8,1,1
+对照 · 同查询 固定30分,论文实验汇报,slow,135,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,75,9.0,1,1
+对照 · 同查询 固定30分,论文实验汇报,slow,135,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,75,9.0,1,1
+对照 · 同查询 固定30分,论文实验汇报,slow,1000000,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,0,3.0,1,1
+对照 · 同查询 固定30分,论文实验汇报,slow,1000000,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,0,3.0,1,1
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,10,0,local,210,70,15,,confirmed_failure,1,1,95,1,0,5,1.4,0,0
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,10,1,local,210,70,15,,confirmed_failure,1,1,145,1,0,5,1.4,0,0
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,35,0,local,210,70,40,,confirmed_failure,1,1,120,3,0,5,3.4,0,0
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,35,1,local,210,70,40,,confirmed_failure,1,1,170,3,0,5,3.4,0,0
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,60,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,150,15.0,1,1
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,60,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,150,15.0,1,1
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,75,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,135,13.8,1,1
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,75,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,135,13.8,1,1
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,100,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,110,11.8,1,1
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,100,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,110,11.8,1,1
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,135,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,75,9.0,1,1
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,135,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,75,9.0,1,1
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,1000000,0,local,210,70,210,210,unresolved_at_cutoff,1,1,290,3,0,0,3.0,1,1
+对照 · 同查询 固定30分,论文实验汇报,shared_outage,1000000,1,local,210,70,210,210,unresolved_at_cutoff,1,1,340,3,0,0,3.0,1,1
+对照 · 同查询 固定30分,出行材料准备,nominal,10,0,local,210,40,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 固定30分,出行材料准备,nominal,10,1,local,210,40,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 固定30分,出行材料准备,nominal,35,0,local,210,40,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 固定30分,出行材料准备,nominal,35,1,local,210,40,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 固定30分,出行材料准备,nominal,60,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,出行材料准备,nominal,60,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,出行材料准备,nominal,75,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,出行材料准备,nominal,75,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,出行材料准备,nominal,100,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,出行材料准备,nominal,100,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,出行材料准备,nominal,135,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,出行材料准备,nominal,135,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,出行材料准备,nominal,1000000,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,出行材料准备,nominal,1000000,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,1,0,11.0,0,0
+对照 · 同查询 固定30分,出行材料准备,slow,10,0,local,210,40,15,,confirmed_failure,1,1,105,1,0,5,1.4,0,0
+对照 · 同查询 固定30分,出行材料准备,slow,10,1,local,210,40,15,,confirmed_failure,1,1,160,1,0,5,1.4,0,0
+对照 · 同查询 固定30分,出行材料准备,slow,35,0,local,210,40,40,,confirmed_failure,1,1,130,3,0,5,3.4,0,0
+对照 · 同查询 固定30分,出行材料准备,slow,35,1,local,210,40,40,,confirmed_failure,1,1,185,3,0,5,3.4,0,0
+对照 · 同查询 固定30分,出行材料准备,slow,60,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,150,15.0,1,1
+对照 · 同查询 固定30分,出行材料准备,slow,60,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,150,15.0,1,1
+对照 · 同查询 固定30分,出行材料准备,slow,75,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,135,13.8,1,1
+对照 · 同查询 固定30分,出行材料准备,slow,75,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,135,13.8,1,1
+对照 · 同查询 固定30分,出行材料准备,slow,100,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,110,11.8,1,1
+对照 · 同查询 固定30分,出行材料准备,slow,100,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,110,11.8,1,1
+对照 · 同查询 固定30分,出行材料准备,slow,135,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,75,9.0,1,1
+对照 · 同查询 固定30分,出行材料准备,slow,135,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,75,9.0,1,1
+对照 · 同查询 固定30分,出行材料准备,slow,1000000,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,0,3.0,1,1
+对照 · 同查询 固定30分,出行材料准备,slow,1000000,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,0,3.0,1,1
+对照 · 同查询 固定30分,出行材料准备,shared_outage,10,0,local,210,40,15,,confirmed_failure,1,1,105,1,0,5,1.4,0,0
+对照 · 同查询 固定30分,出行材料准备,shared_outage,10,1,local,210,40,15,,confirmed_failure,1,1,160,1,0,5,1.4,0,0
+对照 · 同查询 固定30分,出行材料准备,shared_outage,35,0,local,210,40,40,,confirmed_failure,1,1,130,3,0,5,3.4,0,0
+对照 · 同查询 固定30分,出行材料准备,shared_outage,35,1,local,210,40,40,,confirmed_failure,1,1,185,3,0,5,3.4,0,0
+对照 · 同查询 固定30分,出行材料准备,shared_outage,60,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,150,15.0,1,1
+对照 · 同查询 固定30分,出行材料准备,shared_outage,60,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,150,15.0,1,1
+对照 · 同查询 固定30分,出行材料准备,shared_outage,75,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,135,13.8,1,1
+对照 · 同查询 固定30分,出行材料准备,shared_outage,75,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,135,13.8,1,1
+对照 · 同查询 固定30分,出行材料准备,shared_outage,100,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,110,11.8,1,1
+对照 · 同查询 固定30分,出行材料准备,shared_outage,100,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,110,11.8,1,1
+对照 · 同查询 固定30分,出行材料准备,shared_outage,135,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,75,9.0,1,1
+对照 · 同查询 固定30分,出行材料准备,shared_outage,135,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,75,9.0,1,1
+对照 · 同查询 固定30分,出行材料准备,shared_outage,1000000,0,local,210,40,210,210,unresolved_at_cutoff,1,1,300,3,0,0,3.0,1,1
+对照 · 同查询 固定30分,出行材料准备,shared_outage,1000000,1,local,210,40,210,210,unresolved_at_cutoff,1,1,355,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,面试作品集导出,nominal,10,0,local,125,100,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,nominal,10,1,local,125,100,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,nominal,35,0,local,125,100,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,nominal,35,1,local,125,100,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,nominal,60,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,nominal,60,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,nominal,75,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,nominal,75,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,nominal,100,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,nominal,100,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,nominal,135,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,nominal,135,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,nominal,1000000,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,nominal,1000000,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,面试作品集导出,slow,10,0,local,125,100,15,,confirmed_failure,1,1,95,1,0,5,1.4,0,0
+对照 · 同查询 均值时延,面试作品集导出,slow,10,1,local,125,100,15,,confirmed_failure,1,1,145,1,0,5,1.4,0,0
+对照 · 同查询 均值时延,面试作品集导出,slow,35,0,local,125,100,40,,confirmed_failure,1,1,120,3,0,5,3.4,0,0
+对照 · 同查询 均值时延,面试作品集导出,slow,35,1,local,125,100,40,,confirmed_failure,1,1,170,3,0,5,3.4,0,0
+对照 · 同查询 均值时延,面试作品集导出,slow,60,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,0,65,8.2,1,0
+对照 · 同查询 均值时延,面试作品集导出,slow,60,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,0,65,8.2,1,1
+对照 · 同查询 均值时延,面试作品集导出,slow,75,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,0,50,7.0,1,0
+对照 · 同查询 均值时延,面试作品集导出,slow,75,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,0,50,7.0,1,1
+对照 · 同查询 均值时延,面试作品集导出,slow,100,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,0,25,5.0,1,0
+对照 · 同查询 均值时延,面试作品集导出,slow,100,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,0,25,5.0,1,1
+对照 · 同查询 均值时延,面试作品集导出,slow,135,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,面试作品集导出,slow,135,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,面试作品集导出,slow,1000000,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,面试作品集导出,slow,1000000,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,10,0,local,125,100,15,,confirmed_failure,1,1,95,1,0,5,1.4,0,0
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,10,1,local,125,100,15,,confirmed_failure,1,1,145,1,0,5,1.4,0,0
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,35,0,local,125,100,40,,confirmed_failure,1,1,120,3,0,5,3.4,0,0
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,35,1,local,125,100,40,,confirmed_failure,1,1,170,3,0,5,3.4,0,0
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,60,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,0,65,8.2,1,0
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,60,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,0,65,8.2,1,1
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,75,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,0,50,7.0,1,0
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,75,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,0,50,7.0,1,1
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,100,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,0,25,5.0,1,0
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,100,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,0,25,5.0,1,1
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,135,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,135,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,1000000,0,local,125,100,125,125,unresolved_at_cutoff,1,1,205,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,面试作品集导出,shared_outage,1000000,1,local,125,100,125,125,unresolved_at_cutoff,1,1,255,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,论文实验汇报,nominal,10,0,local,75,70,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,nominal,10,1,local,75,70,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,nominal,35,0,local,75,70,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,nominal,35,1,local,75,70,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,nominal,60,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,nominal,60,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,nominal,75,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,nominal,75,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,nominal,100,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,nominal,100,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,nominal,135,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,nominal,135,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,nominal,1000000,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,nominal,1000000,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,论文实验汇报,slow,10,0,local,75,70,15,,confirmed_failure,1,1,95,1,0,5,1.4,0,0
+对照 · 同查询 均值时延,论文实验汇报,slow,10,1,local,75,70,15,,confirmed_failure,1,1,145,1,0,5,1.4,0,0
+对照 · 同查询 均值时延,论文实验汇报,slow,35,0,local,75,70,40,,confirmed_failure,1,1,120,3,0,5,3.4,0,0
+对照 · 同查询 均值时延,论文实验汇报,slow,35,1,local,75,70,40,,confirmed_failure,1,1,170,3,0,5,3.4,0,0
+对照 · 同查询 均值时延,论文实验汇报,slow,60,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,0,15,4.2,1,0
+对照 · 同查询 均值时延,论文实验汇报,slow,60,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,0,15,4.2,1,1
+对照 · 同查询 均值时延,论文实验汇报,slow,75,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,论文实验汇报,slow,75,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,论文实验汇报,slow,100,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,论文实验汇报,slow,100,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,论文实验汇报,slow,135,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,论文实验汇报,slow,135,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,论文实验汇报,slow,1000000,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,论文实验汇报,slow,1000000,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,10,0,local,75,70,15,,confirmed_failure,1,1,95,1,0,5,1.4,0,0
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,10,1,local,75,70,15,,confirmed_failure,1,1,145,1,0,5,1.4,0,0
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,35,0,local,75,70,40,,confirmed_failure,1,1,120,3,0,5,3.4,0,0
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,35,1,local,75,70,40,,confirmed_failure,1,1,170,3,0,5,3.4,0,0
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,60,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,0,15,4.2,1,0
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,60,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,0,15,4.2,1,1
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,75,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,75,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,100,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,100,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,135,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,135,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,1000000,0,local,75,70,75,75,unresolved_at_cutoff,1,1,155,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,论文实验汇报,shared_outage,1000000,1,local,75,70,75,75,unresolved_at_cutoff,1,1,270,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,出行材料准备,nominal,10,0,local,110,40,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 均值时延,出行材料准备,nominal,10,1,local,110,40,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 均值时延,出行材料准备,nominal,35,0,local,110,40,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 均值时延,出行材料准备,nominal,35,1,local,110,40,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 均值时延,出行材料准备,nominal,60,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,出行材料准备,nominal,60,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,出行材料准备,nominal,75,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,出行材料准备,nominal,75,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,出行材料准备,nominal,100,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,出行材料准备,nominal,100,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,出行材料准备,nominal,135,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,出行材料准备,nominal,135,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,出行材料准备,nominal,1000000,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,出行材料准备,nominal,1000000,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,1,0,11.0,0,0
+对照 · 同查询 均值时延,出行材料准备,slow,10,0,local,110,40,15,,confirmed_failure,1,1,105,1,0,5,1.4,0,0
+对照 · 同查询 均值时延,出行材料准备,slow,10,1,local,110,40,15,,confirmed_failure,1,1,160,1,0,5,1.4,0,0
+对照 · 同查询 均值时延,出行材料准备,slow,35,0,local,110,40,40,,confirmed_failure,1,1,130,3,0,5,3.4,0,0
+对照 · 同查询 均值时延,出行材料准备,slow,35,1,local,110,40,40,,confirmed_failure,1,1,185,3,0,5,3.4,0,0
+对照 · 同查询 均值时延,出行材料准备,slow,60,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,0,50,7.0,1,0
+对照 · 同查询 均值时延,出行材料准备,slow,60,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,0,50,7.0,1,1
+对照 · 同查询 均值时延,出行材料准备,slow,75,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,0,35,5.8,1,0
+对照 · 同查询 均值时延,出行材料准备,slow,75,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,0,35,5.8,1,1
+对照 · 同查询 均值时延,出行材料准备,slow,100,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,0,10,3.8,1,0
+对照 · 同查询 均值时延,出行材料准备,slow,100,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,0,10,3.8,1,1
+对照 · 同查询 均值时延,出行材料准备,slow,135,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,出行材料准备,slow,135,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,出行材料准备,slow,1000000,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,出行材料准备,slow,1000000,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,出行材料准备,shared_outage,10,0,local,110,40,15,,confirmed_failure,1,1,105,1,0,5,1.4,0,0
+对照 · 同查询 均值时延,出行材料准备,shared_outage,10,1,local,110,40,15,,confirmed_failure,1,1,160,1,0,5,1.4,0,0
+对照 · 同查询 均值时延,出行材料准备,shared_outage,35,0,local,110,40,40,,confirmed_failure,1,1,130,3,0,5,3.4,0,0
+对照 · 同查询 均值时延,出行材料准备,shared_outage,35,1,local,110,40,40,,confirmed_failure,1,1,185,3,0,5,3.4,0,0
+对照 · 同查询 均值时延,出行材料准备,shared_outage,60,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,0,50,7.0,1,0
+对照 · 同查询 均值时延,出行材料准备,shared_outage,60,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,0,50,7.0,1,1
+对照 · 同查询 均值时延,出行材料准备,shared_outage,75,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,0,35,5.8,1,0
+对照 · 同查询 均值时延,出行材料准备,shared_outage,75,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,0,35,5.8,1,1
+对照 · 同查询 均值时延,出行材料准备,shared_outage,100,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,0,10,3.8,1,0
+对照 · 同查询 均值时延,出行材料准备,shared_outage,100,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,0,10,3.8,1,1
+对照 · 同查询 均值时延,出行材料准备,shared_outage,135,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,出行材料准备,shared_outage,135,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,0,0,3.0,1,1
+对照 · 同查询 均值时延,出行材料准备,shared_outage,1000000,0,local,110,40,110,110,unresolved_at_cutoff,1,1,200,3,0,0,3.0,1,0
+对照 · 同查询 均值时延,出行材料准备,shared_outage,1000000,1,local,110,40,110,110,unresolved_at_cutoff,1,1,255,3,0,0,3.0,1,1
+对照 · 同查询 最坏时延,面试作品集导出,nominal,10,0,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,nominal,10,1,local,100,100,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,nominal,35,0,local,100,100,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,nominal,35,1,local,100,100,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,nominal,60,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,nominal,60,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,nominal,75,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,nominal,75,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,nominal,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,nominal,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,nominal,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,nominal,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,nominal,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,nominal,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,10,0,local,100,100,15,,confirmed_failure,1,1,95,1,0,5,1.4,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,10,1,local,100,100,15,,confirmed_failure,1,1,145,1,0,5,1.4,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,35,0,local,100,100,40,,confirmed_failure,1,1,120,3,0,5,3.4,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,35,1,local,100,100,40,,confirmed_failure,1,1,170,3,0,5,3.4,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,60,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,40,6.2,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,60,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,40,6.2,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,75,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,25,5.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,75,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,25,5.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,slow,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,10,0,local,100,100,15,,confirmed_failure,1,1,95,1,0,5,1.4,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,10,1,local,100,100,15,,confirmed_failure,1,1,145,1,0,5,1.4,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,35,0,local,100,100,40,,confirmed_failure,1,1,120,3,0,5,3.4,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,35,1,local,100,100,40,,confirmed_failure,1,1,170,3,0,5,3.4,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,60,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,40,6.2,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,60,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,40,6.2,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,75,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,25,5.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,75,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,25,5.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,100,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,100,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,135,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,135,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,1000000,0,local,100,100,100,100,unresolved_at_cutoff,1,1,180,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,面试作品集导出,shared_outage,1000000,1,local,100,100,100,100,unresolved_at_cutoff,1,1,230,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,10,0,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,10,1,local,70,70,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,35,0,local,70,70,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,35,1,local,70,70,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,60,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,60,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,nominal,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,10,0,local,70,70,15,,confirmed_failure,1,1,95,1,0,5,1.4,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,10,1,local,70,70,15,,confirmed_failure,1,1,145,1,0,5,1.4,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,35,0,local,70,70,40,,confirmed_failure,1,1,120,3,0,5,3.4,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,35,1,local,70,70,40,,confirmed_failure,1,1,170,3,0,5,3.4,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,60,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,10,3.8,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,60,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,10,3.8,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,slow,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,10,0,local,70,70,15,,confirmed_failure,1,1,95,1,0,5,1.4,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,10,1,local,70,70,15,,confirmed_failure,1,1,145,1,0,5,1.4,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,35,0,local,70,70,40,,confirmed_failure,1,1,120,3,0,5,3.4,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,35,1,local,70,70,40,,confirmed_failure,1,1,170,3,0,5,3.4,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,60,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,10,3.8,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,60,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,10,3.8,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,75,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,75,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,100,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,100,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,135,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,135,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,1000000,0,local,70,70,70,70,unresolved_at_cutoff,1,1,150,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,论文实验汇报,shared_outage,1000000,1,local,70,70,70,70,unresolved_at_cutoff,1,1,200,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,10,0,local,40,40,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,10,1,local,40,40,,,,0,0,,1,0,0,1.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,35,0,local,40,40,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,35,1,local,40,40,,,,0,0,,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,nominal,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,1,0,11.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,10,0,local,40,40,15,,confirmed_failure,1,1,105,1,0,5,1.4,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,10,1,local,40,40,15,,confirmed_failure,1,1,160,1,0,5,1.4,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,35,0,local,40,40,40,40,confirmed_failure,1,1,130,3,0,5,3.4,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,35,1,local,40,40,40,40,confirmed_failure,1,1,185,3,0,5,3.4,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,slow,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,10,0,local,40,40,15,,confirmed_failure,1,1,105,1,0,5,1.4,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,10,1,local,40,40,15,,confirmed_failure,1,1,160,1,0,5,1.4,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,35,0,local,40,40,40,40,confirmed_failure,1,1,130,3,0,5,3.4,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,35,1,local,40,40,40,40,confirmed_failure,1,1,185,3,0,5,3.4,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,60,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,60,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,75,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,75,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,100,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,100,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,135,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,135,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,1000000,0,local,40,40,40,40,unresolved_at_cutoff,1,1,130,3,0,0,3.0,0,0
+对照 · 同查询 最坏时延,出行材料准备,shared_outage,1000000,1,local,40,40,40,40,unresolved_at_cutoff,1,1,185,3,0,0,3.0,0,0

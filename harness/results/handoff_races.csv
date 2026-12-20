@@ -1,0 +1,16 @@
+﻿mode,kind,effects,stale,duplicates,missing,versions
+plain,simultaneous,2,0,1,0,1 1
+plain,after_accept,3,0,2,0,1 1 1
+plain,cancel,2,2,1,0,1 1
+plain,replace,4,2,2,0,1 1 2 2
+plain,offline_old,3,2,1,0,1 1 2
+dedup,simultaneous,1,0,0,0,1
+dedup,after_accept,1,0,0,0,1
+dedup,cancel,1,1,0,0,1
+dedup,replace,2,1,0,0,1 2
+dedup,offline_old,2,1,0,0,1 2
+guarded,simultaneous,1,0,0,0,1
+guarded,after_accept,1,0,0,0,1
+guarded,cancel,0,0,0,0,
+guarded,replace,1,0,0,0,2
+guarded,offline_old,1,0,0,0,2

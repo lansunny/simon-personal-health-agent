@@ -1,0 +1,7 @@
+﻿profile,completed,alerts,stale,unused,blocked_attempts
+none,216,600,324,639,0
+20,216,276,0,315,0
+35,216,456,180,315,0
+40,216,600,324,315,0
+50,216,600,324,639,0
+false_stop,20,312,180,112,0

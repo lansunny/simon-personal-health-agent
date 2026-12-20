@@ -1,0 +1,13 @@
+﻿storage,scope,receipts,common,covered,runs,missed
+solo,one_worker,1,A_exit,0,12,4
+solo,one_worker_or_timer,1,A_exit A_file,0,24,8
+solo,include_receiver,1,A_exit A_file receiver,0,30,12
+solo,all,1,A_exit A_file both_exit receiver,0,36,16
+shared,one_worker,2,,1,12,0
+shared,one_worker_or_timer,2,A_file B_file,0,24,8
+shared,include_receiver,2,A_file B_file receiver,0,30,12
+shared,all,2,A_file B_file both_exit receiver,0,36,16
+split,one_worker,2,,1,12,0
+split,one_worker_or_timer,2,,1,24,0
+split,include_receiver,2,receiver,0,30,4
+split,all,2,both_exit receiver,0,36,8
